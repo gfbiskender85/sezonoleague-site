@@ -608,6 +608,54 @@
    "grup": "figur"
   },
   {
+   "ad": "hareket_defansif_topuz.webp",
+   "bayt": 119704,
+   "sha256": "399ed54d90c6e2c9",
+   "w": 1792,
+   "h": 480,
+   "grup": "figur"
+  },
+  {
+   "ad": "hareket_forvet_uzun.webp",
+   "bayt": 123984,
+   "sha256": "c852301f2bb0327e",
+   "w": 1792,
+   "h": 480,
+   "grup": "figur"
+  },
+  {
+   "ad": "hareket_kaleci_uzun.webp",
+   "bayt": 107110,
+   "sha256": "902b1600cd153036",
+   "w": 1792,
+   "h": 480,
+   "grup": "figur"
+  },
+  {
+   "ad": "hareket_kanat_kisa_afro.webp",
+   "bayt": 114794,
+   "sha256": "610405a17fd618c7",
+   "w": 1792,
+   "h": 480,
+   "grup": "figur"
+  },
+  {
+   "ad": "hareket_ortasaha_uzun_sac.webp",
+   "bayt": 123302,
+   "sha256": "5f0d625441ec8300",
+   "w": 1792,
+   "h": 480,
+   "grup": "figur"
+  },
+  {
+   "ad": "hareket_stoper_iri_kel.webp",
+   "bayt": 110620,
+   "sha256": "255d08e2f6323b5d",
+   "w": 1792,
+   "h": 480,
+   "grup": "figur"
+  },
+  {
    "ad": "hava_gece.webp",
    "bayt": 146630,
    "sha256": "5cf0497225dda08a",
@@ -742,6 +790,14 @@
    "grup": "sahne"
   },
   {
+   "ad": "knr_cocuk.webp",
+   "bayt": 52028,
+   "sha256": "c797d42acda81e82",
+   "w": 576,
+   "h": 256,
+   "grup": "sahne"
+  },
+  {
    "ad": "knr_isinma.webp",
    "bayt": 29514,
    "sha256": "632198d016e4d02f",
@@ -750,11 +806,35 @@
    "grup": "sahne"
   },
   {
+   "ad": "knr_levha.webp",
+   "bayt": 22428,
+   "sha256": "b054c90d159bd78f",
+   "w": 384,
+   "h": 176,
+   "grup": "sahne"
+  },
+  {
    "ad": "knr_td.webp",
    "bayt": 21796,
    "sha256": "7260d661d0c46aec",
    "w": 384,
    "h": 256,
+   "grup": "sahne"
+  },
+  {
+   "ad": "knr_td2.webp",
+   "bayt": 49142,
+   "sha256": "befb6bf022bd4db9",
+   "w": 512,
+   "h": 256,
+   "grup": "sahne"
+  },
+  {
+   "ad": "knr_yedek.webp",
+   "bayt": 62396,
+   "sha256": "8ca7f392b8776ba0",
+   "w": 672,
+   "h": 320,
    "grup": "sahne"
   },
   {
@@ -932,6 +1012,54 @@
    "grup": "maske"
   },
   {
+   "ad": "m_hareket_defansif_topuz.webp",
+   "bayt": 31854,
+   "sha256": "4a0719e680086b51",
+   "w": 1792,
+   "h": 480,
+   "grup": "maske"
+  },
+  {
+   "ad": "m_hareket_forvet_uzun.webp",
+   "bayt": 32286,
+   "sha256": "11d3c64d2556b117",
+   "w": 1792,
+   "h": 480,
+   "grup": "maske"
+  },
+  {
+   "ad": "m_hareket_kaleci_uzun.webp",
+   "bayt": 26014,
+   "sha256": "578ef6a4bd8be5ba",
+   "w": 1792,
+   "h": 480,
+   "grup": "maske"
+  },
+  {
+   "ad": "m_hareket_kanat_kisa_afro.webp",
+   "bayt": 30034,
+   "sha256": "ed961e4fe742d847",
+   "w": 1792,
+   "h": 480,
+   "grup": "maske"
+  },
+  {
+   "ad": "m_hareket_ortasaha_uzun_sac.webp",
+   "bayt": 37380,
+   "sha256": "a45bf19dbcd0f84f",
+   "w": 1792,
+   "h": 480,
+   "grup": "maske"
+  },
+  {
+   "ad": "m_hareket_stoper_iri_kel.webp",
+   "bayt": 27854,
+   "sha256": "2ee8d44a2ebb2eae",
+   "w": 1792,
+   "h": 480,
+   "grup": "maske"
+  },
+  {
    "ad": "m_kaleci8_kosu.webp",
    "bayt": 29446,
    "sha256": "f5009f7d2a877ce5",
@@ -1049,6 +1177,14 @@
    "sha256": "74511297f3d5895d",
    "w": 448,
    "h": 768,
+   "grup": "maske"
+  },
+  {
+   "ad": "m_tokalasma.webp",
+   "bayt": 16658,
+   "sha256": "940a12c61208505b",
+   "w": 448,
+   "h": 1152,
    "grup": "maske"
   },
   {
@@ -1298,11 +1434,137 @@
    "grup": "sahne"
   },
   {
+   "ad": "tokalasma.webp",
+   "bayt": 73250,
+   "sha256": "f5653e16b222876d",
+   "w": 448,
+   "h": 1152,
+   "grup": "figur"
+  },
+  {
    "ad": "top.webp",
    "bayt": 34146,
    "sha256": "d819651f5de93d0f",
    "w": 768,
    "h": 160,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_kale_a.webp",
+   "bayt": 35152,
+   "sha256": "38505c132ba35b6b",
+   "w": 224,
+   "h": 144,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_kale_a_m.webp",
+   "bayt": 2056,
+   "sha256": "b5d02588381b758a",
+   "w": 224,
+   "h": 144,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_kale_b.webp",
+   "bayt": 34462,
+   "sha256": "ade6b53d16a5dcce",
+   "w": 224,
+   "h": 144,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_kale_b_m.webp",
+   "bayt": 1708,
+   "sha256": "9c1d2f8ba6344d28",
+   "w": 224,
+   "h": 144,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_meta.json",
+   "bayt": 6341,
+   "sha256": "aba07e2f4d918a5a",
+   "grup": "meta"
+  },
+  {
+   "ad": "trb_on.webp",
+   "bayt": 181246,
+   "sha256": "366c9c1323a7d5d1",
+   "w": 384,
+   "h": 576,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_on_m.webp",
+   "bayt": 27452,
+   "sha256": "27c34ef6156bb7a3",
+   "w": 384,
+   "h": 576,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_yan.webp",
+   "bayt": 148328,
+   "sha256": "1e1b3b599e2d93f7",
+   "w": 384,
+   "h": 576,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_yan_m.webp",
+   "bayt": 23726,
+   "sha256": "fbda52db4b01e80c",
+   "w": 384,
+   "h": 576,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_zemin_a.webp",
+   "bayt": 92154,
+   "sha256": "1c54cedc80ef81c9",
+   "w": 512,
+   "h": 208,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_zemin_a_m.webp",
+   "bayt": 2526,
+   "sha256": "0a886a488861df97",
+   "w": 512,
+   "h": 208,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_zemin_b.webp",
+   "bayt": 92806,
+   "sha256": "00204949a1ba7f7d",
+   "w": 512,
+   "h": 208,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_zemin_b_m.webp",
+   "bayt": 2526,
+   "sha256": "0a886a488861df97",
+   "w": 512,
+   "h": 208,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_zemin_c.webp",
+   "bayt": 93148,
+   "sha256": "6f857f1eba4fb07c",
+   "w": 512,
+   "h": 208,
+   "grup": "sahne"
+  },
+  {
+   "ad": "trb_zemin_c_m.webp",
+   "bayt": 2462,
+   "sha256": "87e6c3182220a6fb",
+   "w": 512,
+   "h": 208,
    "grup": "sahne"
   },
   {
@@ -1363,8 +1625,8 @@
   }
  ],
  "toplam": {
-  "sahne": 3814212,
-  "figur": 4518936,
-  "maske": 856200
+  "sahne": 4739958,
+  "figur": 5291700,
+  "maske": 1058280
  }
 }

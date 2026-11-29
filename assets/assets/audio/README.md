@@ -184,3 +184,101 @@ Kaynak: `~/Downloads/sezono_imza_gecesi/ses/son/` (ElevenLabs, işlenmiş). Anon
 pakettedir (`*_kuru` eşleri girmez). Adlar `SES_SISTEMI_FE.md` kural 21 katmanlarıyla yeniden verildi; kod
 kaydı `ImzaGecesiCue` (`lib/core/ui/sound_service.dart`), eşleme tablosu `docs/rules/IMZA_GECESI_FE.md`
 «Sesler». Açılışta önbelleğe ALINMAZ (yalnız akış başlarken). Toplam ≈ 2.632 KB.
+
+## Maç sesleri (`mac_ses/`, maç yayın rejisi D2 — karar K7-A, 2026-11-25)
+
+Kaynak: `~/Downloads/USM_PROTO/ses_final/` (2026-11-07; 42 hazır mp3 — saha sesleri ElevenLabs, tribün tepkileri Magnafic).
+Bu klasördekiler işlenmiş çıktıdır: `python3 tool/audio/build_mac_ses.py <kaynak> assets/audio/mac_ses` (ffmpeg `aac_at` +
+numpy / scipy; dosyalar tek tek; yeniden koşunca bayt bayt aynı). Yukarıdaki hatla aynı adımlar: baş sessizliği kırp → düzey
+→ tepe sınırı → son kırpma → sönüş → AAC `.m4a`. Kod kaydı `MacSesGrup` (`lib/features/match/mac_ses/mac_ses_kural.dart`);
+`SoundCue` DEĞİL — açılışta önbelleğe alınmaz, yalnız maç odasında (bayrak `MAC_SES_D2`) yüklenir. Katalog
+`tool/audio/katalog.json` (`mac_ses/<ad>`); bekçiler `test/ses_katalog_test.dart` + `test/mac_ses_d2_varlik_test.dart`.
+
+| Sınıf | Dosya | Düzey hedefi | Tepe | Kanal / hız |
+|---|---|---|---|---|
+| vuruş (pas, uzun vuruş, şut, kafa, eldiven, kaleci uçuşu, direk, ağ, kayma, düşme) | 26 | ETKİN bölüm −20 (K-ağırlıklı; arayüz yöntemi) | ≤ −3 dBTP, sığmayan indirilir (sınırlayıcı yok) | mono 64 kbps |
+| düdük | 5 | −16 LUFS («an» sınıfı) | 4× sınırlayıcı, ≤ −3 dBTP | korelasyon > 0,95 mono 64, değilse stereo 96 |
+| tribün tepkisi | 9 | −22 LUFS (kural 1) | 4× sınırlayıcı, ≤ −3 dBTP | stereo 64 kbps |
+
+- Vuruşlarda düzey K-ağırlıklı ölçülür (BS.1770 süzgeci): kaynakların çoğunda enerji 60 Hz'in altında (`uzun_vurus_1` %92,
+  `sut_1` %84, `sut_4` %76, `kaleci_ucus_2_kisa` %93) — ağırlıksız RMS duyulan kısmı değil gümlemeyi hizalardı. Tepeye
+  sığdırılan beş dosya (`pas_2`, `eldiven_2`, `ag_2`, `kayma_2`, `dusme_2`) hedefin 1,3-3,5 dB altında kaldı; `kafa_3`
+  (−22,0) ve `dusme_1` (−21,2) kodlama sonrası ölçümde saptı (çok kısa olay).
+- Vuruşlarda son kırpma olayın kendi tepesine göre (−40 dB; `trim_tail_rel`): yükselen zemin ve dosya sonu tıkı (`sut_2`,
+  `kafa_1`) dışarıda kalır. Baş sessizliği: `pas_3` 0,78 · `kaleci_ucus_1` 0,29 · `pas_1` / `eldiven_2` 0,20 sn kırpıldı.
+- **Pakete GİRMEYEN iki kaynak** (ölçüyle ses taşımıyor): `eldiven_1` — enerjinin %99'u 60 Hz altında, 150 Hz üstü etkin
+  düzey −66 dBFS; `eldiven_3` — olay yok, düz gürültü (olay / zemin 14 dB, tepe −39 dBFS; hedefe +39 dB gerekirdi). Eldiven
+  grubu tek varyant (`eldiven_2`).
+- **Sessiz ama temiz, yükseltildi:** `kafa_1` +31 dB (kaynak tepe −35 dBFS; olay / zemin 48 dB, tayfı `kafa_2` gibi 110-120 Hz
+  ağırlıklı), `kafa_3` +20, `pas_4` +14, `dusme_2` +11, `ag_2` +11 dB. Yükseltme sonrası zemin ≤ −56 dBFS.
+- **Tek vuruşa kesilen iki kaynak** (`TEK_OLAY`): `kafa_2` (kaynakta 0,08 ve 1,25 sn'de iki eşit vuruş) ve `pas_1` (0,23 ve
+  1,28 sn; ilki 11 dB alçak) — yalnız İLK vuruş kaldı, düzey ona göre eşitlendi (0,19 ve 0,28 sn). `kaleci_ucus_1` (0,31 ve
+  0,79 sn: uçuş + yere iniş) olduğu gibi.
+- **Bilinen (dokunulmadı):** kaynakta kırpılma izi (tam ölçekte örnekler) — tribün tepkilerinde 3-439 örnek (en uzun koşu 10
+  örnek), `duduk_kisa_1` 52, `sut_1` 34: düzey indirildi ama kaynaktaki bozulma kalır · kaynak 128 kbps mp3: ikinci kayıplı
+  kodlama · hiçbir dosya DİNLENMEDİ (düzey, tepe, süre ölçüyle).
+- Paket notu: dosyalar bayraktan bağımsız bütün profillerin paketine girer (+507.206 bayt ≈ 495,3 KB); web'de yalnız
+  çalınacağı zaman indirilir. Tavanlar (karar K24-A, 2026-11-25): `kMaxAudioKb` 4.900 → 5.300 KB, `assets/` toplamı 64 → 65 MiB.
+
+### Önce → sonra (kodlanmış dosyada; `ffmpeg ebur128`, etkin düzey betikteki `etkin_duzey`)
+
+Sütunlar: süre sn · LUFS (0,45 sn'den kısa dosyada —) · K-ağırlıklı etkin düzey · tepe dBTP · KB.
+
+| Dosya | Sınıf | Önce (mp3) | Sonra (m4a) | Not |
+|---|---|---|---|---|
+| `pas_1` | vuruş | 2,00 · −27,9 · −21,9 · −8,6 · 49,0 | 0,28 · — · −20,0 · −6,2 · 3,2 | mono 64; baş −0,20 sn; yalnız ilk vuruş |
+| `pas_2` | vuruş | 1,00 · −28,0 · −21,3 · −2,8 · 33,5 | 0,44 · — · −22,3 · −4,1 · 4,3 | mono 64; baş −0,05 sn; tepeye sığdırıldı (-2.4 dB) |
+| `pas_3` | vuruş | 2,00 · −23,4 · −16,4 · −5,7 · 49,0 | 0,21 · — · −20,0 · −9,1 · 2,5 | mono 64; baş −0,78 sn |
+| `pas_4` | vuruş | 1,00 · −34,8 · −34,3 · −18,1 · 33,5 | 0,91 · −23,5 · −19,8 · −3,8 · 7,5 | mono 64 |
+| `uzun_vurus_1` | vuruş | 1,00 · −17,5 · −16,6 · −0,4 · 33,5 | 0,58 · −23,6 · −20,8 · −3,3 · 4,6 | mono 64 |
+| `uzun_vurus_2` | vuruş | 1,00 · −14,2 · −13,2 · −0,3 · 33,5 | 0,51 · −22,6 · −20,1 · −6,5 · 4,5 | mono 64 |
+| `sut_1` | vuruş | 1,00 · −17,8 · −12,3 · 0,4 · 33,5 | 0,30 · — · −20,1 · −6,7 · 3,2 | mono 64 |
+| `sut_2` | vuruş | 1,00 · −17,1 · −11,1 · 0,3 · 33,5 | 0,23 · — · −20,8 · −9,0 · 2,7 | mono 64 |
+| `sut_3` | vuruş | 1,00 · −21,4 · −18,2 · −3,0 · 33,5 | 0,42 · — · −20,1 · −5,0 · 3,8 | mono 64 |
+| `sut_4` | vuruş | 2,00 · −16,9 · −15,6 · −1,2 · 49,0 | 0,65 · −23,1 · −20,0 · −6,5 · 5,7 | mono 64 |
+| `kafa_1` | vuruş | 1,00 · −52,2 · −51,0 · −35,2 · 33,5 | 0,39 · — · −20,2 · −5,1 · 3,9 | mono 64 |
+| `kafa_2` | vuruş | 2,00 · −18,1 · −11,4 · −1,1 · 49,0 | 0,19 · — · −20,0 · −9,4 · 2,2 | mono 64; baş −0,08 sn; yalnız ilk vuruş |
+| `kafa_3` | vuruş | 1,00 · −41,4 · −39,9 · −24,3 · 33,5 | 0,44 · — · −22,0 · −6,7 · 4,1 | mono 64 |
+| `eldiven_1` | vuruş | 0,48 · −53,4 · −56,5 · −32,7 · 25,3 | **pakette YOK** — enerjinin %99'u 60 Hz altında; 150 Hz üstü etkin düzey −66 dBFS (duyulur içerik yok) |  |
+| `eldiven_2` | vuruş | 1,00 · −24,4 · −19,9 · −2,5 · 33,5 | 0,39 · — · −21,4 · −4,7 · 4,1 | mono 64; baş −0,20 sn; tepeye sığdırıldı (-1.3 dB) |
+| `eldiven_3` | vuruş | 1,00 · −58,2 · −59,1 · −39,0 · 33,5 | **pakette YOK** — olay yok: düz gürültü (olay / zemin 14 dB, tepe −39 dBFS); hedefe +39 dB gerekir |  |
+| `kaleci_ucus_1` | vuruş | 2,00 · −24,3 · −17,3 · −1,9 · 49,0 | 1,58 · −30,2 · −20,1 · −4,4 · 13,0 | mono 64; baş −0,29 sn |
+| `kaleci_ucus_2_kisa` | vuruş | 0,48 · −23,4 · −21,2 · −4,6 · 25,3 | 0,35 · — · −20,0 · −3,5 · 3,6 | mono 64 |
+| `direk_1` | vuruş | 2,00 · −31,3 · −29,9 · −14,2 · 49,0 | 1,37 · −24,3 · −20,2 · −4,4 · 9,8 | mono 64 |
+| `direk_2` | vuruş | 3,00 · −25,1 · −22,3 · −6,7 · 64,5 | 1,70 · −25,2 · −20,3 · −5,4 · 12,2 | mono 64 |
+| `ag_1` | vuruş | 1,00 · −28,7 · −25,6 · −9,0 · 33,5 | 0,79 · −26,3 · −20,2 · −5,0 · 6,7 | mono 64 |
+| `ag_2` | vuruş | 1,00 · −33,6 · −31,8 · −12,8 · 33,5 | 0,28 · — · −21,3 · −4,1 · 3,0 | mono 64; tepeye sığdırıldı (-1.2 dB) |
+| `kayma_1` | vuruş | 2,00 · −16,5 · −18,8 · −1,5 · 49,0 | 1,67 · −19,9 · −20,0 · −2,9 · 12,8 | mono 64; baş −0,13 sn |
+| `kayma_2` | vuruş | 1,00 · −19,0 · −21,0 · −3,5 · 33,5 | 0,84 · −21,5 · −21,4 · −4,8 · 6,5 | mono 64; tepeye sığdırıldı (-1.3 dB) |
+| `kayma_3` | vuruş | 2,00 · −14,7 · −17,6 · −2,4 · 49,0 | 1,83 · −20,0 · −20,0 · −5,1 · 14,4 | mono 64; baş −0,10 sn |
+| `dusme_1` | vuruş | 1,00 · −18,1 · −12,2 · 0,5 · 33,5 | 0,51 · −30,1 · −21,2 · −8,7 · 4,8 | mono 64 |
+| `dusme_2` | vuruş | 1,00 · −35,8 · −33,2 · −14,1 · 33,5 | 0,70 · −27,1 · −23,5 · −3,9 · 6,1 | mono 64; tepeye sığdırıldı (-2.1 dB) |
+| `dusme_3` | vuruş | 2,00 · −17,9 · −16,2 · −0,1 · 49,0 | 1,14 · −25,3 · −20,0 · −3,8 · 9,8 | mono 64; baş −0,12 sn |
+| `duduk_kisa_1` | düdük | 2,00 · −4,2 · −6,5 · 1,6 · 49,0 | 2,02 · −16,1 · −18,3 · −10,0 · 21,7 | stereo 96 |
+| `duduk_kisa_2` | düdük | 1,00 · −5,9 · −6,4 · 0,0 · 33,5 | 1,02 · −16,1 · −13,6 · −7,0 · 7,8 | mono 64 |
+| `duduk_kisa_3` | düdük | 1,00 · −5,3 · −5,9 · −0,2 · 33,5 | 1,02 · −16,0 · −13,5 · −7,9 · 7,7 | mono 64 |
+| `duduk_devre_1` | düdük | 2,00 · −3,6 · −6,2 · 0,3 · 49,0 | 1,67 · −16,0 · −15,6 · −9,1 · 13,4 | mono 64 |
+| `duduk_devre_2` | düdük | 4,00 · −6,7 · −9,3 · 0,0 · 80,4 | 4,02 · −16,1 · −15,4 · −6,5 · 30,3 | mono 64 |
+| `tribun_ooh_1` | tribün | 3,00 · −8,1 · −11,9 · 0,3 · 47,8 | 2,95 · −22,3 · −26,0 · −12,8 · 22,9 | stereo 64 |
+| `tribun_ooh_2` | tribün | 3,00 · −7,7 · −11,2 · 0,4 · 47,8 | 3,02 · −22,2 · −25,5 · −12,7 · 22,9 | stereo 64 |
+| `tribun_ooh_3` | tribün | 3,00 · −7,8 · −10,3 · 0,8 · 47,8 | 2,93 · −21,9 · −24,6 · −12,9 · 24,6 | stereo 64 |
+| `tribun_alkis_1` | tribün | 3,00 · −10,7 · −13,7 · 0,5 · 47,8 | 3,02 · −22,3 · −25,2 · −10,3 · 25,6 | stereo 64 |
+| `tribun_alkis_2` | tribün | 3,00 · −12,0 · −15,2 · 0,0 · 47,8 | 2,97 · −22,3 · −25,5 · −9,3 · 27,6 | stereo 64 |
+| `tribun_beklenti_1` | tribün | 4,00 · −7,2 · −10,4 · 0,9 · 63,7 | 3,97 · −22,2 · −25,4 · −11,8 · 31,1 | stereo 64 |
+| `tribun_beklenti_2` | tribün | 4,00 · −6,4 · −9,7 · 0,9 · 63,7 | 3,85 · −22,3 · −25,7 · −13,3 · 30,8 | stereo 64 |
+| `tribun_yuhalama_1` | tribün | 4,00 · −7,5 · −10,7 · 0,8 · 63,7 | 4,02 · −22,5 · −25,5 · −12,3 · 31,1 | stereo 64 |
+| `tribun_yuhalama_2` | tribün | 4,00 · −10,3 · −13,1 · 1,1 · 63,7 | 3,97 · −22,2 · −25,0 · −10,2 · 39,1 | stereo 64 |
+
+**Toplam: 42 kaynak 1.875.575 bayt (1.831,6 KB) → 40 dosya 507.206 bayt (495,3 KB).** Sınıf başına: vuruş 158,7 KB · düdük
+80,9 KB · tribün tepkisi 255,7 KB. Düzey yayılımı önce → sonra: vuruş (K-etkin) −51,0 … −11,1 → −23,5 … −19,8 · düdük (LUFS)
+−6,7 … −3,6 → −16,1 … −16,0 · tribün (LUFS) −12,0 … −6,4 → −22,5 … −21,9. En yüksek tepe +1,6 → −2,9 dBTP.
+
+## Maç seremonisi D7 (2026-11-27) — yeni dosya YOK
+
+Prototipin («SEZONO Maç Gecesi» `dist/s/`) dört seremoni sesi paketteki dosyalarla bayt bayt aynı (`cmp`): `toren.mp4` =
+`toren.m4a` · `kalp.mp4` = `imza_gecesi/ort_kalp_atisi.m4a` · `anons_cikis.mp4` = `imza_gecesi/an_anons_cikis_tr.m4a` ·
+`an_konfeti.mp4` = `imza_gecesi/an_konfeti.m4a`. Kod kaydı `MacSeremoniKlip` (`lib/features/match/mac_ses/mac_seremoni_ses.dart`)
+var olan `SoundCue` / `ImzaGecesiCue` kayıtlarını kullanır; pakete 0 bayt, yeniden kodlama yok. Zaman çizelgesi:
+`docs/rules/MAC_YAYIN_REJISI_FE.md` kural 88.
+Ek dilim (2026-11-28): ışık gösterisinde `mac_ses/tribun_beklenti_1`, çıkışta `imza_gecesi/trb_cikis`, takım fotoğrafında
+`imza_gecesi/an_flas` — yine paketteki dosyalar, 0 bayt.
