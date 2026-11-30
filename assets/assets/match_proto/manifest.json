@@ -3,8 +3,8 @@
  "dosyalar": [
   {
    "ad": "atlas_meta.json",
-   "bayt": 47222,
-   "sha256": "2d34bc52fbaa2691",
+   "bayt": 47604,
+   "sha256": "f4b7e9e34d7a398d",
    "grup": "meta"
   },
   {
@@ -294,6 +294,14 @@
    "w": 512,
    "h": 208,
    "grup": "sahne"
+  },
+  {
+   "ad": "ev_a_celme.webp",
+   "bayt": 13338,
+   "sha256": "7e5c1f10602b2957",
+   "w": 636,
+   "h": 148,
+   "grup": "figur"
   },
   {
    "ad": "ev_a_faul.webp",
@@ -1626,7 +1634,7 @@
  ],
  "toplam": {
   "sahne": 4739958,
-  "figur": 5291700,
+  "figur": 5305038,
   "maske": 1058280
  }
 }
