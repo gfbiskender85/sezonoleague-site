@@ -59777,8 +59777,7 @@ _.e=e
 _.f=f
 _.r=g},
 cto:function cto(){},
-hjg(a,b,c){if(a)return null
-return b},
+hjg(a,b,c){return b},
 ar4:function ar4(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,a0,a1){var _=this
 _.e=a
 _.f=b
@@ -86856,7 +86855,7 @@ for(;;)switch(s){case 0:p=A.K(a,B.q,t.J)
 p.toString
 q=a.P(t.q).f
 s=2
-return A.k(A.a3t(new A.LM("1.0.112 (135)")),$async$aZ0)
+return A.k(A.a3t(new A.LM("1.0.113 (136)")),$async$aZ0)
 case 2:q.ci(A.dc(null,null,null,null,null,B.z,null,A.X(p.ganB(),!1,null,null,!1,null,null,null,null),null,B.bc,null,null,null,null,null,null,null,null,null,null))
 return A.F(null,r)}})
 return A.G($async$aZ0,r)},
@@ -137904,7 +137903,7 @@ h.toString
 k=a.P(t.q).f
 n=!1
 p=4
-m=A.x0(null,null,"sezono@mutig.com.tr",null,"subject="+A.dB(2,"Sezono League \u2014 sorun bildirimi (1.0.112 (135), web)",B.b5,!1),null,"mailto")
+m=A.x0(null,null,"sezono@mutig.com.tr",null,"subject="+A.dB(2,"Sezono League \u2014 sorun bildirimi (1.0.113 (136), web)",B.b5,!1),null,"mailto")
 l=null
 s=l!=null?7:9
 break
@@ -272379,7 +272378,7 @@ if(Math.abs(p-q.w)>0.5)q.wz(0,p)}k=l.a
 o=k.r
 if(s!=null&&o!=null&&!l.f_){k=k.dy
 k=k==null?null:k.$0()
-n=B.l.aw((k==null?new A.bn(Date.now(),0,!1).cE(A.da(0,0,0,$.n0,0,0).a):k).by(o).a,1000)/1000-20
+n=B.l.aw((k==null?new A.bn(Date.now(),0,!1).cE(A.da(0,0,0,$.n0,0,0).a):k).by(o).a,1000)/1000
 l.a.toString
 k=l.hZ
 if(!k){l.hZ=!0
@@ -310295,7 +310294,7 @@ A.bc1.prototype={
 k(a){return new A.aiN(B.crh,A.c3(a),null)}}
 A.aZ_.prototype={
 k(a){var s=null,r=A.K(a,B.q,t.J)
-return new A.Fb(r.gDd(),A.a([A.tr(!0,B.bZo,s,r.gvh(),new A.c9O(a),!1,!1,s),A.tr(!0,B.alK,s,r.glL(),new A.c9P(a,r),!1,!1,s),A.tr(!0,B.xG,s,r.gli(),new A.c9Q(a,r),!1,!1,s),A.tr(!1,B.alv,B.ejS,r.gann(),new A.c9R(),!1,!1,s),A.tr(!0,B.bYZ,s,r.ganx(),new A.c9S(a),!1,!1,s),A.tr(!1,B.alq,s,r.ganA(),new A.c9T(a),!0,!1,"1.0.112 (135)"),A.tr(!1,B.bZN,s,r.ganm(),new A.c9U(a),!1,!1,s)],t.p),!1,s)}}
+return new A.Fb(r.gDd(),A.a([A.tr(!0,B.bZo,s,r.gvh(),new A.c9O(a),!1,!1,s),A.tr(!0,B.alK,s,r.glL(),new A.c9P(a,r),!1,!1,s),A.tr(!0,B.xG,s,r.gli(),new A.c9Q(a,r),!1,!1,s),A.tr(!1,B.alv,B.ejS,r.gann(),new A.c9R(),!1,!1,s),A.tr(!0,B.bYZ,s,r.ganx(),new A.c9S(a),!1,!1,s),A.tr(!1,B.alq,s,r.ganA(),new A.c9T(a),!0,!1,"1.0.113 (136)"),A.tr(!1,B.bZN,s,r.ganm(),new A.c9U(a),!1,!1,s)],t.p),!1,s)}}
 A.c9O.prototype={
 $0(){return A.av(this.a).aT("/topluluk/kurallar",null,t.X)},
 $S:0}
@@ -379177,7 +379176,7 @@ if(p.length!==0)l.push(B.R)
 l.push(B.eGv)
 B.a.j(o,l)
 return o},
-d9Y(a){return new A.Fb(a.gano(),A.a([A.tr(!0,B.alq,null,a.gDd(),new A.exQ(this),!0,!1,"1.0.112 (135)")],t.p),!1,null)},
+d9Y(a){return new A.Fb(a.gano(),A.a([A.tr(!0,B.alq,null,a.gDd(),new A.exQ(this),!0,!1,"1.0.113 (136)")],t.p),!1,null)},
 cfu(a,b){var s,r=this,q=null
 if(b){s=t.p
 return new A.Fb(a.gKg(),A.a([new A.N(B.fN,A.l(A.a([A.v(r.dvX(B.als,a.gqs(),r.gcke(),B.n),1,q),B.ax,A.v(r.cqy(B.ho,a.gAK(),new A.exO(r),B.N,!0),1,q)],s),B.h,q,B.c,B.f,0,q,q),q)],s),!0,q)}return new A.Fb(a.gKg(),A.a([A.tr(!0,B.als,q,a.gqs(),r.gcke(),!1,!1,q),A.tr(!0,B.ho,q,a.gAK(),new A.exP(r),!1,!0,q)],t.p),!0,q)},
@@ -446005,7 +446004,7 @@ s=6
 break
 case 3:s=2
 break
-case 6:s=m!=null&&m>135?8:10
+case 6:s=m!=null&&m>136?8:10
 break
 case 8:j=B.a66
 s=9
@@ -446023,7 +446022,7 @@ s=14
 break
 case 11:s=2
 break
-case 14:j=l!=null&&l>135?B.e2o:B.a65
+case 14:j=l!=null&&l>136?B.e2o:B.a65
 case 9:if(n.x||j.a<=n.e.a){s=1
 break}n.e=j
 n.a3()
