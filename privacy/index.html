@@ -158,7 +158,7 @@ with Google</strong> or <strong>Sign in with Apple</strong>.</p>
 <td>Sign-up or profile completion form — for the age gate and the forum posting limit (§11)</td>
 </tr>
 <tr>
-<td>Google / Apple user identifier (<code>sub</code>)</td>
+<td>Google / Apple user identifier (sub)</td>
 <td>If you signed in with Google or Apple</td>
 </tr>
 <tr>
@@ -312,6 +312,12 @@ necessary for the service to work. If you use "Sign in with Google" in the
 browser, Google's sign-in window is loaded by Google. The trailer in the
 browser version plays in YouTube's cookie-less player (youtube-nocookie.com).
 External links you open from the app are governed by that site's own policy.</p>
+<p>Some in-game portraits (computer-controlled characters and the portrait you
+pick) are loaded from DiceBear (api.dicebear.com); these requests carry your
+device's IP address and a non-personal portrait code. The browser version may
+download its graphics engine (CanvasKit) and fonts for missing characters from
+Google's content servers (gstatic.com); these requests carry your browser's IP
+address.</p>
 <h3>3.11 Friend invitations</h3>
 <p>If you take part in the invitation programme: your invitation code, who
 invited you and whom you invited, which reward stage an invitation reached and
@@ -534,6 +540,18 @@ behalf, on our instructions, and only as much as their task requires:</p>
 <td>Only the rewarded ads <strong>you choose to watch</strong>, and verifying the reward</td>
 <td>USA</td>
 </tr>
+<tr>
+<td><strong>DiceBear</strong> (portrait images)</td>
+<td>Your device's IP address and a non-personal portrait code (the request itself)</td>
+<td>Loading some in-game portraits</td>
+<td>Provider's servers</td>
+</tr>
+<tr>
+<td><strong>Google</strong> — gstatic.com (browser version only)</td>
+<td>Your browser's IP address (the request itself)</td>
+<td>Downloading the graphics engine and fonts</td>
+<td>USA</td>
+</tr>
 </tbody>
 </table>
 <p>We also use an alerting service (ntfy.sh) that notifies our team of system
@@ -553,8 +571,7 @@ club's budget or Sezono Tokens; what you will get is shown on screen before you
 watch. <strong>There are no ads in the iOS app or in the browser version.</strong> These ads
 come through Google AdMob:</p>
 <ul>
-<li>The ad library is not started when the app opens; it is loaded only when you
-  choose to watch an ad.</li>
+<li>An ad is requested and loaded only when you choose to watch one.</li>
 <li>Ads are <strong>not personalised</strong> — there is no interest-based targeting, and
   this setting is sent with every ad request.</li>
 <li><strong>No advertising ID is collected.</strong> Our Android app does not request the

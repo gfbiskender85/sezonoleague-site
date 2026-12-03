@@ -158,7 +158,7 @@ veya <strong>Apple ile giriş</strong>.</p>
 <td>Kayıt veya profil tamamlama formu — yaş kapısı ve forum yazma sınırı için (§11)</td>
 </tr>
 <tr>
-<td>Google / Apple kullanıcı kimliği (<code>sub</code>)</td>
+<td>Google / Apple kullanıcı kimliği (sub)</td>
 <td>Google veya Apple ile giriş yaptıysan</td>
 </tr>
 <tr>
@@ -304,6 +304,12 @@ zorunludur. Tarayıcıda "Google ile giriş"i kullanırsan Google'ın giriş
 penceresi Google tarafından yüklenir. Tarayıcı sürümündeki tanıtım videosu
 YouTube'un çerezsiz oynatıcısıyla (youtube-nocookie.com) gösterilir.
 Uygulamadan açtığın dış bağlantılar ilgili sitenin kendi politikasına tabidir.</p>
+<p>Bazı oyun içi portreler (yapay zekâ karakterleri ve seçtiğin portre)
+DiceBear'dan (api.dicebear.com) yüklenir; bu isteklerde cihazının IP adresi ve
+kişisel olmayan bir portre kodu gider. Tarayıcı sürümü grafik motorunu
+(CanvasKit) ve eksik karakterler için yazı tiplerini Google'ın içerik
+sunucularından (gstatic.com) indirebilir; bu isteklerde tarayıcının IP adresi
+gider.</p>
 <h3>3.11 Arkadaş daveti</h3>
 <p>Davet programına katılırsan: davet kodun, seni kimin davet ettiği ve kimleri
 davet ettiğin, davetin hangi ödül aşamasına ulaştığı ve verilen ödüller,
@@ -526,6 +532,18 @@ talimatımızla, görevleri için gereken kadar veri işler:</p>
 <td>Yalnızca <strong>izlemeyi seçtiğin</strong> ödüllü reklamlar ve ödülün doğrulanması</td>
 <td>ABD</td>
 </tr>
+<tr>
+<td><strong>DiceBear</strong> (portre görselleri)</td>
+<td>Cihazının IP adresi ve kişisel olmayan portre kodu (isteğin kendisi)</td>
+<td>Bazı oyun içi portreleri yüklemek</td>
+<td>Sağlayıcının sunucuları</td>
+</tr>
+<tr>
+<td><strong>Google</strong> — gstatic.com (yalnız tarayıcı sürümü)</td>
+<td>Tarayıcının IP adresi (isteğin kendisi)</td>
+<td>Grafik motorunu ve yazı tiplerini indirmek</td>
+<td>ABD</td>
+</tr>
 </tbody>
 </table>
 <p>Ayrıca sistem arızalarında ekibimize uyarı gönderen bir bildirim servisi
@@ -546,8 +564,7 @@ olabilir; ne kazanacağın izlemeden önce ekranda yazar. <strong>iOS uygulamas�
 tarayıcı sürümünde reklam gösterilmez.</strong> Bu reklamlar Google AdMob üzerinden
 gelir:</p>
 <ul>
-<li>Reklam kütüphanesi uygulama açılışında başlatılmaz; yalnız bir reklamı
-  izlemeyi seçtiğinde yüklenir.</li>
+<li>Reklam yalnız bir reklamı izlemeyi seçtiğinde istenir ve yüklenir.</li>
 <li>Reklamlar <strong>kişiselleştirilmez</strong> — ilgi alanına göre hedefleme yapılmaz, bu
   ayar her reklam isteğinde gönderilir.</li>
 <li><strong>Reklam kimliği toplanmaz.</strong> Android uygulamamız reklam kimliği iznini ve
