@@ -282,3 +282,30 @@ var olan `SoundCue` / `ImzaGecesiCue` kayıtlarını kullanır; pakete 0 bayt, y
 `docs/rules/MAC_YAYIN_REJISI_FE.md` kural 88.
 Ek dilim (2026-11-28): ışık gösterisinde `mac_ses/tribun_beklenti_1`, çıkışta `imza_gecesi/trb_cikis`, takım fotoğrafında
 `imza_gecesi/an_flas` — yine paketteki dosyalar, 0 bayt.
+
+## SES V2 (`v2/`, 2026-12-02 — bayrak `SES_V2`; `docs/rules/SES_SISTEMI_FE.md` kural 25)
+
+Kaynak: ElevenLabs (SFX v3 + Music v2.5; akış `qy26aNsPDUV8Rpz9iiJz`), hamlar `~/Downloads/SEZONO_SES/ham/` (189 üretim, 128 kbps mp3).
+Bu klasördekiler işlenmiş çıktıdır: `python3 tool/audio/build_ses_v2.py` (numpy / scipy + ffmpeg `aac_at`; yardımcılar
+`tool/audio/ses_v2/dsp.py`). Kod kaydı: `SoundCue.v2` · `UiSesV2` · `ImzaGecesiCue.v2` · `MatchBed.v2File` (`sound_service.dart`) ·
+`kMacSesV2` / `SesV2An` (`mac_ses_v2.dart`) · `MusicDirector.menuTemaV2`. Yalnız bayrak açıkken yüklenir; bayrak web + kapalı-test + mağazada açık
+(79 `.m4a`, 3.037 KB + `spiker_zaman.json`). Üretim sırasında dosyalar DİNLENMEDİ — hedefler ölçüyle tutturuldu; **İskender 2026-12-02'de
+dinleyip onayladı** («bu sesler daha iyi»). Aday listesi ve yedekler `~/Downloads/SEZONO_SES/03_adaylar.md`. İmza Gecesi teması V2'de `v2/muz_tema`.
+Müzik lisansı koşullu (ElevenLabs Music Terms: «Indie Game» eşiği) — `docs/rules/SES_SISTEMI_FE.md` TODO.
+
+| Sınıf | Dosya | Hedef | Kodlama |
+|---|---|---|---|
+| arayüz (dokunma, seçim, onay, uyarı, geçiş, perde, kart, para, bildirim, başarı) | 16 | K-ağırlıklı etkin −30 (tık) … −19 dB; 250 Hz üstü pay ≥ %75; ≤ −2,5 dBTP | mono 64 kbps |
+| anlar + İmza Gecesi / Tek Top (çekiç, kötü haber, imza, top sekmesi, kanat, telefon, ekol ×4, kalp atışı) | 11 | etkin −17 … −23 dB; alt uçlu kaynaklarda harmonik taşıma (180-900 Hz) | mono 64 kbps |
+| açılış (`acilis` 12,0 sn · `acilis_kisa` 3,0 sn) | 2 | −16 LUFS, ≤ −2 dBTP; v3 vuruş anları aynen | stereo 96 kbps |
+| menü teması (`muz_tema` 44,1 sn) + maç sonu vurguları | 3 | −17 / −15 / −17 LUFS | stereo 96 kbps |
+| tribün yatakları (`trb_sakin` 41 sn · `trb_gerilim` 37 sn · `trb_cosku` 32 sn) | 3 | −20 LUFS; 2-6 kHz payı %8 / %13 / %14; dikiş örnek düzeyinde sürekli | stereo 72 kbps |
+| tribün tek seferlikleri (gol ×2, yenen gol, ooh ×3, alkış ×2, beklenti ×2, yuhalama ×2, çıkış) | 13 | −18 LUFS (gol −14,5 · çıkış −16) | stereo 64-96 kbps |
+| saha sesleri (pas ×4, şut ×3, uzun vuruş ×3, kafa ×2, ağ ×3, direk ×2, eldiven ×2, kaleci uçuşu ×2, kayma ×3, düşme ×3, düdük ×4) | 31 | etkin −18 dB (pas −19), düdük −16 LUFS; 250 Hz üstü pay ≥ %40-80 | mono 64 kbps |
+
+- Tribün: iki farklı üretim eşit güçlü çapraz geçişle tek döngü (2,5 sn), 3 sn pencereli düzleyici (yinelenen yüksek «olay» törpülenir),
+  yüksek raf (+5 … +6,5 dB @ 2,2 kHz) + zarf-izleyen «hava» katmanı (5-12 kHz). Ham üretimlerde 6 kHz üstü pay ≈ %0,1 idi.
+- Saha sesleri: ham üretimlerin enerjisi 80-250 Hz'de (%60-90); 130 Hz yüksek geçiren + yüksek rafla 250 Hz üstü pay hedefe çekildi.
+  `kafa_2` eldiven kaynağından, `pas_2` / `pas_4` şut / uzun vuruş kaynağından türetildi (kendi üretimleri sessiz ya da alt uçta).
+- Seçim sesleri ve ekol vurguları yeniden örneklemeyle Re majör akor seslerine perdelendi (Fa♯5 · La5 · Re6; Re4 · Fa♯4 · La4 · Re5).
+- `spiker_zaman.json`: `assets/voice/tr` kliplerinin süre + baş / son sessizliği (ms) — `python3 tool/audio/spiker_zaman.py assets/voice/tr assets/audio/v2/spiker_zaman.json`.
