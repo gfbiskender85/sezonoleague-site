@@ -1,14 +1,14 @@
 {
-    "name": "SEZONO",
+    "name": "SEZONO League",
     "short_name": "SEZONO",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#143B2E",
     "theme_color": "#143B2E",
-    "description": "Gerçekçi futbol menajerliği oyunu.",
+    "description": "Live multiplayer football management game.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
-    "lang": "tr",
+    "lang": "en",
     "icons": [
         {"src": "icons/Icon-192.png", "sizes": "192x192", "type": "image/png"},
         {"src": "icons/Icon-512.png", "sizes": "512x512", "type": "image/png"},

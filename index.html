@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
   <!-- `flutter build web --base-href` değeri buraya yazılır. -->
   <base href="/">
@@ -7,43 +7,45 @@
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SEZONO, gerçek menajerlerle yarışılan tek dünyalı futbol menajerlik oyunu. Kulübünü kur, kadronu ve taktiğini yönet, maç gününü canlı yaşa.">
+  <meta name="description" content="One live football world. Take over a club, outsmart real managers in shared leagues, negotiate transfers, and watch live 2D matchday broadcasts.">
   <meta name="theme-color" content="#143B2E">
 
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="SEZONO">
+  <meta name="apple-mobile-web-app-title" content="SEZONO League">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>SEZONO · Futbol menajerlik oyunu</title>
+  <title>SEZONO League — Live Multiplayer Football Manager</title>
   <link rel="canonical" href="https://sezonoleague.com/">
 
-  <!-- Paylaşım önizlemesi + arama motoru (2026-10-17, Açılış Ekranı Panosu
-       karar 9-A; docs/rules/ACILIS_TANITIM_FE.md). Görsel sitenin kökünde
-       (/img/og.jpg, 1200×630). Basın kitindeki key_art KULLANILMAZ (tarih taşır). -->
+  <!-- Global-First OpenGraph & Twitter Card metadata (2026-12-06).
+       Visual asset at /img/og.jpg (1200x630) with cache-busting query. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SEZONO LEAGUE">
-  <meta property="og:title" content="SEZONO · Futbol menajerlik oyunu">
-  <meta property="og:description" content="Kulübünü kur, kadronu ve taktiğini yönet, maç gününü canlı yaşa. Rakip kulüpleri gerçek menajerler yönetir.">
+  <meta property="og:title" content="SEZONO League — Live Multiplayer Football Manager">
+  <meta property="og:description" content="One live football world. Compete against real managers across shared leagues, negotiate transfers, and watch live 2D matchdays.">
   <meta property="og:url" content="https://sezonoleague.com/">
-  <meta property="og:image" content="https://sezonoleague.com/img/og.jpg">
+  <meta property="og:image" content="https://sezonoleague.com/img/og.jpg?v=20261206">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="SEZONO LEAGUE">
-  <meta property="og:locale" content="tr_TR">
-  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image:alt" content="SEZONO League — One Live Football World">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="tr_TR">
   <meta property="og:locale:alternate" content="es_ES">
   <meta property="og:locale:alternate" content="pt_BR">
   <meta property="og:locale:alternate" content="de_DE">
   <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="it_IT">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@sezonogames">
-  <meta name="twitter:title" content="SEZONO · Futbol menajerlik oyunu">
-  <meta name="twitter:description" content="Kulübünü kur, kadronu ve taktiğini yönet, maç gününü canlı yaşa.">
-  <meta name="twitter:image" content="https://sezonoleague.com/img/og.jpg">
+  <meta name="twitter:title" content="SEZONO League — Live Multiplayer Football Manager">
+  <meta name="twitter:description" content="One live football world. Real managers across shared leagues, live 2D matchday broadcasts & tense transfer deals.">
+  <meta name="twitter:image" content="https://sezonoleague.com/img/og.jpg?v=20261206">
+  <meta name="twitter:image:alt" content="SEZONO League — One Live Football World">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -54,7 +56,7 @@
         "name": "SEZONO LEAGUE",
         "alternateName": "SEZONO",
         "url": "https://sezonoleague.com/",
-        "inLanguage": ["tr", "en", "es", "pt", "de", "fr"]
+        "inLanguage": ["en", "tr", "es", "pt", "de", "fr", "it", "id"]
       },
       {
         "@type": "VideoGame",
@@ -62,13 +64,17 @@
         "name": "SEZONO LEAGUE",
         "alternateName": "SEZONO",
         "url": "https://sezonoleague.com/",
-        "image": "https://sezonoleague.com/img/og.jpg",
-        "description": "Gerçek menajerlerle yarışılan tek dünyalı futbol menajerlik oyunu.",
-        "genre": ["Spor", "Futbol menajerliği", "Strateji"],
-        "gamePlatform": "Web tarayıcısı",
+        "image": "https://sezonoleague.com/img/og.jpg?v=20261206",
+        "description": "One live football world where real managers compete in shared leagues with live 2D matchday broadcasts, transfer negotiations, and club finances.",
+        "genre": ["Sports", "Football Management", "Strategy"],
+        "gamePlatform": ["iOS", "Web Browser"],
         "applicationCategory": "GameApplication",
         "playMode": "MultiPlayer",
-        "inLanguage": ["tr", "en", "es", "pt", "de", "fr"],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Mutig Games"
+        },
+        "inLanguage": ["en", "tr", "es", "pt", "de", "fr", "it", "id"],
         "isPartOf": { "@id": "https://sezonoleague.com/#website" }
       }
     ]
@@ -105,11 +111,10 @@
 </head>
 <body>
   <noscript>
-    <h1>SEZONO · Futbol menajerlik oyunu</h1>
-    <p>Bir kulübün başına geç; kadronu kur, taktiğini yaz, maç gününü canlı yaşa.
-    Transfer pazarında oyuncu bul, takımını çalıştır, stadını büyüt.
-    Rakip kulüpleri gerçek menajerler yönetir; ligde, kupada ve Avrupa'da yarış.
-    Oynamak için tarayıcında JavaScript'i aç.</p>
+    <h1>SEZONO League — Live Multiplayer Football Manager</h1>
+    <p>Take over a football club, build your squad, set your tactics, and experience live 2D matchday broadcasts.
+    Scout talent, battle real human managers in the transfer market, grow your stadium, and climb the leagues in one persistent football world.
+    Enable JavaScript in your browser to play.</p>
   </noscript>
   <div id="sezono-splash">
     <div class="kilit">
