@@ -89078,7 +89078,7 @@ for(;;)switch(s){case 0:p=A.J(a,B.q,t.J)
 p.toString
 q=a.Y(t.q).f
 s=2
-return A.k(A.GZ(new A.zL("1.1.0 (164)")),$async$cbv)
+return A.k(A.GZ(new A.zL("1.2.0 (165)")),$async$cbv)
 case 2:q.bP(A.cX(null,null,null,null,null,B.A,null,A.Y(p.garN(),!1,null,null,!1,null,null,null,null),null,B.b2,null,null,null,null,null,null,null,null,null,null))
 return A.E(null,r)}})
 return A.F($async$cbv,r)},
@@ -140981,7 +140981,7 @@ h.toString
 k=a.Y(t.q).f
 n=!1
 p=4
-m=A.x5(null,null,"sezono@mutig.com.tr",null,"subject="+A.dC(2,"Sezono League \u2014 sorun bildirimi (1.1.0 (164), web)",B.b9,!1),null,"mailto")
+m=A.x5(null,null,"sezono@mutig.com.tr",null,"subject="+A.dC(2,"Sezono League \u2014 sorun bildirimi (1.2.0 (165), web)",B.b9,!1),null,"mailto")
 l=null
 s=l!=null?7:9
 break
@@ -320008,7 +320008,7 @@ A.bdr.prototype={
 k(a){return new A.ajA(B.cwV,A.bW(a),null)}}
 A.b_7.prototype={
 k(a){var s=null,r=A.J(a,B.q,t.J),q=r.gEm(),p=A.ro(!0,B.aop,s,r.gtE(),new A.cbw(a),!1,!1,s),o=A.ro(!0,B.aot,s,r.glZ(),new A.cbx(a,r),!1,!1,s),n=A.ro(!0,B.ys,s,r.glw(),new A.cby(a,r),!1,!1,s),m=A.ro(!1,B.aob,B.esX,r.garA(),new A.cbz(),!1,!1,s),l=A.ro(!0,B.ao8,s,r.gQ5(),new A.cbA(a),!1,!1,s),k=r.garz()
-return new A.Fz(q,A.a([p,o,n,m,l,A.lm(A.ro(!1,B.aoN,B.ePc,r.garM(),new A.cbB(a),!0,!1,"1.1.0 (164)"),s,k,s,s)],t.p),!1,s)}}
+return new A.Fz(q,A.a([p,o,n,m,l,A.lm(A.ro(!1,B.aoN,B.ePc,r.garM(),new A.cbB(a),!0,!1,"1.2.0 (165)"),s,k,s,s)],t.p),!1,s)}}
 A.cbw.prototype={
 $0(){return A.ar(this.a).aM("/topluluk/kurallar",null,t.X)},
 $S:0}
@@ -389834,7 +389834,7 @@ l=A.a([B.V],l)
 if(p.length!==0)l.push(new A.Fz(a.garC(),p,!1,m))
 return l},
 dkL(a){var s=null
-return new A.Fz(a.garB(),A.a([A.ro(!0,B.aop,s,a.gtE(),new A.eEi(this),!1,!1,s),A.ro(!0,B.ao8,s,a.gQ5(),new A.eEj(this),!1,!1,s),A.ro(!0,B.c38,s,a.gEm(),new A.eEk(this),!0,!1,"v1.1.0")],t.p),!1,s)},
+return new A.Fz(a.garB(),A.a([A.ro(!0,B.aop,s,a.gtE(),new A.eEi(this),!1,!1,s),A.ro(!0,B.ao8,s,a.gQ5(),new A.eEj(this),!1,!1,s),A.ro(!0,B.c38,s,a.gEm(),new A.eEk(this),!0,!1,"v1.2.0")],t.p),!1,s)},
 cpg(a,b){var s,r,q,p=this,o=null
 if(b){s=a.gLF()
 r=t.p
@@ -460558,7 +460558,7 @@ s=6
 break
 case 3:s=2
 break
-case 6:s=m!=null&&m>164?8:10
+case 6:s=m!=null&&m>165?8:10
 break
 case 8:j=B.a7M
 s=9
@@ -460576,7 +460576,7 @@ s=14
 break
 case 11:s=2
 break
-case 14:j=l!=null&&l>164?B.eb_:B.a7L
+case 14:j=l!=null&&l>165?B.eb_:B.a7L
 case 9:if(n.x||j.a<=n.e.a){s=1
 break}n.e=j
 n.a1()
