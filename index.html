@@ -9,6 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="One live football world. Take over a club, outsmart real managers in shared leagues, negotiate transfers, and watch live 2D matchday broadcasts.">
   <meta name="theme-color" content="#143B2E">
+  <meta name="apple-itunes-app" content="app-id=6841672725, app-argument=https://sezonoleague.com/">
 
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -165,5 +166,256 @@
     })();
   </script>
   <script src="flutter_bootstrap.js?v=1.2.1+166" async></script>
+  <style>
+    #szn-mb-root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif;-webkit-font-smoothing:antialiased}
+    #szn-mb-bar{
+      position:fixed;top:max(10px,env(safe-area-inset-top));left:50%;transform:translate(-50%,-16px);
+      width:min(calc(100% - 20px),440px);z-index:9998;opacity:0;pointer-events:none;
+      display:flex;align-items:center;gap:10px;padding:9px 10px 9px 11px;border-radius:15px;
+      background:linear-gradient(135deg,rgba(16,52,39,.96),rgba(9,30,22,.96));
+      border:1.2px solid rgba(214,161,60,.72);box-shadow:0 12px 30px rgba(3,12,8,.55);
+      color:#FFFDF7;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+      transition:opacity .26s ease,transform .26s ease;box-sizing:border-box;
+    }
+    #szn-mb-bar.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+    #szn-mb-bar img{width:34px;height:34px;border-radius:8px;flex-shrink:0;display:block}
+    #szn-mb-bar .tx{min-width:0;flex:1}
+    #szn-mb-bar .tt{font-size:12.5px;font-weight:800;line-height:1.2;color:#FFFDF7;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+    #szn-mb-bar .bd{display:inline-flex;align-items:center;padding:1.5px 6px;border-radius:999px;background:rgba(244,211,126,.2);border:1px solid rgba(244,211,126,.55);color:#F4D37E;font-size:10.5px;font-weight:800;white-space:nowrap}
+    #szn-mb-bar .sb{font-size:11px;line-height:1.25;color:rgba(255,253,247,.76);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    #szn-mb-bar .cta{
+      flex-shrink:0;text-decoration:none;padding:8px 12px;border-radius:10px;font-size:12px;font-weight:800;
+      background:linear-gradient(135deg,#F0C66B,#C78E26);color:#11231B;border:1px solid #FCE6B0;
+      white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.25);
+    }
+    #szn-mb-bar .cls,#szn-mb-pill .cls{
+      flex-shrink:0;border:0;background:transparent;color:rgba(255,253,247,.65);
+      width:28px;height:28px;border-radius:999px;cursor:pointer;font-size:16px;line-height:1;
+      display:inline-flex;align-items:center;justify-content:center;padding:0;
+    }
+    #szn-mb-bar .cls:hover,#szn-mb-pill .cls:hover{color:#FFFDF7;background:rgba(255,255,255,.12)}
+    #szn-mb-pill{
+      position:fixed;right:16px;bottom:16px;z-index:9998;opacity:0;transform:translateY(10px);pointer-events:none;
+      display:inline-flex;align-items:center;gap:6px;padding:4px 5px 4px 12px;border-radius:999px;
+      background:linear-gradient(135deg,rgba(16,52,39,.95),rgba(9,30,22,.96));
+      border:1.2px solid rgba(214,161,60,.75);box-shadow:0 10px 26px rgba(3,12,8,.5);
+      color:#FFFDF7;transition:opacity .26s ease,transform .26s ease;
+    }
+    #szn-mb-pill.on{opacity:1;transform:translateY(0);pointer-events:auto}
+    #szn-mb-pill .open{
+      border:0;background:transparent;color:#FFFDF7;cursor:pointer;padding:5px 2px;
+      display:inline-flex;align-items:center;gap:7px;font:700 12.5px/1 inherit;
+    }
+    #szn-mb-pill .bd{padding:2px 7px;border-radius:999px;background:rgba(244,211,126,.22);border:1px solid rgba(244,211,126,.55);color:#F4D37E;font-size:11px;font-weight:800}
+    #szn-mb-modal{
+      position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;
+      padding:20px;background:rgba(5,18,13,.76);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+    }
+    #szn-mb-modal.on{display:flex}
+    #szn-mb-card{
+      position:relative;width:min(100%,388px);border-radius:22px;padding:22px 22px 18px;box-sizing:border-box;
+      background:linear-gradient(160deg,#164635 0%,#0C291F 100%);
+      border:1.5px solid rgba(214,161,60,.78);box-shadow:0 24px 56px rgba(0,0,0,.62);
+      color:#FFFDF7;text-align:center;
+    }
+    #szn-mb-card .mcls{
+      position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:999px;border:0;
+      background:rgba(255,255,255,.1);color:#FFFDF7;font-size:18px;cursor:pointer;
+      display:inline-flex;align-items:center;justify-content:center;
+    }
+    #szn-mb-card .mcls:hover{background:rgba(255,255,255,.2)}
+    #szn-mb-card .ey{
+      display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;
+      background:rgba(244,211,126,.18);border:1px solid rgba(244,211,126,.55);
+      color:#F4D37E;font-size:11px;font-weight:800;letter-spacing:.4px;
+    }
+    #szn-mb-card h2{margin:11px 0 6px;font-size:21px;font-weight:800;line-height:1.18;color:#FFFDF7}
+    #szn-mb-card .desc{margin:0 auto 14px;max-width:32ch;font-size:12.8px;line-height:1.45;color:rgba(255,253,247,.82)}
+    #szn-mb-card .qr{
+      width:186px;height:186px;margin:0 auto 14px;padding:8px;border-radius:16px;
+      background:#FFFDF7;border:2px solid #D6A13C;box-shadow:0 10px 26px rgba(0,0,0,.35);
+      display:flex;align-items:center;justify-content:center;box-sizing:border-box;
+    }
+    #szn-mb-card .qr svg{width:100%;height:100%;display:block}
+    #szn-mb-card .stores{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:11px}
+    #szn-mb-card .stbtn{
+      text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;
+      padding:10px 10px;border-radius:12px;background:rgba(255,253,247,.1);
+      border:1px solid rgba(255,253,247,.22);color:#FFFDF7;font-size:12.5px;font-weight:700;
+      transition:background .15s,border-color .15s;
+    }
+    #szn-mb-card .stbtn:hover{background:rgba(244,211,126,.18);border-color:rgba(244,211,126,.65)}
+    #szn-mb-card .foot{font-size:11.2px;color:rgba(255,253,247,.66)}
+  </style>
+  <div id="szn-mb-root" aria-live="polite"></div>
+  <script>
+    (function () {
+      'use strict';
+      var AP = 'https://apps.apple.com/app/sezono-league/id6841672725?ct=web_banner';
+      var PL = 'https://play.google.com/store/apps/details?id=games.sezono';
+      var D = document, N = navigator, W = window;
+
+      function readParam(k) {
+        try {
+          var v = new URLSearchParams(location.search).get(k);
+          if (v) return v;
+          var h = location.hash || '';
+          var qi = h.indexOf('?');
+          if (qi !== -1) return new URLSearchParams(h.slice(qi + 1)).get(k);
+        } catch (e) {}
+        return '';
+      }
+      function clean(s) {
+        return String(s || '').trim().replace(/[^a-zA-Z0-9._-]/g, '').slice(0, 48);
+      }
+
+      // Preserve web attribution across Flutter SPA navigation.
+      var src = clean(readParam('src') || readParam('utm_source'));
+      var camp = clean(readParam('utm_campaign'));
+      var ref = clean(readParam('ref') || readParam('invite'));
+      try {
+        if (src || camp || ref) {
+          sessionStorage.setItem('sezono_web_attr', JSON.stringify({ src: src, campaign: camp, ref: ref }));
+        }
+      } catch (e) {}
+
+      // Skip inside standalone installed PWA.
+      var isStandalone = false;
+      try {
+        isStandalone = Boolean(N.standalone) || (W.matchMedia && W.matchMedia('(display-mode: standalone)').matches);
+      } catch (e) {}
+      if (isStandalone) return;
+
+      var T = {
+        tr: ['SEZONO Mobil', '+50 ◆', 'Canlı maç bildirimi · Aynı hesapla devam', 'Uygulamayı Aç', 'Mobilde Oyna', 'SEZONO’yu Telefonda Oyna', 'QR kodu telefonunla okut. Aynı hesabınla mobil uygulamaya ilk girişinde +50 Sezono Token otomatik yüklenir.', 'Aynı kulüp · Canlı bildirimler · Anında senkron', 'Kapat'],
+        en: ['SEZONO App', '+50 ◆', 'Live match alerts · Same account', 'Get App', 'Play on Mobile', 'Play SEZONO on Your Phone', 'Scan with your phone camera. Sign in with your same account to receive +50 Sezono Tokens automatically.', 'Same club · Live push alerts · Instant sync', 'Close'],
+        de: ['SEZONO App', '+50 ◆', 'Live-Benachrichtigungen · Gleiches Konto', 'Zur App', 'Mobil spielen', 'SEZONO auf dem Handy spielen', 'Mit der Kamera scannen. Melde dich mit demselben Konto an und erhalte automatisch +50 Sezono Token.', 'Gleicher Verein · Live-Alerts · Sofort synchron', 'Schließen'],
+        es: ['App SEZONO', '+50 ◆', 'Alertas en vivo · Misma cuenta', 'Descargar', 'Jugar en móvil', 'Juega SEZONO en tu móvil', 'Escanea con tu cámara. Inicia sesión con tu misma cuenta y recibe +50 Sezono Tokens automáticamente.', 'Mismo club · Alertas en vivo · Sincronización', 'Cerrar'],
+        fr: ['App SEZONO', '+50 ◆', 'Alertes match en direct · Même compte', 'Ouvrir', 'Jouer sur mobile', 'Joue à SEZONO sur mobile', 'Scanne avec ton téléphone. Connecte-toi avec ton compte pour recevoir +50 Sezono Tokens automatiquement.', 'Même club · Alertes live · Synchro instantanée', 'Fermer'],
+        it: ['App SEZONO', '+50 ◆', 'Avvisi match live · Stesso account', 'Scarica', 'Gioca su mobile', 'Gioca a SEZONO sul telefono', 'Inquadra il QR. Accedi con lo stesso account e ricevi automaticamente +50 Sezono Token.', 'Stesso club · Notifiche live · Sincronizzato', 'Chiudi'],
+        pt: ['App SEZONO', '+50 ◆', 'Alertas ao vivo · Mesma conta', 'Baixar', 'Jogar no celular', 'Jogue SEZONO no celular', 'Escaneie com a câmera. Entre com sua mesma conta e ganhe +50 Sezono Tokens automaticamente.', 'Mesmo clube · Alertas ao vivo · Sincronia total', 'Fechar'],
+        ar: ['تطبيق SEZONO', '+50 ◆', 'تنبيهات مباشرة · نفس الحساب', 'تحميل', 'العب على الجوال', 'العب SEZONO على هاتفك', 'امسح رمز QR بكاميرا هاتفك وسجّل بنفس حسابك لتحصل تلقائيًا على +50 Sezono Token.', 'نفس النادي · تنبيهات فورية · مزامنة تلقائية', 'إغلاق']
+      };
+
+      function detectLang() {
+        var q = clean(readParam('lang')).toLowerCase().slice(0, 2);
+        if (T[q]) return q;
+        var list = (N.languages && N.languages.length) ? N.languages : [N.language || 'en'];
+        for (var i = 0; i < list.length; i++) {
+          var c = String(list[i] || '').toLowerCase().slice(0, 2);
+          if (T[c]) return c;
+        }
+        return 'en';
+      }
+
+      var ua = N.userAgent || '';
+      var isIOS = /iPhone|iPad|iPod/i.test(ua) || (N.platform === 'MacIntel' && N.maxTouchPoints > 1);
+      var isAndroid = /Android/i.test(ua);
+      var isMobile = isIOS || isAndroid;
+      var lang = detectLang();
+      var copy = T[lang] || T.en;
+      var dir = lang === 'ar' ? 'rtl' : 'ltr';
+      var root = D.getElementById('szn-mb-root');
+      if (!root) return;
+
+      var playRef = 'utm_source=web_banner' + (src ? '&utm_campaign=' + src : '');
+      var playUrl = PL + '&referrer=' + encodeURIComponent(playRef);
+      var qrSvg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" shape-rendering="crispEdges" role="img" aria-label="QR Code"><path fill="#FFFDF7" d="M0 0h37v37H0z"/><path stroke="#143B2E" d="M2 2.5h7m3 0h1m1 0h1m3 0h1m1 0h4m1 0h1m2 0h7M2 3.5h1m5 0h1m2 0h2m4 0h1m1 0h2m2 0h2m1 0h1m1 0h1m5 0h1M2 4.5h1m1 0h3m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m1 0h6m2 0h1m1 0h3m1 0h1M2 5.5h1m1 0h3m1 0h1m1 0h5m5 0h3m1 0h3m1 0h1m1 0h3m1 0h1M2 6.5h1m1 0h3m1 0h1m1 0h9m1 0h3m1 0h2m2 0h1m1 0h3m1 0h1M2 7.5h1m5 0h1m1 0h2m4 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m5 0h1M2 8.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 9.5h3m1 0h1m3 0h1m4 0h2M2 10.5h1m1 0h5m2 0h1m2 0h3m2 0h1m4 0h1m1 0h1m1 0h5M4 11.5h3m4 0h1m1 0h3m2 0h4m1 0h1m1 0h1m2 0h2m1 0h2m1 0h1M2 12.5h3m3 0h3m1 0h8m2 0h1m4 0h2m1 0h1m1 0h1M2 13.5h3m1 0h2m2 0h1m4 0h1m2 0h3m1 0h4m1 0h1m2 0h3M3 14.5h1m1 0h4m1 0h2m1 0h1m2 0h3m3 0h1m1 0h4m2 0h2m1 0h1M2 15.5h1m1 0h3m2 0h1m3 0h1m3 0h1m1 0h4m2 0h1m1 0h3m1 0h1m1 0h2M2 16.5h9m1 0h1m2 0h5m2 0h3m2 0h2m1 0h2m1 0h1M2 17.5h1m4 0h1m2 0h1m1 0h4m1 0h1m3 0h3m1 0h1m1 0h3m2 0h1M2 18.5h5m1 0h1m1 0h10m1 0h1m2 0h4m1 0h3m2 0h1M2 19.5h1m2 0h1m3 0h2m1 0h1m2 0h2m1 0h1m1 0h3m2 0h1m1 0h3m1 0h2m1 0h1M3 20.5h4m1 0h1m4 0h1m3 0h2m1 0h1m1 0h1m3 0h2m1 0h2m1 0h2M3 21.5h1m1 0h2m2 0h3m6 0h1m3 0h12M3 22.5h6m1 0h1m2 0h1m6 0h1m1 0h1m1 0h2m1 0h1m1 0h3M2 23.5h1m2 0h1m1 0h1m3 0h1m1 0h2m2 0h3m2 0h3m3 0h1m2 0h1m2 0h1M2 24.5h1m1 0h1m2 0h2m1 0h1m1 0h1m2 0h1m7 0h2m1 0h1m2 0h3m1 0h1M2 25.5h1m4 0h1m3 0h2m1 0h1m1 0h1m1 0h1m4 0h7m1 0h3M2 26.5h1m2 0h5m6 0h1m2 0h2m1 0h1m1 0h1m1 0h6m1 0h1M10 27.5h1m1 0h3m3 0h6m1 0h2m3 0h1m1 0h1m1 0h1M2 28.5h7m3 0h2m1 0h1m1 0h1m1 0h1m2 0h5m1 0h1m1 0h1m1 0h2M2 29.5h1m5 0h1m1 0h1m1 0h1m3 0h8m1 0h2m3 0h5M2 30.5h1m1 0h3m1 0h1m1 0h1m4 0h4m3 0h1m1 0h1m1 0h6m1 0h2M2 31.5h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h5m1 0h3m2 0h1m1 0h3M2 32.5h1m1 0h3m1 0h1m1 0h2m5 0h3m2 0h2m1 0h2m1 0h2m1 0h1M2 33.5h1m5 0h1m5 0h2m1 0h1m3 0h4m2 0h1m2 0h3M2 34.5h7m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m2 0h4m1 0h1m1 0h1m1 0h1"/></svg>';
+
+      function snoozed(key) {
+        try { return Number(localStorage.getItem(key) || '0') > Date.now(); } catch (e) { return false; }
+      }
+      function snooze(key, hours) {
+        try { localStorage.setItem(key, String(Date.now() + hours * 3600000)); } catch (e) {}
+      }
+
+      var mounted = false;
+      function mount() {
+        if (mounted) return;
+        mounted = true;
+
+        if (isMobile) {
+          if (snoozed('szn_mob_bar_until')) return;
+          var bar = D.createElement('div');
+          bar.id = 'szn-mb-bar';
+          bar.dir = dir;
+          bar.setAttribute('role', 'region');
+          bar.setAttribute('aria-label', copy[0]);
+          bar.innerHTML =
+            '<img src="assets/assets/brand/sezono_mark.png" alt="SEZONO" width="34" height="34">' +
+            '<div class="tx"><div class="tt"><span></span><span class="bd"></span></div><div class="sb"></div></div>' +
+            '<a class="cta" rel="noopener noreferrer"></a>' +
+            '<button type="button" class="cls" aria-label="' + copy[8] + '">&times;</button>';
+          bar.querySelector('.tt span:first-child').textContent = copy[0];
+          bar.querySelector('.bd').textContent = copy[1];
+          bar.querySelector('.sb').textContent = copy[2];
+          var cta = bar.querySelector('.cta');
+          cta.textContent = copy[3];
+          cta.href = isIOS ? AP : playUrl;
+          bar.querySelector('.cls').onclick = function () {
+            snooze('szn_mob_bar_until', 24);
+            bar.classList.remove('on');
+            setTimeout(function () { if (bar.parentNode) bar.remove(); }, 280);
+          };
+          root.appendChild(bar);
+          requestAnimationFrame(function () { bar.classList.add('on'); });
+          return;
+        }
+
+        // Desktop: compact floating pill + QR modal.
+        if (W.innerWidth < 760 || snoozed('szn_desk_pill_until')) return;
+        var pill = D.createElement('div');
+        pill.id = 'szn-mb-pill';
+        pill.dir = dir;
+        pill.innerHTML =
+          '<button type="button" class="open">' +
+            '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F4D37E" stroke-width="2.1" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>' +
+            '<span class="pl"></span><span class="bd"></span>' +
+          '</button>' +
+          '<button type="button" class="cls" aria-label="' + copy[8] + '">&times;</button>';
+        pill.querySelector('.pl').textContent = copy[4];
+        pill.querySelector('.bd').textContent = copy[1];
+
+        var modal = D.createElement('div');
+        modal.id = 'szn-mb-modal';
+        modal.dir = dir;
+        modal.setAttribute('role', 'dialog');
+        modal.setAttribute('aria-modal', 'true');
+        modal.innerHTML =
+          '<div id="szn-mb-card">' +
+            '<button type="button" class="mcls" aria-label="' + copy[8] + '">&times;</button>' +
+            '<span class="ey">✦ ' + copy[1] + ' SEZONO TOKEN</span>' +
+            '<h2></h2><p class="desc"></p>' +
+            '<div class="qr">' + qrSvg + '</div>' +
+            '<div class="stores">' +
+              '<a class="stbtn" target="_blank" rel="noopener noreferrer" href="' + AP + '">App Store</a>' +
+              '<a class="stbtn" target="_blank" rel="noopener noreferrer" href="' + playUrl + '">Google Play</a>' +
+            '</div>' +
+            '<div class="foot"></div>' +
+          '</div>';
+        modal.querySelector('h2').textContent = copy[5];
+        modal.querySelector('.desc').textContent = copy[6];
+        modal.querySelector('.foot').textContent = copy[7];
+
+        function closeModal() { modal.classList.remove('on'); }
+        pill.querySelector('.open').onclick = function () { modal.classList.add('on'); };
+        pill.querySelector('.cls').onclick = function () {
+          snooze('szn_desk_pill_until', 168);
+          pill.classList.remove('on');
+          setTimeout(function () { if (pill.parentNode) pill.remove(); }, 280);
+        };
+        modal.querySelector('.mcls').onclick = closeModal;
+        modal.onclick = function (e) { if (e.target === modal) closeModal(); };
+        D.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
+
+        root.appendChild(pill);
+        root.appendChild(modal);
+        requestAnimationFrame(function () { pill.classList.add('on'); });
+      }
+
+      W.addEventListener('flutter-first-frame', function () { setTimeout(mount, 1400); }, { once: true });
+      setTimeout(mount, 5500);
+    })();
+  </script>
 </body>
 </html>

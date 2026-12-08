@@ -1,0 +1,29 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "NRXU6984MB.com.sezono.league"
+        ],
+        "components": [
+          {
+            "/": "/invite/*",
+            "comment": "SEZONO League manager invite links"
+          },
+          {
+            "/": "/invite",
+            "comment": "SEZONO League manager invite root"
+          },
+          {
+            "/": "/download/*",
+            "comment": "SEZONO League official download links"
+          },
+          {
+            "/": "/download",
+            "comment": "SEZONO League official download root"
+          }
+        ]
+      }
+    ]
+  }
+}
