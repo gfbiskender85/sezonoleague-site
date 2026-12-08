@@ -159,10 +159,13 @@ const rich=(el,s)=>{el.textContent='';ex(s).split('**').forEach((p,i)=>{if(!p)re
 const fbCopy=t=>{try{const e=E('textarea');e.value=t;e.readOnly=true;e.style.cssText='position:fixed;opacity:0;pointer-events:none';D.body.appendChild(e);e.focus();e.select();e.setSelectionRange(0,t.length);const ok=D.execCommand('copy');e.remove();return ok;}catch(x){return false;}};
 const cpText=t=>N.clipboard?.writeText?N.clipboard.writeText(t).catch(()=>fbCopy(t)):Promise.resolve(fbCopy(t));
 let tt;const toast=m=>{const e=$('ts');e.textContent=m;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),2600);};
-const ref=cleanRef(qp('ref')),hasRef=Boolean(ref),os=getOS();
+const cleanSrc=s=>{if(!s)return '';return String(s).trim().replace(/[^a-zA-Z0-9._-]/g,'').slice(0,48);};
+const ref=cleanRef(qp('ref')),hasRef=Boolean(ref),src=cleanSrc(qp('src')||qp('utm_source')),os=getOS();
 let lang=getLang(),copied=false,cur=[];
 const [bi,ba,bw,cw,sg,od,ir,ar,lb,lm]=['bi','ba','bw','cw','sg','od','ir','ar','lb','lm'].map($);
-bi.href=AP;ba.href=hasRef?`${PL}&referrer=utm_source%3Dinvite%26ref%3D${encodeURIComponent(ref)}`:PL;bw.href=hasRef?`${WB}?ref=${encodeURIComponent(ref)}`:WB;
+const playRef=[];if(hasRef){playRef.push('utm_source=invite',`ref=${ref}`);if(src)playRef.push(`utm_campaign=${src}`);}else if(src){playRef.push(`utm_source=${src}`,'utm_medium=social');}
+const webQ=[];if(hasRef)webQ.push(`ref=${encodeURIComponent(ref)}`);if(src)webQ.push(`src=${encodeURIComponent(src)}`);
+bi.href=AP;ba.href=playRef.length?`${PL}&referrer=${encodeURIComponent(playRef.join('&'))}`:PL;bw.href=webQ.length?`${WB}?${webQ.join('&')}`:WB;
 $('gf').hidden=$('cb').hidden=$('sm').hidden=!hasRef;$('di').hidden=hasRef;if(hasRef)tc('cv',ref);
 if(os==='desktop'){
 cw.append(bw,od,sg);od.hidden=false;bw.className='wc dp';sg.className='sr';sg.append(bi,ba);
