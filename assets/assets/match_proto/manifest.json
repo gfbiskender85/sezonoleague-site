@@ -256,6 +256,30 @@
    "grup": "sahne"
   },
   {
+   "ad": "degisiklik_alkis.webp",
+   "bayt": 58204,
+   "sha256": "2eb39383e9dbcecc",
+   "w": 672,
+   "h": 576,
+   "grup": "figur"
+  },
+  {
+   "ad": "degisiklik_elcakma.webp",
+   "bayt": 79600,
+   "sha256": "c933b9c15e2d005a",
+   "w": 448,
+   "h": 1152,
+   "grup": "figur"
+  },
+  {
+   "ad": "degisiklik_yelek.webp",
+   "bayt": 69068,
+   "sha256": "4891641539a35b96",
+   "w": 672,
+   "h": 576,
+   "grup": "figur"
+  },
+  {
    "ad": "ek_atmosfer_flas.webp",
    "bayt": 6734,
    "sha256": "f5466dc2d5559d1d",
@@ -930,6 +954,30 @@
    "w": 280,
    "h": 96,
    "grup": "sahne"
+  },
+  {
+   "ad": "m_degisiklik_alkis.webp",
+   "bayt": 11766,
+   "sha256": "019c91d53c2938dd",
+   "w": 672,
+   "h": 576,
+   "grup": "maske"
+  },
+  {
+   "ad": "m_degisiklik_elcakma.webp",
+   "bayt": 17092,
+   "sha256": "5e9340a1ff321343",
+   "w": 448,
+   "h": 1152,
+   "grup": "maske"
+  },
+  {
+   "ad": "m_degisiklik_yelek.webp",
+   "bayt": 12794,
+   "sha256": "ea5a2fb128f1c8c5",
+   "w": 672,
+   "h": 576,
+   "grup": "maske"
   },
   {
    "ad": "m_ev_a_faul.webp",
@@ -1634,7 +1682,7 @@
  ],
  "toplam": {
   "sahne": 4739958,
-  "figur": 5305038,
-  "maske": 1058280
+  "figur": 5511910,
+  "maske": 1099932
  }
 }
