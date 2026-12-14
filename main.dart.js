@@ -41535,7 +41535,7 @@ a7=b0!=null
 a8=a7&&b0.length!==0?b0:b6
 a9=c2.length
 if(a9===0)b2=b6
-else{B.ac1.t(0,b1)
+else{B.ac0.t(0,b1)
 b2=A.a([],t.V_)
 for(b3=c2.length,b4=0;b4<c2.length;c2.length===b3||(0,A.r)(c2),++b4){b5=c2[b4]
 b2.push(new A.zf(b5.a,b5.d,b5.c,b6))}b2=new A.bhE(f,b2)}a9=A.fNS(b6,b6,f,B.d_2,B.aI,b2,a8,d,b6,a6,b6,b6,!0,b6,a9>=11,a9)
@@ -41544,7 +41544,7 @@ g=A.a([c4.Sx(f,d,h)],g)
 if(c2.length===0)c2=b6
 else c2=new A.aXP(new A.aXQ(l?"AWAY":"HOME",b6,b6,f),new A.aXO(b6,c,b,b6),c2)
 if(a7&&b0.length!==0){r=J.x(r.h(q,"isShadow"),!0)
-r=A.fF8(b6,b6,b6,b6,b6,r,B.ac1.t(0,b1)?b1:b6,7,b6,b6,b6,b6,b0,b6,b6,b6,b6,b6,b6,b6)}else r=b6
+r=A.fF8(b6,b6,b6,b6,b6,r,B.ac0.t(0,b1)?b1:b6,7,b6,b6,b6,b6,b0,b6,b6,b6,b6,b6,b6,b6)}else r=b6
 return A.fF6(B.d_3,a2,n,b6,!0,l,k,4,B.d_4,j,a,i,c,b,a0,a1,a9,c0,a1,new A.aXL(r,new A.aXS(f),new A.aXR(h),g,b6,b6,c2,B.d_5),B.afU)},
 an1:function an1(a,b,c,d,e){var _=this
 _.a=a
@@ -58272,7 +58272,7 @@ for(s=b.z,r=s.length,q=a.aw,p=a.x,o=0;o<s.length;s.length===r||(0,A.r)(s),++o){n
 m=n.a
 if(q.t(0,m))continue
 l=n.b
-if(!B.abZ.t(0,l))continue
+if(!B.abY.t(0,l))continue
 a.bOg(m,l,!1,"UNSTAGED")
 q.G(0,m);++p.e}},
 fSl(a,b){var s
@@ -59827,6 +59827,7 @@ a2[b]=new A.Dy(1,52.5-c*0.5,34)
 for(s=a4*11,a=-1,a0=1e9,m=1;m<11;++m){q=s+m
 if(q===b)continue
 a1=a2[q]
+if(a1==null)continue
 q=a1.b-52.5
 n=a1.c-34
 f=Math.sqrt(q*q+n*n)
@@ -63868,13 +63869,13 @@ A.yU(r,B.etT,"$.plate")
 q=J.G(r)
 p=q.h(r,"benches")
 if(p!=null){if(!e2.b(p))A.iP(c8,c7)
-A.yU(p,B.ac0,c8)
+A.yU(p,B.ac_,c8)
 o=new A.cvl()
 n=A.a([],t.lE)
 for(m=0;m<4;++m)n.push(new A.cvg(e1,m,p,o).$0())
 e1.a=n}l=q.h(r,"tunnel")
 if(l!=null){if(!e2.b(l))A.iP(c9,c7)
-A.yU(l,B.ac0,c9)
+A.yU(l,B.ac_,c9)
 k=new A.cvn()
 n=A.a([],t.l6)
 for(m=0;m<4;++m)n.push(new A.cvh(e1,m,l,k).$0())
@@ -63917,7 +63918,7 @@ a8=J.G(a7)
 a3.p(0,a5,new A.fW(A.rL(a.h(m,0),a4+".inner[0]"),A.rL(a.h(m,1),a4+".inner[1]"),A.rL(a8.h(a7,0),a4+".outer[0]"),A.rL(a8.h(a7,1),a4+".outer[1]")))}a9=a3}else a9=B.Sd
 b0=q.h(r,"seatDepth")
 if(b0!=null){if(!e2.b(b0))A.iP(d5,c7)
-A.yU(b0,B.ac0,d5)
+A.yU(b0,B.ac_,d5)
 q=A.a([],t.n)
 for(n=J.G(b0),m=0;m<4;m=b1){b1=m+1
 c=""+b1
@@ -68150,7 +68151,7 @@ this.a=c},
 dYX:function dYX(a){this.a=a},
 dYY:function dYY(a){this.a=a},
 fdj(a,b){var s,r=!1
-if(b)if(B.ac2.t(0,a))if(a!==B.BH){s=B.a56[a.a].c
+if(b)if(B.ac1.t(0,a))if(a!==B.BH){s=B.a56[a.a].c
 r=s===B.RQ||s===B.aPf||B.abU.t(0,a)}else r=!0
 return r},
 hkF(a,b,c){var s=A.h_5(a,b)
@@ -78456,7 +78457,7 @@ return m-(b>0?0.05:0.3)},
 fwX(a){var s,r,q,p,o=a.e,n=o.a,m=n.a,l=o.c,k=m.length
 if(l>=k)return null
 s=m[l]
-if(o.e&&!o.f){n=s.e
+if(o.e&&!o.f&&s.e!=null){n=s.e
 n.toString
 return new A.V(n,l,"kick")}r=o.d
 q=s.d
@@ -78549,59 +78550,59 @@ m.as+=2}else{p.z=q
 p.at=n.at
 p.x=n.x
 B.a.f4(a.r,o);++m.as}break A}}++r}}},
-hxu(a2,a3){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1=a2.e
-a1.toString
-A.hxs(a2)
-s=a1.r=a3.a
-a1.w=a2.f
-a1.x=a2.a.y?A.fx0(a2,a3):0
-a1.y=a3.R8
-r=a3.c.a
-q=a1.c
-if(r!==q){p=a1.a
+hxu(a3,a4){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2=a3.e
+a2.toString
+A.hxs(a3)
+s=a2.r=a4.a
+a2.w=a3.f
+a2.x=a3.a.y?A.fx0(a3,a4):0
+a2.y=a4.R8
+r=a4.c.a
+q=a2.c
+if(r!==q){p=a2.a
 o=p.a
-if(q<o.length){if(a1.e){p=o[q].e
-p.toString
-a1.z.push(new A.V(q,p,"kick"))}for(n=a1.d,p=a1.z;o=a1.a,m=o.a[q].d,n<m.length;++n){o=m[n]
+if(q<o.length){n=o[q].e
+if(a2.e&&n!=null)a2.z.push(new A.V(q,n,"kick"))
+for(m=a2.d,p=a2.z;o=a2.a,l=o.a[q].d,m<l.length;++m){o=l[m]
 p.push(new A.V(q,o.a,o.b))}q=o}else q=p
-a1.c=r
-a1.d=0
-a1.f=a1.e=!1
-a1.ch=0
+a2.c=r
+a2.d=0
+a2.f=a2.e=!1
+a2.ch=0
 q=q.a
-if(r<q.length){l=q[r]
-if(l.e!=null)a1.e=!0
-else A.bGg(a2,l.a,a2.f,"start",!0)}}q=s==="PASS"
+if(r<q.length){k=q[r]
+if(k.e!=null)a2.e=!0
+else A.bGg(a3,k.a,a3.f,"start",!0)}}q=s==="PASS"
 if(!q&&s!=="CARRY")return
-k=A.fwX(a2)
-if(k==null)return
-j=A.emm(a2,A.T7(a2,a3,!1),k,!1)
-s=A.bGh(a2).a
+j=A.fwX(a3)
+if(j==null)return
+i=A.emm(a3,A.T7(a3,a4,!1),j,!1)
+s=A.bGh(a3).a
 p=s[3]
-o=k.a
-m=j.c
-i=p+3.5*(o-s[0])-(a2.f+m)
-h=3.5*(o-A.bGh(a2).a[0])
-g=Math.max(0.6,0.06*h)
-f=h>0?(a2.f+m-A.bGh(a2).a[3])/h:1
-if(f>1.22)A.hxx(a2,(f-1.1)*h,k)
-else if(i>g&&!j.b&&q&&!a3.ch&&a3.CW===0){e=j.a+1
-d=3.2+A.T7(a2,a3,!1)
-s=e*3.2
-if(i>s+0.5*d&&a3.Q&&a3.as==null&&a1.ch<2&&a2.z===a3.b*11+a3.y){c=Math.min(2-a1.ch,B.d.dv((i-s)/(3*d)))
-for(b=0;b<c;++b){if(!A.hxr(a2,a3))break;++a1.ch
-e+=3}a=a2.w
-if(a!==a3){a1.r=a.a
-a1.y=a.R8
-a0=Math.min(3.2,i/e)
-if(a0>0.1){a.CW=0.2+a0
-a1.x=a.RG=a0;++a1.at
-a1.cx+=a0
-a1.cy=Math.max(a1.cy,a0)}return}}a0=Math.min(3.2,i/e)
-if(a0>0.1){a3.CW=0.2+a0
-a1.x=a3.RG=a0;++a1.at
-a1.cx+=a0
-a1.cy=Math.max(a1.cy,a0)}}},
+o=j.a
+l=i.c
+h=p+3.5*(o-s[0])-(a3.f+l)
+g=3.5*(o-A.bGh(a3).a[0])
+f=Math.max(0.6,0.06*g)
+e=g>0?(a3.f+l-A.bGh(a3).a[3])/g:1
+if(e>1.22)A.hxx(a3,(e-1.1)*g,j)
+else if(h>f&&!i.b&&q&&!a4.ch&&a4.CW===0){d=i.a+1
+c=3.2+A.T7(a3,a4,!1)
+s=d*3.2
+if(h>s+0.5*c&&a4.Q&&a4.as==null&&a2.ch<2&&a3.z===a4.b*11+a4.y){b=Math.min(2-a2.ch,B.d.dv((h-s)/(3*c)))
+for(a=0;a<b;++a){if(!A.hxr(a3,a4))break;++a2.ch
+d+=3}a0=a3.w
+if(a0!==a4){a2.r=a0.a
+a2.y=a0.R8
+a1=Math.min(3.2,h/d)
+if(a1>0.1){a0.CW=0.2+a1
+a2.x=a0.RG=a1;++a2.at
+a2.cx+=a1
+a2.cy=Math.max(a2.cy,a1)}return}}a1=Math.min(3.2,h/d)
+if(a1>0.1){a4.CW=0.2+a1
+a2.x=a4.RG=a1;++a2.at
+a2.cx+=a1
+a2.cy=Math.max(a2.cy,a1)}}},
 hxr(a,b){var s,r,q,p,o,n,m,l,k=b.b,j=a.CW,i=k*11,h=j[i+b.y],g=A.a([],t.R9)
 for(s=1;s<11;++s){r=j[i+s]
 if(s===b.y||s===b.z||r.fy||r.k2)continue
@@ -78663,46 +78664,45 @@ if(s<0)i=0
 else i=s>150?150:s
 b.hi=i>0?A.or(B.d.au(i,1)):null
 b.ij=Math.max(i+9,22);++h.ax},
-hxv(a,b){var s,r,q,p,o,n,m,l,k,j,i,h=a.e,g=h.c,f=h.a.a
-if(g>=f.length)return
-s=f[g]
-f=!1
-if(h.e)if(!h.f)if(a.y1==null){r=a.w
-if(r!=null)if(r.c.a===g){g=r.a
-g=g!=="INJURY"&&g!=="STAGE"}else g=f
-else g=f}else g=f
-else g=f
-else g=f
-if(g){g=a.ch
-f=g.length
+hxv(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g=a.e,f=g.c,e=g.a.a
+if(f>=e.length)return
+s=e[f]
+e=!1
+if(g.e)if(!g.f)if(a.y1==null){r=a.w
+if(r!=null)if(r.c.a===f){f=r.a
+f=f!=="INJURY"&&f!=="STAGE"}else f=e
+else f=e}else f=e
+else f=e
+else f=e
+if(f){f=a.ch
+e=f.length
 p=b
-for(;;){if(!(p<f)){q=null
-break}r=g[p]
+for(;;){if(!(p<e)){q=null
+break}r=f[p]
 o=r.b
 if(o==="PASS_CONTACT"||o==="SHOT_CONTACT"){q=r.a
 break}++p}if(q==null&&a.w.a==="CROSS"&&a.z<0&&a.dx<0){n=a.ax
-g=n.d
-f=n.e
+f=n.d
+e=n.e
 r=n.f
-if(Math.sqrt(g*g+f*f+r*r)>4)q=a.f}if(q!=null){h.e=!1
-if(h.c>0){g=s.e
-g.toString
-A.bGg(a,g,q,"kick",!s.f)}}}for(g=a.ch,f=s.d,r=h.z,p=b;p<g.length;++p){m=h.d
-o=f.length
-if(m>=o)break
-l=g[p]
-k=l.b
-j=k==="SHOT_CONTACT"?"shot":null
-if(k==="SAVE"&&l.d==="claim")j="claim"
-if(k==="FOUL")j="foul"
-if(j==null)continue
-for(i=m;i<o;++i){if(f[i].b!==j)continue
-for(;m<i;++m){o=h.c
-k=f[m]
-r.push(new A.V(o,k.a,k.b))}if(h.e)h.f=h.e=!1
-A.bGg(a,f[i].a,l.a,j,!1)
-h.d=i+1
-h.ch=0
+if(Math.sqrt(f*f+e*e+r*r)>4)q=a.f}if(q!=null){f=g.e=!1
+m=s.e
+if(g.c>0?m!=null:f)A.bGg(a,m,q,"kick",!s.f)}}for(f=a.ch,e=s.d,r=g.z,p=b;p<f.length;++p){l=g.d
+o=e.length
+if(l>=o)break
+k=f[p]
+j=k.b
+i=j==="SHOT_CONTACT"?"shot":null
+if(j==="SAVE"&&k.d==="claim")i="claim"
+if(j==="FOUL")i="foul"
+if(i==null)continue
+for(h=l;h<o;++h){if(e[h].b!==i)continue
+for(;l<h;++l){o=g.c
+j=e[l]
+r.push(new A.V(o,j.a,j.b))}if(g.e)g.f=g.e=!1
+A.bGg(a,e[h].a,k.a,i,!1)
+g.d=h+1
+g.ch=0
 break}}},
 aiC(a,b){var s=!1
 if(a.a.Q)if(a.c&&!B.am.t(0,"S38"))if(b.d==="FREE_KICK")if(b.kM){s=b.hB
@@ -82510,7 +82510,7 @@ return s},
 fSD(a,b){var s,r,q,p,o,n,m,l=a.e,k=l.a,j=k.a,i=l.c,h=j.length
 if(i>=h)return null
 s=j[i]
-if(l.e&&!l.f){k=s.e
+if(l.e&&!l.f&&s.e!=null){k=s.e
 k.toString
 r=new A.V(k,i,"kick")}else{q=l.d
 p=s.d
@@ -86380,7 +86380,7 @@ b2=d}else b2=!0
 else b2=!1;(b2?a4:a5).push(b0)
 if(b1==null)continue
 d=b1.b
-if(B.abX.t(0,d)||d==="BIG_CHANCE_MISS"){b3=b1.a
+if(B.ac2.t(0,d)||d==="BIG_CHANCE_MISS"){b3=b1.a
 a8=a8==null?b3:Math.min(a8,b3)}if(d==="FOUL"&&!b2){b4=b1.a
 a6=a6==null?b4:Math.min(a6,b4)}if(d==="KICK_OFF"||d==="CORNER"||d==="FREE_KICK"||d==="THROW_IN"||d==="GOAL_KICK")a7=b1.a}b5=A.bg(f1.h(0,"t"))
 h=A.bg(f1.h(0,"d"))
@@ -86659,7 +86659,7 @@ b3.p(0,"sh",b4==null?-1:b4)
 b4=b2.h(0,"tk")
 b3.p(0,"tk",b4==null?-1:b4)
 b3.p(0,"cell",b2.h(0,"cell"))
-b3.p(0,"t",A.or(B.d.au(B.abX.t(0,b2.h(0,c6))?a1:c,3)))
+b3.p(0,"t",A.or(B.d.au(B.ac2.t(0,b2.h(0,c6))?a1:c,3)))
 b3.p(0,"i",b2.h(0,"i"))
 if(b2.h(0,c7)!=null&&A.bf(b2.h(0,c7)).length!==0)b3.p(0,c7,b2.h(0,c7))
 b4=!1
@@ -86724,7 +86724,7 @@ if(b2==null)continue
 b3=J.G(b2)
 b4=A.bg(b3.h(b2,"ft"))
 b5=A.bf(b3.h(b2,"k"))
-if(B.abX.t(0,b5)||b5==="BIG_CHANCE_MISS")b6=b5==="SAVE"&&J.x(b0.h(a9,"note"),"CLAIM")?"claim":"shot"
+if(B.ac2.t(0,b5)||b5==="BIG_CHANCE_MISS")b6=b5==="SAVE"&&J.x(b0.h(a9,"note"),"CLAIM")?"claim":"shot"
 else if(b5==="FOUL")b6="foul"
 else{if((b5==="YELLOW_CARD"||b5==="RED_CARD")&&A.hpt(c,r)){a5.push(b1)
 continue}else if(a7&&b5==="PENALTY_AWARDED"){a4.push(b1)
@@ -100471,7 +100471,7 @@ e=q.$1(s.h(a3,"wins"))
 d=q.$1(s.h(a3,"draws"))
 c=q.$1(s.h(a3,"losses"))
 q=q.$1(s.h(a3,"winRate"))
-b=B.ac1.t(0,p)?p:a2
+b=B.ac0.t(0,p)?p:a2
 a=A.c4(s.h(a3,"archetypeLabel"))
 a0=J.x(s.h(a3,"isBot"),!0)
 a1=J.x(s.h(a3,"isBot"),!0)?a2:A.apn(s.h(a3,"deskHabit"))
@@ -142509,7 +142509,7 @@ d72:function d72(){},
 d73:function d73(){},
 hEK(a){var s,r,q=A.z(a,"I","\u0131"),p=A.z(q,"\u0130","i").toLowerCase()
 for(s=p.length-1;s>=0;--s){r=p[s]
-if(B.UD.t(0,r)||B.ac_.t(0,r))return r}return null},
+if(B.UD.t(0,r)||B.abZ.t(0,r))return r}return null},
 hEf(a){var s,r,q,p,o=A.z(a,"I","\u0131"),n=B.k.bV(A.z(o,"\u0130","i").toLowerCase(),A.b5("\\s+",!0,!1,!1))
 if(n.length<2)return!1
 s=B.a.gZ(n)
@@ -142519,7 +142519,7 @@ if(o<3)return!1
 r=s[o-3]
 q=s[o-2]
 p=s[o-1]
-return(B.UD.t(0,r)||B.ac_.t(0,r))&&q==="s"&&B.etI.t(0,p)},
+return(B.UD.t(0,r)||B.abZ.t(0,r))&&q==="s"&&B.etI.t(0,p)},
 fDb(a,b,c){var s,r,q,p,o,n,m,l,k,j=B.k.D(a),i=j.length
 if(i===0)return j
 s=A.hEK(j)
@@ -142528,7 +142528,7 @@ q=r?!0:B.UD.t(0,s)
 p=!r&&A.ea(["o","\xf6","u","\xfc"],t.N).t(0,s)
 r=A.z(j,"I","\u0131")
 o=B.k.bx(A.z(r,"\u0130","i").toLowerCase(),i-1)
-n=B.UD.t(0,o)||B.ac_.t(0,o)
+n=B.UD.t(0,o)||B.abZ.t(0,o)
 m=B.euL.t(0,o)
 if(c&&n&&A.hEf(j)){if(q)l=p?"u":"\u0131"
 else l=p?"\xfc":"i"
@@ -290743,7 +290743,7 @@ f.cfI(r.a,r.b)
 s.push(f)}s=A.a1(a.a.z,t.C6)
 B.a.az(s,new A.cuN())
 for(r=s.length,p=a.k3,d=0;d<s.length;s.length===r||(0,A.r)(s),++d){c=s[d]
-if(B.abZ.t(0,c.b))continue
+if(B.abY.t(0,c.b))continue
 p.push(new A.a2s(c))}s=a.b.a
 b=s.length!==0?B.a.gM(s):a0
 s=a.cx
@@ -291253,7 +291253,7 @@ for(r=l.k3,q=r.length,p=0;p<r.length;r.length===q||(0,A.r)(r),++p)s.G(0,r[p].a.a
 q=A.a1(k.z,t.C6)
 B.a.az(q,new A.cuT())
 for(o=q.length,p=0;p<q.length;q.length===o||(0,A.r)(q),++p){n=q[p]
-if(B.abZ.t(0,n.b)||s.t(0,n.a))continue
+if(B.abY.t(0,n.b)||s.t(0,n.a))continue
 m=new A.a2s(n)
 if(n.d<l.Q-0.000001)m.b=!0
 r.push(m)
@@ -301892,7 +301892,7 @@ q=s}return q},
 gcUi(){var s=this.a,r=s.f
 return r!==!1&&!s.r&&!s.ax&&this.gcmZ()>0},
 e9f(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9=this,b0=null,b1="karsilasma"
-a9.e=A.h0D(A.h0E(a9.a.cx).oy(0,B.ac2))
+a9.e=A.h0D(A.h0E(a9.a.cx).oy(0,B.ac1))
 s=a9.a
 r=s.cx
 q=s.cy
@@ -305061,24 +305061,32 @@ coY(a){var s=this,r=++s.id,q=s.z
 if((q==null?null:q.f)===!1)++s.p3
 s.k1=Math.min(B.n.qG(1,Math.min(r-1,8)),16)
 A.Fa("bant","onarilamadi#"+r+":"+a,null)},
-c_m(){var s,r,q,p,o,n,m,l=this,k=l.z,j=l.fr,i=l.fx
-if(k==null||j==null||i==null)return l.p2=!1
-s=t.g.a(j.h(0,"poss"))
+c_m(){var s,r,q,p,o,n,m,l,k,j,i=this,h=i.z,g=i.fr,f=i.fx
+if(h==null||g==null||f==null)return i.p2=!1
+s=t.g.a(g.h(0,"poss"))
 r=s==null?null:J.bx(s)
 if(r==null)r=0
-s=i.Q
+s=f.Q
 q=Math.min(r,s.length)
-p=l.y.$0()
-if(p==null||q===0)o=null
+p=i.y.$0()
+o=h.Q
+n=!1
+if(!i.y2)if(o.length===r+1){if(r<s.length)m=(B.a.gZ(o).f==="DEVRE"||B.a.gZ(o).f==="MAC_SONU")&&Math.abs(B.a.gZ(o).x-s[r].a)<0.1&&Math.abs(B.a.gZ(o).y-s[r].b)<0.1
+else m=n
+n=m}l=null
+if(!(p==null))if(n){s=s[r]
+s=p-(s.a+s.b)
+l=s}else{if(q===0)s=l
 else{s=s[q-1]
-o=p-(s.a+s.b)}if(l.y2)n=o!=null&&o>0?1:0
-else n=k.Q.length-r
-s=l.p2
-m=A.hQv(n,o,s)
-if(m===s)return!1
-l.p2=m
-if(m){s=o==null?"":"/"+B.d.L(o)+"sn"
-s="geride:"+n+"z"+s}else s="yetisti"
+s=p-(s.a+s.b)}l=s}if(n)k=0
+else if(i.y2){s=l!=null&&l>0?1:0
+k=s}else{s=o.length-r
+k=s}s=i.p2
+j=A.hQv(k,l,s)
+if(j===s)return!1
+i.p2=j
+if(j){s=l==null?"":"/"+B.d.L(l)+"sn"
+s="geride:"+k+"z"+s}else s="yetisti"
 A.Fa("bant",s,null)
 return!0},
 d9d(){var s=this,r=s.ch
@@ -307264,7 +307272,7 @@ return s.a.ezb(s.b,b,s.c,s.d)},
 $S:186}
 A.dZp.prototype={
 $3(a,b,c){var s,r,q,p,o,n,m,l,k,j,i=this,h=null
-if(!i.b&&!B.ac2.t(0,i.c)&&b==null){s=i.a.a
+if(!i.b&&!B.ac1.t(0,i.c)&&b==null){s=i.a.a
 r=s.Q
 return A.aq(16,new A.bBZ(s.c,i.e,new A.h("kunye-"+A.T(i.d.b),t.O)),h,h,r+8,h,h,h)}s=i.a
 r=s.a
@@ -322043,19 +322051,22 @@ r=r.f
 q=n.w
 if(r-q>=59.999999999){n.r=o
 n.d2g()}}return s},
-bCl(a,b){var s,r,q,p,o=this,n=A.fN9(b)
-if(n.b.ax.length<o.d.b.ax.length)return!1
-s=B.a.gZ(o.gaQV()).a[3]-0.1
-r=o.f
-q=r.length
-p=q-1
-for(;;){if(!(p>0&&r[p].a>s))break;--p}B.a.Ll(r,p+1,q)
-o.d=n
-o.x=!1
-q=A.fCv(r[p],n)
-o.e=q
-o.r=q.e.b.length
-o.w=r[p].a
+bCl(a,b){var s,r,q,p=this,o=A.fN9(b),n=o.b.ax.length,m=p.d.b,l=m.ax,k=l.length
+if(n<k)return!1
+s=m.z&&k!==0?B.a.gZ(l).a:1073741824
+r=B.a.gZ(p.gaQV()).a[3]-0.1
+n=p.f
+m=n.length
+q=m-1
+for(;;){if(q>0){l=n[q]
+l=l.a>r||l.c>s}else l=!1
+if(!l)break;--q}B.a.Ll(n,q+1,m)
+p.d=o
+p.x=!1
+m=A.fCv(n[q],o)
+p.e=m
+p.r=m.e.b.length
+p.w=n[q].a
 return!0}}
 A.cOO.prototype={
 $1(a){return a.c.a>this.a},
@@ -346315,8 +346326,8 @@ q===$&&A.e()
 q=q.c.gkQ()
 p=q.gf_(q)
 o=A.hkH(s)
-if(o.length!==0&&!B.abY.t(0,o))n=o
-else n=p.length===0||B.abY.t(0,p)?B.lN[B.n.A(r,0,4)]:p
+if(o.length!==0&&!B.abX.t(0,o))n=o
+else n=p.length===0||B.abX.t(0,p)?B.lN[B.n.A(r,0,4)]:p
 m=B.b2u.t(0,n)||B.k.ar(n,"/settings/")||B.k.ar(n,"/dev/")?-1:r
 q=A.bL(a7,!0,t.d)
 l=q.f
@@ -495411,7 +495422,7 @@ if(o!=="/welcome")s=o==="/splash"||o==="/acilis"||o==="/imza-gecesi"||o==="/logi
 else s=!0
 if(s)return q.c.$1(B.u8)
 if($.HS().a||o==="/match-room"||B.k.ar(o,"/match-room/")||B.k.ar(o,"/match-room?"))return q.c.$1(B.u8)
-if($.bX_().a||o.length===0||B.abY.t(0,o)||o==="/dunya-secici"||o==="/manager/profile-setup"||B.k.ar(o,"/dev/")||B.k.ar(o,"/test/"))return q.a.ezd(a,q.e,q.c.$1(B.u8))
+if($.bX_().a||o.length===0||B.abX.t(0,o)||o==="/dunya-secici"||o==="/manager/profile-setup"||B.k.ar(o,"/dev/")||B.k.ar(o,"/test/"))return q.a.ezd(a,q.e,q.c.$1(B.u8))
 o=q.e.b
 s=q.f
 r=s!=null&&!s.a
@@ -513550,7 +513561,7 @@ if(s==null){throw"DeferredLoading state error: code with hash '"+a+"' was not lo
 v.deferredInitialized[a]=true},
 deferredLibraryParts:{hv4:[0]},
 deferredPartUris:["main.dart.js_1.part.js"],
-deferredPartHashes:["LhXz1vIU5twxfVOLSPS+iHNShfc="],
+deferredPartHashes:["cSWycCs/OleEynlfY6MJ1Tjhqhg="],
 typeUniverse:{eC:new Map(),tR:{},eT:{},tPV:{},sEA:[]},
 mangledGlobalNames:{w:"int",v:"double",eM:"num",q:"String",O:"bool",cy:"Null",a_:"List",ao:"Object",ah:"Map",bZ:"JSObject"},
 mangledNames:{},
@@ -515185,8 +515196,8 @@ B.bqS=new A.d8t()
 B.h9=new A.R(B.cr,[],t.w)
 B.fp5=new A.d8z()
 B.aiu=new A.d8C()
-B.dEJ={amp:0,apos:1,gt:2,lt:3,quot:4}
-B.diy=new A.R(B.dEJ,["&","'",">","<",'"'],t.w)
+B.dEI={amp:0,apos:1,gt:2,lt:3,quot:4}
+B.diy=new A.R(B.dEI,["&","'",">","<",'"'],t.w)
 B.aiv=new A.bpL()
 B.DV=new A.bqD()
 B.kM=new A.bqE()
@@ -526189,12 +526200,12 @@ B.aJ2=s([B.nk,B.N7,B.t_],A.aG("U<IH>"))
 B.am=new A.bM(B.cr,0,t.M)
 B.dST=new A.abo(0,"none")
 B.eyP=new A.a0F(1,B.uO,!1,0,!1,!1,!1,!1,B.am,!1,!1,B.dST,0,1,!1,!1)
-B.dFn={e:0,w:1}
-B.euJ=new A.bM(B.dFn,2,t.M)
+B.dFm={e:0,w:1}
+B.euJ=new A.bM(B.dFm,2,t.M)
 B.dSU=new A.abo(1,"frontCordon")
 B.eyO=new A.a0F(2,B.ri,!1,1,!1,!1,!0,!1,B.euJ,!0,!1,B.dSU,0,2,!0,!1)
-B.dGm={s:0,e:1}
-B.esS=new A.bM(B.dGm,2,t.M)
+B.dGl={s:0,e:1}
+B.esS=new A.bM(B.dGl,2,t.M)
 B.dSV=new A.abo(2,"ringCordon")
 B.eyN=new A.a0F(3,B.ri,!1,2,!1,!0,!0,!0,B.esS,!0,!0,B.dSV,1,3,!0,!0)
 B.dDe={n:0,e:1,s:2,w:3}
@@ -526600,8 +526611,8 @@ B.de9=new A.a9V(B.aOI,2,!0,0.16,!1,6,!1,!1,7,3,1,"m")
 B.dea=new A.a9V(B.aOJ,2,!0,0.14,!0,10,!0,!1,8,4,1,"l")
 B.deb=new A.a9V(B.a6W,1,!0,0.2,!1,4,!1,!1,4,2,0.55,"m")
 B.dec=new A.a9V(B.aOH,1,!1,0,!1,4,!1,!0,2,1,0.3,"s")
-B.dGh={replay:0}
-B.dne=new A.R(B.dGh,[!0],A.aG("R<q,ao>"))
+B.dGg={replay:0}
+B.dne=new A.R(B.dGg,[!0],A.aG("R<q,ao>"))
 B.ded=new A.auk(B.dne,B.am)
 B.wU=new A.a9X(0,"calm")
 B.aOL=new A.a9X(1,"joy")
@@ -526853,7 +526864,7 @@ B.aPv=new A.R(B.dGN,["basari","oyunAkli","caliskanlik","kadroYonetimi","transfer
 B.I={other:0}
 B.a83=new A.R(B.I,["0G"],t.w)
 B.dgN=new A.aP([9,B.a83],t.D)
-B.dEt={"stadyum_l10.webp":0,"stadyum_l7.webp":1,"stadyum_l4.webp":2,"stadyum_l1.webp":3}
+B.dEs={"stadyum_l10.webp":0,"stadyum_l7.webp":1,"stadyum_l4.webp":2,"stadyum_l1.webp":3}
 B.cCf=s([486.7,717.3,683.3,663.3,486.7,794.7,197,80],t.n)
 B.cB9=s([316.7,698.7,466.7,718.7,316.7,770.7,150,72],t.n)
 B.aDF=s([B.cCf,B.cB9],t.b)
@@ -526863,7 +526874,7 @@ B.czN=s([B.d6B,B.cGf],t.b)
 B.cOO=s([670,838,870,770,670,888,200,50],t.n)
 B.cLL=s([165,745,345,805,165,800,180,55],t.n)
 B.cGm=s([B.cOO,B.cLL],t.b)
-B.dgO=new A.R(B.dEt,[B.aDF,B.aDF,B.czN,B.cGm],t.TK)
+B.dgO=new A.R(B.dEs,[B.aDF,B.aDF,B.czN,B.cGm],t.TK)
 B.Ih={few:0,many:1,one:2,other:3,two:4,zero:5}
 B.dya=new A.R(B.Ih,["0\xa0\u0622\u0644\u0627\u0641","0\xa0\u0623\u0644\u0641","0\xa0\u0623\u0644\u0641","0\xa0\u0623\u0644\u0641","0\xa0\u0623\u0644\u0641","0\xa0\u0623\u0644\u0641"],t.w)
 B.dq0=new A.R(B.I,["00\xa0\u0623\u0644\u0641"],t.w)
@@ -526894,14 +526905,14 @@ B.dva=new A.R(B.I,["0\xa0\u179b\u17b6\u1793"],t.w)
 B.dwN=new A.R(B.I,["0\xa0\u1794\u17ca\u17b8\u179b\u17b6\u1793"],t.w)
 B.dq4=new A.R(B.I,["0\xa0\u1791\u17d2\u179a\u17b8\u179b\u17b6\u1793"],t.w)
 B.dgR=new A.aP([3,B.dxy,4,B.dtU,6,B.dva,9,B.dwN,12,B.dq4],t.D)
-B.dDL={haberler:0,kadro:1,transfer:2,yonetim:3}
-B.dgS=new A.R(B.dDL,["assets/images/nav/ikon-ana-sayfa.webp","assets/images/nav/ikon-takim.webp","assets/images/nav/ikon-transfer.webp","assets/images/nav/ikon-yonetim.webp"],t.w)
-B.dFt={TEKNIK:0,FIZIKSEL:1,REJENERASYON:2}
+B.dDK={haberler:0,kadro:1,transfer:2,yonetim:3}
+B.dgS=new A.R(B.dDK,["assets/images/nav/ikon-ana-sayfa.webp","assets/images/nav/ikon-takim.webp","assets/images/nav/ikon-transfer.webp","assets/images/nav/ikon-yonetim.webp"],t.w)
+B.dFs={TEKNIK:0,FIZIKSEL:1,REJENERASYON:2}
 B.J9=new A.pT(11,"ball")
 B.Uj=new A.pT(5,"heart")
 B.abk=new A.pT(2,"rest")
-B.dgT=new A.R(B.dFt,[B.J9,B.Uj,B.abk],A.aG("R<q,pT>"))
-B.dEv={SHOT:0,HEADER:1,SAVE:2,GK_CLAIM:3,CLEARANCE:4,TACKLE:5,GK_KICK:6,CROSS:7,CARD:8,GOAL:9,CORNER:10,FREE_KICK:11,THROW_IN:12,PENALTY:13,KICK_OFF:14,SUB:15,FOUL:16,WHISTLE:17}
+B.dgT=new A.R(B.dFs,[B.J9,B.Uj,B.abk],A.aG("R<q,pT>"))
+B.dEu={SHOT:0,HEADER:1,SAVE:2,GK_CLAIM:3,CLEARANCE:4,TACKLE:5,GK_KICK:6,CROSS:7,CARD:8,GOAL:9,CORNER:10,FREE_KICK:11,THROW_IN:12,PENALTY:13,KICK_OFF:14,SUB:15,FOUL:16,WHISTLE:17}
 B.a5l=s([0.3,0.25,0],t.n)
 B.d0L=s([0.35,0.45,0],t.n)
 B.aF9=s([0.2,0.55,1],t.n)
@@ -526913,7 +526924,7 @@ B.cKz=s([0.35,0.3,0],t.n)
 B.cQQ=s([0,1.6,1],t.n)
 B.cEC=s([0.1,0.6,0],t.n)
 B.d3f=s([0,0.2,1],t.n)
-B.dgU=new A.R(B.dEv,[B.a5l,B.d0L,B.aF9,B.aF9,B.QA,B.d5p,B.cW8,B.QA,B.GR,B.cyP,B.a5l,B.a5l,B.QA,B.cKz,B.QA,B.cQQ,B.cEC,B.d3f],A.aG("R<q,a_<v>>"))
+B.dgU=new A.R(B.dEu,[B.a5l,B.d0L,B.aF9,B.aF9,B.QA,B.d5p,B.cW8,B.QA,B.GR,B.cyP,B.a5l,B.a5l,B.QA,B.cKz,B.QA,B.cQQ,B.cEC,B.d3f],A.aG("R<q,a_<v>>"))
 B.dGP={FIZIKSEL:0,REJENERASYON:1,TEKNIK:2,CIFT_KALE:3,DURAN_TOP:4,KALECI_OZEL:5,TAKTIK:6,SAVUNMA:7,HUCUM:8,PRESS:9,FORMASYON:10,OYUN_KURMA:11}
 B.dgV=new A.R(B.dGP,["fiziksel","rejenerasyon","teknik","cift_kale","bireysel","savunma","taktik","savunma","hucum","cift_kale","taktik","taktik"],t.w)
 B.dCB={LEAGUE_CHAMPION_T1:0,LEAGUE_CHAMPION_OTHER:1,PROMOTION:2,DOMESTIC_CUP:3,COSMOS_ELITE:4,COSMOS_SUPER:5,COSMOS_RISING:6,MANAGER_OF_YEAR:7}
@@ -526931,8 +526942,8 @@ B.cB3=s(["FR","BE","MC","SN","CI","CM","DZ","MA","TN"],t.s)
 B.cOH=s(["SA","AE","EG","IQ","JO","KW","QA","BH","OM","LB","SY","YE","LY","SD","PS"],t.s)
 B.cL_=s(["IT","SM","VA"],t.s)
 B.aPx=new A.R(B.dCv,[B.cRN,B.cXG,B.cPi,B.d1a,B.cB3,B.cOH,B.cL_],t.VJ)
-B.dDW={in:0,iw:1,ji:2,jw:3,mo:4,aam:5,adp:6,aue:7,ayx:8,bgm:9,bjd:10,ccq:11,cjr:12,cka:13,cmk:14,coy:15,cqu:16,drh:17,drw:18,gav:19,gfx:20,ggn:21,gti:22,guv:23,hrr:24,ibi:25,ilw:26,jeg:27,kgc:28,kgh:29,koj:30,krm:31,ktr:32,kvs:33,kwq:34,kxe:35,kzj:36,kzt:37,lii:38,lmm:39,meg:40,mst:41,mwj:42,myt:43,nad:44,ncp:45,nnx:46,nts:47,oun:48,pcr:49,pmc:50,pmu:51,ppa:52,ppr:53,pry:54,puz:55,sca:56,skk:57,tdu:58,thc:59,thx:60,tie:61,tkk:62,tlw:63,tmp:64,tne:65,tnf:66,tsf:67,uok:68,xba:69,xia:70,xkh:71,xsj:72,ybd:73,yma:74,ymt:75,yos:76,yuu:77}
-B.jr=new A.R(B.dDW,["id","he","yi","jv","ro","aas","dz","ktz","nun","bcg","drl","rki","mom","cmr","xch","pij","quh","khk","prs","dev","vaj","gvr","nyc","duz","jal","opa","gal","oyb","tdf","kml","kwv","bmf","dtp","gdj","yam","tvd","dtp","dtp","raq","rmx","cir","mry","vaj","mry","xny","kdz","ngv","pij","vaj","adx","huw","phr","bfy","lcq","prt","pub","hle","oyb","dtp","tpo","oyb","ras","twm","weo","tyj","kak","prs","taj","ema","cax","acn","waw","suj","rki","lrr","mtm","zom","yug"],t.w)
+B.dDV={in:0,iw:1,ji:2,jw:3,mo:4,aam:5,adp:6,aue:7,ayx:8,bgm:9,bjd:10,ccq:11,cjr:12,cka:13,cmk:14,coy:15,cqu:16,drh:17,drw:18,gav:19,gfx:20,ggn:21,gti:22,guv:23,hrr:24,ibi:25,ilw:26,jeg:27,kgc:28,kgh:29,koj:30,krm:31,ktr:32,kvs:33,kwq:34,kxe:35,kzj:36,kzt:37,lii:38,lmm:39,meg:40,mst:41,mwj:42,myt:43,nad:44,ncp:45,nnx:46,nts:47,oun:48,pcr:49,pmc:50,pmu:51,ppa:52,ppr:53,pry:54,puz:55,sca:56,skk:57,tdu:58,thc:59,thx:60,tie:61,tkk:62,tlw:63,tmp:64,tne:65,tnf:66,tsf:67,uok:68,xba:69,xia:70,xkh:71,xsj:72,ybd:73,yma:74,ymt:75,yos:76,yuu:77}
+B.jr=new A.R(B.dDV,["id","he","yi","jv","ro","aas","dz","ktz","nun","bcg","drl","rki","mom","cmr","xch","pij","quh","khk","prs","dev","vaj","gvr","nyc","duz","jal","opa","gal","oyb","tdf","kml","kwv","bmf","dtp","gdj","yam","tvd","dtp","dtp","raq","rmx","cir","mry","vaj","mry","xny","kdz","ngv","pij","vaj","adx","huw","phr","bfy","lcq","prt","pub","hle","oyb","dtp","tpo","oyb","ras","twm","weo","tyj","kak","prs","taj","ema","cax","acn","waw","suj","rki","lrr","mtm","zom","yug"],t.w)
 B.ad0=new A.mz(1,"close")
 B.ad5=new A.mz(2,"moveToAbs")
 B.ad6=new A.mz(3,"moveToRel")
@@ -527147,11 +527158,11 @@ B.du2=new A.R(B.I,["\xa4\xa000\u0baa\u0bbf"],t.w)
 B.dzj=new A.R(B.bW,["\xa4\xa0000\u0baa\u0bbf","\xa4000\u0baa\u0bbf"],t.w)
 B.dvn=new A.R(B.I,["\xa4\xa00\u0b9f\u0bbf"],t.w)
 B.dhZ=new A.aP([3,B.dr3,6,B.dos,9,B.dyK,10,B.du2,11,B.dzj,12,B.dvn],t.D)
-B.dGe={"/news":0,"/office":1,"/league_v2":2,"/transfer":3,"/yonetim":4,"/splash":5,"/welcome":6,"/login":7,"/register":8,"/consents":9,"/complete-profile":10,"/forgot-password":11,"/verify-email":12,"/age-restricted":13,"/auth-error":14,"/auth-cancelled":15,"/auth-done":16,"/acilis":17,"/dunya-secici":18,"/oyuna-gir":19,"/takeover":20,"/onboarding":21,"/yeni-kulup":22,"/manager/profile-setup":23,"/elmas":24,"/elmas/ownership":25,"/club-purchase":26,"/buy-club":27,"/president-unlock":28,"/manager-wallet":29,"/match-room/:fixtureId":30,"/mac/senaryo":31,"/match/:fixtureId/stats":32,"/basin-toplantisi":33,"/imza-gecesi":34,"/maca-hazirlik/soyunma-odasi":35,"/maca-hazirlik/son-onay":36,"/seasons/:seasonId/summary":37,"/season-end":38,"/dev/card-test":39,"/dev/crest-text-test":40,"/dev/jersey-mask-test":41,"/dev/stylized-player-test":42,"/test/board-dialog":43,"/yonetim/baskan":44,"/yonetim/analiz":45,"/yonetim/basin":46,"/yonetim/kulup-binasi":47,"/yonetim/antrenor-odasi":48,"/match-tactic":49,"/contracts":50,"/budget":51,"/dashboard":52,"/match/:fixtureId/result":53,"/takim/ilk-11":54,"/takim/dizilis":55,"/takim/kadronu-kur":56,"/takim/kondisyoner":57,"/transfer/desk":58,"/transfer/desk/:sessionId":59,"/transfer/satis-merkezi":60,"/transfer/market":61,"/transfer/offers":62,"/transfer/needs":63,"/leaderboards":64,"/squad":65,"/tactics":66,"/match":67,"/mac":68,"/match-squad":69,"/settings":70,"/mesajlar/:threadKey":71,"/takim/kadro-taktik":72,"/maca-hazirlik/kulube":73,"/club/:clubId/kunye":74,"/lig/tablo":75,"/lig/fikstur":76,"/lig/gol-kralligi":77,"/lig/turkiye-kupasi":78,"/lig/dizin":79,"/lig/avrupa/:cupId":80,"/lig/ulke-siralamasi":81,"/lig/takim-siralamasi":82,"/mac/etkinlikler":83,"/mac/duello":84,"/mac/ozel-kupa":85,"/mac/ozel-kupa/:id":86,"/arkadaslar":87,"/league-old":88,"/ranking":89,"/rankings":90,"/maca-hazirlik":91,"/takim/kadro":92,"/takim/analizler":93,"/takim/rapor":94,"/takim/duzeni":95,"/training":96,"/player/:playerId":97,"/transfer/satis":98,"/transfer/sell/:playerId":99,"/transfer/gecmis":100,"/transfer/auction/:listingId":101,"/transfer/kesif":102,"/transfer/gorusmeler":103,"/transfer/pazar":104,"/transfer/oyuncu-ara":105,"/gozlemci-raporlari":106,"/gozlem-raporu/:id":107,"/arama-raporu/:id":108,"/yonetim/taraftar-haritasi":109,"/yonetim/sponsorluklar":110,"/yonetim/sponsorluklar/is-birlikleri":111,"/yonetim/sponsorluklar/is-birlikleri/:id":112,"/yonetim/stadyum":113,"/yonetim/ticari":114,"/yonetim/muze":115,"/yonetim/antrenman":116,"/yonetim/gozlem-agi":117,"/yonetim/altyapi":118,"/yonetim/finans":119,"/yonetim/finans/bilanco":120,"/yonetim/kunye":121,"/yonetim/personel":122,"/yonetim/saglik":123,"/yonetim/yetki":124,"/taraftarlar":125,"/season-calendar":126,"/season/calendar":127,"/squad-numbers":128,"/league-reputation":129,"/club-identity":130,"/manager":131,"/manager/avatar-editor":132,"/manager/sozlesme":133,"/manager/:userId":134,"/settings/ses":135,"/settings/hakkinda":136,"/settings/notifications-preferences":137,"/topluluk/kurallar":138,"/topluluk/forum":139,"/topluluk/ulke-forumlari":140,"/topluluk/konu/:id":141,"/notifications":142,"/ofis/mesajlar":143,"/finance":144,"/staff":145,"/jobs":146,"/president-profile":147,"/president-authority":148,"/president-applications":149,"/match/:fixtureId/analiz":150,"/quiz":151,"/national-team":152}
+B.dGd={"/news":0,"/office":1,"/league_v2":2,"/transfer":3,"/yonetim":4,"/splash":5,"/welcome":6,"/login":7,"/register":8,"/consents":9,"/complete-profile":10,"/forgot-password":11,"/verify-email":12,"/age-restricted":13,"/auth-error":14,"/auth-cancelled":15,"/auth-done":16,"/acilis":17,"/dunya-secici":18,"/oyuna-gir":19,"/takeover":20,"/onboarding":21,"/yeni-kulup":22,"/manager/profile-setup":23,"/elmas":24,"/elmas/ownership":25,"/club-purchase":26,"/buy-club":27,"/president-unlock":28,"/manager-wallet":29,"/match-room/:fixtureId":30,"/mac/senaryo":31,"/match/:fixtureId/stats":32,"/basin-toplantisi":33,"/imza-gecesi":34,"/maca-hazirlik/soyunma-odasi":35,"/maca-hazirlik/son-onay":36,"/seasons/:seasonId/summary":37,"/season-end":38,"/dev/card-test":39,"/dev/crest-text-test":40,"/dev/jersey-mask-test":41,"/dev/stylized-player-test":42,"/test/board-dialog":43,"/yonetim/baskan":44,"/yonetim/analiz":45,"/yonetim/basin":46,"/yonetim/kulup-binasi":47,"/yonetim/antrenor-odasi":48,"/match-tactic":49,"/contracts":50,"/budget":51,"/dashboard":52,"/match/:fixtureId/result":53,"/takim/ilk-11":54,"/takim/dizilis":55,"/takim/kadronu-kur":56,"/takim/kondisyoner":57,"/transfer/desk":58,"/transfer/desk/:sessionId":59,"/transfer/satis-merkezi":60,"/transfer/market":61,"/transfer/offers":62,"/transfer/needs":63,"/leaderboards":64,"/squad":65,"/tactics":66,"/match":67,"/mac":68,"/match-squad":69,"/settings":70,"/mesajlar/:threadKey":71,"/takim/kadro-taktik":72,"/maca-hazirlik/kulube":73,"/club/:clubId/kunye":74,"/lig/tablo":75,"/lig/fikstur":76,"/lig/gol-kralligi":77,"/lig/turkiye-kupasi":78,"/lig/dizin":79,"/lig/avrupa/:cupId":80,"/lig/ulke-siralamasi":81,"/lig/takim-siralamasi":82,"/mac/etkinlikler":83,"/mac/duello":84,"/mac/ozel-kupa":85,"/mac/ozel-kupa/:id":86,"/arkadaslar":87,"/league-old":88,"/ranking":89,"/rankings":90,"/maca-hazirlik":91,"/takim/kadro":92,"/takim/analizler":93,"/takim/rapor":94,"/takim/duzeni":95,"/training":96,"/player/:playerId":97,"/transfer/satis":98,"/transfer/sell/:playerId":99,"/transfer/gecmis":100,"/transfer/auction/:listingId":101,"/transfer/kesif":102,"/transfer/gorusmeler":103,"/transfer/pazar":104,"/transfer/oyuncu-ara":105,"/gozlemci-raporlari":106,"/gozlem-raporu/:id":107,"/arama-raporu/:id":108,"/yonetim/taraftar-haritasi":109,"/yonetim/sponsorluklar":110,"/yonetim/sponsorluklar/is-birlikleri":111,"/yonetim/sponsorluklar/is-birlikleri/:id":112,"/yonetim/stadyum":113,"/yonetim/ticari":114,"/yonetim/muze":115,"/yonetim/antrenman":116,"/yonetim/gozlem-agi":117,"/yonetim/altyapi":118,"/yonetim/finans":119,"/yonetim/finans/bilanco":120,"/yonetim/kunye":121,"/yonetim/personel":122,"/yonetim/saglik":123,"/yonetim/yetki":124,"/taraftarlar":125,"/season-calendar":126,"/season/calendar":127,"/squad-numbers":128,"/league-reputation":129,"/club-identity":130,"/manager":131,"/manager/avatar-editor":132,"/manager/sozlesme":133,"/manager/:userId":134,"/settings/ses":135,"/settings/hakkinda":136,"/settings/notifications-preferences":137,"/topluluk/kurallar":138,"/topluluk/forum":139,"/topluluk/ulke-forumlari":140,"/topluluk/konu/:id":141,"/notifications":142,"/ofis/mesajlar":143,"/finance":144,"/staff":145,"/jobs":146,"/president-profile":147,"/president-authority":148,"/president-applications":149,"/match/:fixtureId/analiz":150,"/quiz":151,"/national-team":152}
 B.kA=new A.aeO(0,"sekmeKoku")
 B.c_=new A.aeO(2,"gizli")
 B.bR=new A.aeO(1,"altEkran")
-B.a7F=new A.R(B.dGe,[B.kA,B.kA,B.kA,B.kA,B.kA,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR],A.aG("R<q,aeO>"))
+B.a7F=new A.R(B.dGd,[B.kA,B.kA,B.kA,B.kA,B.kA,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.c_,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR,B.bR],A.aG("R<q,aeO>"))
 B.dnN=new A.R(B.I,["0 \u0e1e\u0e31\u0e19"],t.w)
 B.dv_=new A.R(B.I,["0 \u0e2b\u0e21\u0e37\u0e48\u0e19"],t.w)
 B.dp5=new A.R(B.I,["0 \u0e41\u0e2a\u0e19"],t.w)
@@ -527188,11 +527199,11 @@ B.dtj=new A.R(B.I,["0\xa0\u0aae\u0ab9\u0abe\u0aaa\u0aa6\u0acd\u0aae"],t.w)
 B.drd=new A.R(B.I,["0\xa0\u0ab6\u0a82\u0a95\u0ac1"],t.w)
 B.dqH=new A.R(B.I,["0\xa0\u0a9c\u0ab2\u0aa7\u0abf"],t.w)
 B.di2=new A.aP([3,B.dra,5,B.duF,7,B.duc,9,B.dru,11,B.dw1,12,B.dtj,13,B.drd,14,B.dqH],t.D)
-B.dEQ={"stadyum_totem.webp":0}
+B.dEP={"stadyum_totem.webp":0}
 B.cVi=s([88,51,122,67,89.3,156,34,105],t.n)
 B.dbo=s([131.7,63,166,50,131.7,173,34,110],t.n)
 B.cP9=s([B.cVi,B.dbo],t.b)
-B.di3=new A.R(B.dEQ,[B.cP9],t.TK)
+B.di3=new A.R(B.dEP,[B.cP9],t.TK)
 B.dcW=new A.as(33)
 B.dcX=new A.as(34)
 B.dcY=new A.as(35)
@@ -527704,8 +527715,8 @@ B.PQ=new A.tS(B.bG,B.bVm,B.q)
 B.aPB=new A.R(B.qS,[B.ctM,B.GA,B.GA,B.GA,B.GB,B.GB,B.GB,B.PQ,B.PQ,B.PQ,B.GA,B.GA,B.PQ],t.s0)
 B.dDg={EN:0,SC:1}
 B.dii=new A.R(B.dDg,["GB","GB"],t.w)
-B.dDr={down:0,treat:1,signal:2,load:3,sub:4}
-B.aPC=new A.R(B.dDr,[4.55,4.45,1.05,3.25,5.25],t.dW)
+B.dDq={down:0,treat:1,signal:2,load:3,sub:4}
+B.aPC=new A.R(B.dDq,[4.55,4.45,1.05,3.25,5.25],t.dW)
 B.dyI=new A.R(B.bW,["0 \u0c35\u0c47\u0c2f\u0c3f","0 \u0c35\u0c47\u0c32\u0c41"],t.w)
 B.dvt=new A.R(B.I,["00 \u0c35\u0c47\u0c32\u0c41"],t.w)
 B.dzr=new A.R(B.bW,["0 \u0c2e\u0c3f\u0c32\u0c3f\u0c2f\u0c28\u0c4d","0 \u0c2e\u0c3f\u0c32\u0c3f\u0c2f\u0c28\u0c4d\u0c32\u0c41"],t.w)
@@ -527789,7 +527800,7 @@ B.dhg=new A.R(B.dI,["00 mili\xe1rd","00 miliardy","00 mili\xe1rd","00 mili\xe1rd
 B.dhu=new A.R(B.dI,["0 bili\xf3ny","0 bili\xf3na","0 bili\xf3n","0 bili\xf3nov"],t.w)
 B.dhq=new A.R(B.dI,["00 bili\xf3nov","00 bili\xf3na","00 bili\xf3nov","00 bili\xf3nov"],t.w)
 B.dir=new A.aP([3,B.dho,4,B.dhB,6,B.dh9,7,B.dhc,9,B.dhw,10,B.dhg,12,B.dhu,13,B.dhq],t.D)
-B.dDw={"tesis_v2/antrenman_baraka.webp":0,"tesis_v2/antrenman_soyunma.webp":1,"tesis_v2/antrenman_kondisyon.webp":2,"tesis_v2/antrenman_ana_bina.webp":3,"tesis_v2/kubbe_sisme.webp":4,"depo_kucuk.webp":5,"tesis_v2/saha_cim_tam.webp":6,"tesis_v2/saha_sentetik_tam.webp":7,"tesis_v2/saha_kuru_yarim.webp":8,"tesis_v2/saha_kaleci_yarim.webp":9,"tesis_v2/saha_duran_top.webp":10,"tesis_v2/otopark_zemin.webp":11,"tesis_v2/projektor_diregi.webp":12}
+B.dDv={"tesis_v2/antrenman_baraka.webp":0,"tesis_v2/antrenman_soyunma.webp":1,"tesis_v2/antrenman_kondisyon.webp":2,"tesis_v2/antrenman_ana_bina.webp":3,"tesis_v2/kubbe_sisme.webp":4,"depo_kucuk.webp":5,"tesis_v2/saha_cim_tam.webp":6,"tesis_v2/saha_sentetik_tam.webp":7,"tesis_v2/saha_kuru_yarim.webp":8,"tesis_v2/saha_kaleci_yarim.webp":9,"tesis_v2/saha_duran_top.webp":10,"tesis_v2/otopark_zemin.webp":11,"tesis_v2/projektor_diregi.webp":12}
 B.e4L=new A.tf("arazi_v2/antrenman_baraka.webp",!0)
 B.e5G=new A.tf("arazi_v2/antrenman_soyunma.webp",!0)
 B.e5V=new A.tf("arazi_v2/antrenman_kondisyon.webp",!0)
@@ -527803,8 +527814,8 @@ B.e2G=new A.tf("arazi_v2/saha_kaleci_yarim.webp",!1)
 B.dZd=new A.tf("arazi_v2/saha_duran_top.webp",!1)
 B.e3n=new A.tf("arazi_v2/otopark_zemin.webp",!1)
 B.e8I=new A.tf("arazi_v2/projektor_diregi.webp",!1)
-B.a7H=new A.R(B.dDw,[B.e4L,B.e5G,B.e5V,B.e76,B.e5P,B.e1J,B.dZe,B.e4Z,B.e2F,B.e2G,B.dZd,B.e3n,B.e8I],A.aG("R<q,+dosya,maske(q,O)>"))
-B.dE3={ev_a_surme:0,ev_a_pas:1,ev_a_sut:2,ev_a_kayma:3,ev_duran_top_an_a:4}
+B.a7H=new A.R(B.dDv,[B.e4L,B.e5G,B.e5V,B.e76,B.e5P,B.e1J,B.dZe,B.e4Z,B.e2F,B.e2G,B.dZd,B.e3n,B.e8I],A.aG("R<q,+dosya,maske(q,O)>"))
+B.dE2={ev_a_surme:0,ev_a_pas:1,ev_a_sut:2,ev_a_kayma:3,ev_duran_top_an_a:4}
 B.cTg=s([492.9,63.8,6.1],t.n)
 B.cS1=s([568.5,64.5,6],t.n)
 B.cAR=s([641.8,64.4,6],t.n)
@@ -527940,7 +527951,7 @@ B.cCq=s([542,294.5,6.6],t.n)
 B.cLF=s([570.6,294.6,6.6],t.n)
 B.cIs=s([421.9,301.6,6.7],t.n)
 B.cFg=s([B.d1K,B.cO_,B.cEM,B.cTL,B.d86,B.d1G,B.dce,B.cMc,B.cJB,B.cH3,B.cJm,B.dc4,B.cS0,B.cIa,B.cGx,B.d8g,B.cCq,B.cLF,B.cIs],t.b)
-B.dis=new A.R(B.dE3,[B.cOu,B.d5X,B.cNO,B.cF5,B.cFg],t.TK)
+B.dis=new A.R(B.dE2,[B.cOu,B.d5X,B.cNO,B.cF5,B.cFg],t.TK)
 B.dGW={circle:0,path:1,rect:2,polygon:3,polyline:4,ellipse:5,line:6}
 B.aPE=new A.R(B.dGW,[A.hTO(),A.hTR(),A.hTU(),A.hTS(),A.hTT(),A.hTP(),A.hTQ()],A.aG("R<q,qO?(CP)>"))
 B.dCq={VENUE_PARKING:0,VENUE_STORE:1,VENUE_CAFE:2,VENUE_HOTEL:3}
@@ -527962,21 +527973,21 @@ B.C9=new A.xg(7,"leaf")
 B.aV6=new A.xg(8,"sign")
 B.a9N=new A.xg(9,"guard")
 B.div=new A.aP([B.Tt,0.12,B.jv,0.18,B.a9M,0.17,B.C9,1,B.aV6,0.24,B.a9N,0.34],A.aG("aP<xg,v>"))
-B.dG6={kosu6_forvet_uzun:0,kosu6_ortasaha_uzun_sac:1,kosu6_stoper_iri_kel:2,kosu6_kanat_kisa_afro:3,kosu6_defansif_topuz:4,kosu6_kaleci_uzun:5}
-B.diw=new A.R(B.dG6,["forvet_uzun","ortasaha_uzun_sac","stoper_iri_kel","kanat_kisa_afro","defansif_topuz","kaleci_uzun"],t.w)
+B.dG5={kosu6_forvet_uzun:0,kosu6_ortasaha_uzun_sac:1,kosu6_stoper_iri_kel:2,kosu6_kanat_kisa_afro:3,kosu6_defansif_topuz:4,kosu6_kaleci_uzun:5}
+B.diw=new A.R(B.dG5,["forvet_uzun","ortasaha_uzun_sac","stoper_iri_kel","kanat_kisa_afro","defansif_topuz","kaleci_uzun"],t.w)
 B.dGS={PAS_K:0,PAS_G:1,PAS_O:2,PAS_A:3}
 B.dix=new A.R(B.dGS,[10.8,12.96,15.120000000000001,16.200000000000003],t.dW)
-B.dDR={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Esc:49,Escape:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
-B.diz=new A.R(B.dDR,[458907,458873,458978,458982,458833,458832,458831,458834,458881,458879,458880,458805,458801,458794,458799,458800,786544,786543,786980,786986,786981,786979,786983,786977,786982,458809,458806,458853,458976,458980,458890,458876,458875,458828,458791,458782,458783,458784,458785,458786,458787,458788,458789,458790,65717,786616,458829,458792,458798,458793,458793,458810,458819,458820,458821,458856,458857,458858,458859,458860,458861,458862,458811,458863,458864,458865,458866,458867,458812,458813,458814,458815,458816,458817,458818,458878,18,19,392961,392970,392971,392972,392973,392974,392975,392976,392962,392963,392964,392965,392966,392967,392968,392969,392977,392978,392979,392980,392981,392982,392983,392984,392985,392986,392987,392988,392989,392990,392991,458869,458826,16,458825,458852,458887,458889,458888,458756,458757,458758,458759,458760,458761,458762,458763,458764,458765,458766,458767,458768,458769,458770,458771,458772,458773,458774,458775,458776,458777,458778,458779,458780,458781,787101,458896,458897,458898,458899,458900,786836,786834,786891,786847,786826,786865,787083,787081,787084,786611,786609,786608,786637,786610,786612,786819,786615,786613,786614,458979,458983,24,458797,458891,458835,458850,458841,458842,458843,458844,458845,458846,458847,458848,458849,458839,458939,458968,458969,458885,458851,458836,458840,458855,458963,458962,458961,458960,458964,458837,458934,458935,458838,458868,458830,458827,458877,458824,458807,458854,458822,23,458915,458804,21,458823,458871,786850,458803,458977,458981,787103,458808,65666,458796,17,20,458795,22,458874,65667,786994],t.eL)
+B.dDQ={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Esc:49,Escape:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
+B.diz=new A.R(B.dDQ,[458907,458873,458978,458982,458833,458832,458831,458834,458881,458879,458880,458805,458801,458794,458799,458800,786544,786543,786980,786986,786981,786979,786983,786977,786982,458809,458806,458853,458976,458980,458890,458876,458875,458828,458791,458782,458783,458784,458785,458786,458787,458788,458789,458790,65717,786616,458829,458792,458798,458793,458793,458810,458819,458820,458821,458856,458857,458858,458859,458860,458861,458862,458811,458863,458864,458865,458866,458867,458812,458813,458814,458815,458816,458817,458818,458878,18,19,392961,392970,392971,392972,392973,392974,392975,392976,392962,392963,392964,392965,392966,392967,392968,392969,392977,392978,392979,392980,392981,392982,392983,392984,392985,392986,392987,392988,392989,392990,392991,458869,458826,16,458825,458852,458887,458889,458888,458756,458757,458758,458759,458760,458761,458762,458763,458764,458765,458766,458767,458768,458769,458770,458771,458772,458773,458774,458775,458776,458777,458778,458779,458780,458781,787101,458896,458897,458898,458899,458900,786836,786834,786891,786847,786826,786865,787083,787081,787084,786611,786609,786608,786637,786610,786612,786819,786615,786613,786614,458979,458983,24,458797,458891,458835,458850,458841,458842,458843,458844,458845,458846,458847,458848,458849,458839,458939,458968,458969,458885,458851,458836,458840,458855,458963,458962,458961,458960,458964,458837,458934,458935,458838,458868,458830,458827,458877,458824,458807,458854,458822,23,458915,458804,21,458823,458871,786850,458803,458977,458981,787103,458808,65666,458796,17,20,458795,22,458874,65667,786994],t.eL)
 B.diA=new A.aP([2,B.xw,4,B.xv,9,B.aaf,11,B.xw,12,B.xv,13,B.xv,15,B.xw],t.Tg)
-B.dGd={"/ofis/mesajlar":0,"/season-calendar":1,"/season/calendar":2,"/notifications":3,"/quiz":4,"/takim/kadro":5,"/takim/analizler":6,"/takim/rapor":7,"/takim/duzeni":8,"/training":9,"/maca-hazirlik":10,"/squad-numbers":11,"/lig/tablo":12,"/lig/fikstur":13,"/lig/gol-kralligi":14,"/lig/turkiye-kupasi":15,"/lig/dizin":16,"/lig/avrupa/:cupId":17,"/lig/ulke-siralamasi":18,"/lig/takim-siralamasi":19,"/mac/etkinlikler":20,"/mac/duello":21,"/mac/ozel-kupa":22,"/mac/ozel-kupa/:id":23,"/arkadaslar":24,"/league-old":25,"/ranking":26,"/rankings":27,"/league-reputation":28,"/match/:fixtureId/analiz":29,"/national-team":30,"/transfer/satis":31,"/transfer/sell/:playerId":32,"/transfer/gecmis":33,"/transfer/auction/:listingId":34,"/transfer/kesif":35,"/transfer/gorusmeler":36,"/transfer/pazar":37,"/transfer/oyuncu-ara":38,"/gozlemci-raporlari":39,"/gozlem-raporu/:id":40,"/arama-raporu/:id":41,"/yonetim/taraftar-haritasi":42,"/yonetim/sponsorluklar":43,"/yonetim/sponsorluklar/is-birlikleri":44,"/yonetim/sponsorluklar/is-birlikleri/:id":45,"/yonetim/stadyum":46,"/yonetim/ticari":47,"/yonetim/muze":48,"/yonetim/antrenman":49,"/yonetim/gozlem-agi":50,"/yonetim/altyapi":51,"/yonetim/finans":52,"/yonetim/finans/bilanco":53,"/yonetim/kunye":54,"/yonetim/personel":55,"/yonetim/saglik":56,"/yonetim/yetki":57,"/taraftarlar":58,"/club-identity":59,"/finance":60,"/staff":61,"/president-profile":62,"/president-authority":63,"/president-applications":64,"/player/:playerId":65,"/club/:clubId/kunye":66,"/manager":67,"/manager/avatar-editor":68,"/manager/sozlesme":69,"/manager/:userId":70,"/jobs":71,"/settings/ses":72,"/settings/hakkinda":73,"/settings/notifications-preferences":74,"/topluluk/kurallar":75,"/topluluk/forum":76,"/topluluk/ulke-forumlari":77,"/topluluk/konu/:id":78}
-B.diB=new A.R(B.dGd,[0,0,0,0,0,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,null,null,null,null,null,null,null,null,null,null,null,null,null,null],A.aG("R<q,w?>"))
+B.dGc={"/ofis/mesajlar":0,"/season-calendar":1,"/season/calendar":2,"/notifications":3,"/quiz":4,"/takim/kadro":5,"/takim/analizler":6,"/takim/rapor":7,"/takim/duzeni":8,"/training":9,"/maca-hazirlik":10,"/squad-numbers":11,"/lig/tablo":12,"/lig/fikstur":13,"/lig/gol-kralligi":14,"/lig/turkiye-kupasi":15,"/lig/dizin":16,"/lig/avrupa/:cupId":17,"/lig/ulke-siralamasi":18,"/lig/takim-siralamasi":19,"/mac/etkinlikler":20,"/mac/duello":21,"/mac/ozel-kupa":22,"/mac/ozel-kupa/:id":23,"/arkadaslar":24,"/league-old":25,"/ranking":26,"/rankings":27,"/league-reputation":28,"/match/:fixtureId/analiz":29,"/national-team":30,"/transfer/satis":31,"/transfer/sell/:playerId":32,"/transfer/gecmis":33,"/transfer/auction/:listingId":34,"/transfer/kesif":35,"/transfer/gorusmeler":36,"/transfer/pazar":37,"/transfer/oyuncu-ara":38,"/gozlemci-raporlari":39,"/gozlem-raporu/:id":40,"/arama-raporu/:id":41,"/yonetim/taraftar-haritasi":42,"/yonetim/sponsorluklar":43,"/yonetim/sponsorluklar/is-birlikleri":44,"/yonetim/sponsorluklar/is-birlikleri/:id":45,"/yonetim/stadyum":46,"/yonetim/ticari":47,"/yonetim/muze":48,"/yonetim/antrenman":49,"/yonetim/gozlem-agi":50,"/yonetim/altyapi":51,"/yonetim/finans":52,"/yonetim/finans/bilanco":53,"/yonetim/kunye":54,"/yonetim/personel":55,"/yonetim/saglik":56,"/yonetim/yetki":57,"/taraftarlar":58,"/club-identity":59,"/finance":60,"/staff":61,"/president-profile":62,"/president-authority":63,"/president-applications":64,"/player/:playerId":65,"/club/:clubId/kunye":66,"/manager":67,"/manager/avatar-editor":68,"/manager/sozlesme":69,"/manager/:userId":70,"/jobs":71,"/settings/ses":72,"/settings/hakkinda":73,"/settings/notifications-preferences":74,"/topluluk/kurallar":75,"/topluluk/forum":76,"/topluluk/ulke-forumlari":77,"/topluluk/konu/:id":78}
+B.diB=new A.R(B.dGc,[0,0,0,0,0,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,null,null,null,null,null,null,null,null,null,null,null,null,null,null],A.aG("R<q,w?>"))
 B.e0W=new A.F(0.4,0.74)
 B.e2g=new A.F(0.3,0.82)
 B.diD=new A.aP([B.VP,B.e0W,B.ya,B.e2g],A.aG("aP<GM,+(v,v)>"))
 B.dGM={TR:0,DE:1,AT:2,CH:3,LI:4,FR:5,MC:6,LU:7,ES:8,AD:9,MX:10,AR:11,CL:12,CO:13,UY:14,PE:15,VE:16,EC:17,PY:18,BO:19,IT:20,SM:21,VA:22,PT:23,BR:24,AO:25,MZ:26,SA:27,AE:28,EG:29,MA:30,DZ:31,TN:32,QA:33,KW:34,IQ:35,JO:36,LB:37,OM:38,BH:39,LY:40,SY:41}
 B.diE=new A.R(B.dGM,["tr","de","de","de","de","fr","fr","fr","es","es","es","es","es","es","es","es","es","es","es","es","it","it","it","pt","pt","pt","pt","ar","ar","ar","ar","ar","ar","ar","ar","ar","ar","ar","ar","ar","ar","ar"],t.w)
-B.dF1={GK:0,CB:1,LB:2,LWB:3,RB:4,RWB:5,CDM:6,CM:7,CAM:8,LW:9,LM:10,RW:11,RM:12,ST:13,CF:14,SS:15}
+B.dF0={GK:0,CB:1,LB:2,LWB:3,RB:4,RWB:5,CDM:6,CM:7,CAM:8,LW:9,LM:10,RW:11,RM:12,ST:13,CF:14,SS:15}
 B.czQ=s([1,12,26],t.t)
 B.cCw=s([4,5,15,25],t.t)
 B.aA2=s([3,23],t.t)
@@ -527987,16 +527998,16 @@ B.azq=s([10,20],t.t)
 B.aAJ=s([7,17],t.t)
 B.azr=s([11,21],t.t)
 B.aB6=s([9,19],t.t)
-B.diF=new A.R(B.dF1,[B.czQ,B.cCw,B.aA2,B.aA2,B.azP,B.azP,B.cE7,B.cFc,B.azq,B.aAJ,B.aAJ,B.azr,B.azr,B.aB6,B.aB6,B.azq],t.SQ)
-B.dDs={KL:0,STP:1,SLB:2,"S\u011eB":3,DOS:4,MOS:5,OOS:6,SLK:7,"S\u011eK":8,SNT:9}
-B.diG=new A.R(B.dDs,["GK","CB","LB","RB","CDM","CM","CAM","LW","RW","ST"],t.w)
+B.diF=new A.R(B.dF0,[B.czQ,B.cCw,B.aA2,B.aA2,B.azP,B.azP,B.cE7,B.cFc,B.azq,B.aAJ,B.aAJ,B.azr,B.azr,B.aB6,B.aB6,B.azq],t.SQ)
+B.dDr={KL:0,STP:1,SLB:2,"S\u011eB":3,DOS:4,MOS:5,OOS:6,SLK:7,"S\u011eK":8,SNT:9}
+B.diG=new A.R(B.dDr,["GK","CB","LB","RB","CDM","CM","CAM","LW","RW","ST"],t.w)
 B.xx=new A.QO(0,"kos")
 B.IE=new A.QO(1,"yuru")
 B.IF=new A.QO(2,"geri")
 B.IG=new A.QO(3,"yan")
 B.diH=new A.aP([B.xx,1.705,B.IE,1.5,B.IF,1.1,B.IG,1],A.aG("aP<QO,v>"))
-B.dGi={CB:0,FB:1,WB:2,DM:3,CM:4,AM:5,W:6,ST:7}
-B.diI=new A.R(B.dGi,[26.5,24,19,17,11.5,7,1.6,1.2],t.dW)
+B.dGh={CB:0,FB:1,WB:2,DM:3,CM:4,AM:5,W:6,ST:7}
+B.diI=new A.R(B.dGh,[26.5,24,19,17,11.5,7,1.6,1.2],t.dW)
 B.aQN=new A.R(B.I,["0\xa0mil\xa0\xa4"],t.w)
 B.dpS=new A.R(B.I,["00\xa0mil\xa0M\xa4"],t.w)
 B.aPF=new A.aP([3,B.aQN,6,B.HW,10,B.dpS,12,B.Sv],t.D)
@@ -528057,10 +528068,10 @@ B.dsb=new A.R(B.I,["0 \u0915\u0930\u094b\u0921\u093c"],t.w)
 B.aR1=new A.R(B.I,["0 \u0905\u0930\u092c"],t.w)
 B.drY=new A.R(B.I,["0 \u0916\u0930\u092c"],t.w)
 B.diQ=new A.aP([3,B.drI,5,B.a84,7,B.dsb,9,B.aR1,11,B.drY],t.D)
-B.dF0={pressing:0,pasStyle:1,mentality:2,defensiveLine:3,width:4}
+B.dF_={pressing:0,pasStyle:1,mentality:2,defensiveLine:3,width:4}
 B.cR0=s(["SHORT","MIXED","LONG"],t.s)
 B.cId=s(["DEFANSIF","DENGELI","HUCUM"],t.s)
-B.BP=new A.R(B.dF0,[B.tL,B.cR0,B.cId,B.aAN,B.aH8],t.VJ)
+B.BP=new A.R(B.dF_,[B.tL,B.cR0,B.cId,B.aAN,B.aH8],t.VJ)
 B.diR=new A.aP([8,"\\b",9,"\\t",10,"\\n",11,"\\v",12,"\\f",13,"\\r",34,'\\"',39,"\\'",92,"\\\\"],t.qW)
 B.Tb={forvet_uzun:0,ortasaha_uzun_sac:1,stoper_iri_kel:2,kanat_kisa_afro:3,defansif_topuz:4,kaleci_uzun:5}
 B.diY=new A.R(B.Tb,["hareket_forvet_uzun","hareket_ortasaha_uzun_sac","hareket_stoper_iri_kel","hareket_kanat_kisa_afro","hareket_defansif_topuz","hareket_kaleci_uzun"],t.w)
@@ -528117,14 +528128,14 @@ B.e1s=new A.F(17.32,15.02)
 B.e6T=new A.F(21.75,16.7)
 B.daQ=s([B.e8y,B.e3J,B.e1s,B.e6T],t.G)
 B.aPI=new A.R(B.Tb,[B.a5j,B.d5A,B.cHV,B.cML,B.d3b,B.daQ],t.W1)
-B.dFo={PLAYOFF:0,QF:1,SF:2,FINAL:3}
-B.dj_=new A.R(B.dFo,[4,4,2,1],t.eL)
+B.dFn={PLAYOFF:0,QF:1,SF:2,FINAL:3}
+B.dj_=new A.R(B.dFn,[4,4,2,1],t.eL)
 B.dj0=new A.aP([0,"FontWeight.w100",1,"FontWeight.w200",2,"FontWeight.w300",3,"FontWeight.w400",4,"FontWeight.w500",5,"FontWeight.w600",6,"FontWeight.w700",7,"FontWeight.w800",8,"FontWeight.w900"],t.qW)
 B.aTh={AVRInput:0,AVRPower:1,Accel:2,Accept:3,Again:4,AllCandidates:5,Alphanumeric:6,AltGraph:7,AppSwitch:8,ArrowDown:9,ArrowLeft:10,ArrowRight:11,ArrowUp:12,Attn:13,AudioBalanceLeft:14,AudioBalanceRight:15,AudioBassBoostDown:16,AudioBassBoostToggle:17,AudioBassBoostUp:18,AudioFaderFront:19,AudioFaderRear:20,AudioSurroundModeNext:21,AudioTrebleDown:22,AudioTrebleUp:23,AudioVolumeDown:24,AudioVolumeMute:25,AudioVolumeUp:26,Backspace:27,BrightnessDown:28,BrightnessUp:29,BrowserBack:30,BrowserFavorites:31,BrowserForward:32,BrowserHome:33,BrowserRefresh:34,BrowserSearch:35,BrowserStop:36,Call:37,Camera:38,CameraFocus:39,Cancel:40,CapsLock:41,ChannelDown:42,ChannelUp:43,Clear:44,Close:45,ClosedCaptionToggle:46,CodeInput:47,ColorF0Red:48,ColorF1Green:49,ColorF2Yellow:50,ColorF3Blue:51,ColorF4Grey:52,ColorF5Brown:53,Compose:54,ContextMenu:55,Convert:56,Copy:57,CrSel:58,Cut:59,DVR:60,Delete:61,Dimmer:62,DisplaySwap:63,Eisu:64,Eject:65,End:66,EndCall:67,Enter:68,EraseEof:69,Esc:70,Escape:71,ExSel:72,Execute:73,Exit:74,F1:75,F10:76,F11:77,F12:78,F13:79,F14:80,F15:81,F16:82,F17:83,F18:84,F19:85,F2:86,F20:87,F21:88,F22:89,F23:90,F24:91,F3:92,F4:93,F5:94,F6:95,F7:96,F8:97,F9:98,FavoriteClear0:99,FavoriteClear1:100,FavoriteClear2:101,FavoriteClear3:102,FavoriteRecall0:103,FavoriteRecall1:104,FavoriteRecall2:105,FavoriteRecall3:106,FavoriteStore0:107,FavoriteStore1:108,FavoriteStore2:109,FavoriteStore3:110,FinalMode:111,Find:112,Fn:113,FnLock:114,GoBack:115,GoHome:116,GroupFirst:117,GroupLast:118,GroupNext:119,GroupPrevious:120,Guide:121,GuideNextDay:122,GuidePreviousDay:123,HangulMode:124,HanjaMode:125,Hankaku:126,HeadsetHook:127,Help:128,Hibernate:129,Hiragana:130,HiraganaKatakana:131,Home:132,Hyper:133,Info:134,Insert:135,InstantReplay:136,JunjaMode:137,KanaMode:138,KanjiMode:139,Katakana:140,Key11:141,Key12:142,LastNumberRedial:143,LaunchApplication1:144,LaunchApplication2:145,LaunchAssistant:146,LaunchCalendar:147,LaunchContacts:148,LaunchControlPanel:149,LaunchMail:150,LaunchMediaPlayer:151,LaunchMusicPlayer:152,LaunchPhone:153,LaunchScreenSaver:154,LaunchSpreadsheet:155,LaunchWebBrowser:156,LaunchWebCam:157,LaunchWordProcessor:158,Link:159,ListProgram:160,LiveContent:161,Lock:162,LogOff:163,MailForward:164,MailReply:165,MailSend:166,MannerMode:167,MediaApps:168,MediaAudioTrack:169,MediaClose:170,MediaFastForward:171,MediaLast:172,MediaPause:173,MediaPlay:174,MediaPlayPause:175,MediaRecord:176,MediaRewind:177,MediaSkip:178,MediaSkipBackward:179,MediaSkipForward:180,MediaStepBackward:181,MediaStepForward:182,MediaStop:183,MediaTopMenu:184,MediaTrackNext:185,MediaTrackPrevious:186,MicrophoneToggle:187,MicrophoneVolumeDown:188,MicrophoneVolumeMute:189,MicrophoneVolumeUp:190,ModeChange:191,NavigateIn:192,NavigateNext:193,NavigateOut:194,NavigatePrevious:195,New:196,NextCandidate:197,NextFavoriteChannel:198,NextUserProfile:199,NonConvert:200,Notification:201,NumLock:202,OnDemand:203,Open:204,PageDown:205,PageUp:206,Pairing:207,Paste:208,Pause:209,PinPDown:210,PinPMove:211,PinPToggle:212,PinPUp:213,Play:214,PlaySpeedDown:215,PlaySpeedReset:216,PlaySpeedUp:217,Power:218,PowerOff:219,PreviousCandidate:220,Print:221,PrintScreen:222,Process:223,Props:224,RandomToggle:225,RcLowBattery:226,RecordSpeedNext:227,Redo:228,RfBypass:229,Romaji:230,STBInput:231,STBPower:232,Save:233,ScanChannelsToggle:234,ScreenModeNext:235,ScrollLock:236,Select:237,Settings:238,ShiftLevel5:239,SingleCandidate:240,Soft1:241,Soft2:242,Soft3:243,Soft4:244,Soft5:245,Soft6:246,Soft7:247,Soft8:248,SpeechCorrectionList:249,SpeechInputToggle:250,SpellCheck:251,SplitScreenToggle:252,Standby:253,Subtitle:254,Super:255,Symbol:256,SymbolLock:257,TV:258,TV3DMode:259,TVAntennaCable:260,TVAudioDescription:261,TVAudioDescriptionMixDown:262,TVAudioDescriptionMixUp:263,TVContentsMenu:264,TVDataService:265,TVInput:266,TVInputComponent1:267,TVInputComponent2:268,TVInputComposite1:269,TVInputComposite2:270,TVInputHDMI1:271,TVInputHDMI2:272,TVInputHDMI3:273,TVInputHDMI4:274,TVInputVGA1:275,TVMediaContext:276,TVNetwork:277,TVNumberEntry:278,TVPower:279,TVRadioService:280,TVSatellite:281,TVSatelliteBS:282,TVSatelliteCS:283,TVSatelliteToggle:284,TVTerrestrialAnalog:285,TVTerrestrialDigital:286,TVTimer:287,Tab:288,Teletext:289,Undo:290,Unidentified:291,VideoModeNext:292,VoiceDial:293,WakeUp:294,Wink:295,Zenkaku:296,ZenkakuHankaku:297,ZoomIn:298,ZoomOut:299,ZoomToggle:300}
 B.dj1=new A.R(B.aTh,[B.aMo,B.aMp,B.aK4,B.aKj,B.aKk,B.aKI,B.aKJ,B.RK,B.aNS,B.pf,B.mF,B.mG,B.pg,B.aKl,B.aMh,B.aMi,B.aMj,B.aNJ,B.aMk,B.aMl,B.aMm,B.aMn,B.aNK,B.aNL,B.aLT,B.aLV,B.aLU,B.jW,B.aKx,B.aKy,B.aMa,B.aMb,B.aMc,B.aMd,B.aMe,B.aMf,B.aMg,B.aNT,B.aKz,B.aNU,B.aKm,B.Hl,B.aMq,B.aMr,B.a6G,B.aLG,B.aMy,B.aKK,B.aMs,B.aMt,B.aMu,B.aMv,B.aMw,B.aMx,B.aKL,B.aKn,B.aKM,B.aKb,B.aKc,B.aKd,B.aNw,B.jX,B.aMz,B.aMA,B.aL0,B.aKA,B.wL,B.aNV,B.u0,B.aKe,B.u1,B.u1,B.aKf,B.aKo,B.aMB,B.aLa,B.aLj,B.aLk,B.aLl,B.aLm,B.aLn,B.aLo,B.aLp,B.aLq,B.aLr,B.aLs,B.aLb,B.aLt,B.aLu,B.aLv,B.aLw,B.aLx,B.aLc,B.aLd,B.aLe,B.aLf,B.aLg,B.aLh,B.aLi,B.aMC,B.aMD,B.aME,B.aMF,B.aMG,B.aMH,B.aMI,B.aMJ,B.aMK,B.aML,B.aMM,B.aMN,B.aKN,B.aKp,B.a6F,B.aK5,B.aNW,B.aNX,B.aKO,B.aKP,B.aKQ,B.aKR,B.aMO,B.aMP,B.aMQ,B.aKY,B.aKZ,B.aL1,B.aNY,B.aKq,B.aKF,B.aL2,B.aL3,B.wM,B.aK6,B.aMR,B.Ho,B.aMS,B.aL_,B.aL4,B.aL5,B.aL6,B.aOt,B.aOu,B.aNZ,B.aM0,B.aLW,B.aM8,B.aLX,B.aM6,B.aM9,B.aLY,B.aLZ,B.aM_,B.aM7,B.aM1,B.aM2,B.aM3,B.aM4,B.aM5,B.aMT,B.aMU,B.aMV,B.aMW,B.aKB,B.aLH,B.aLI,B.aLJ,B.aO0,B.aMX,B.aNx,B.aNI,B.aMY,B.aMZ,B.aN_,B.aN0,B.aLK,B.aN1,B.aN2,B.aN3,B.aNy,B.aNz,B.aNA,B.aNB,B.aLL,B.aNC,B.aLM,B.aLN,B.aNM,B.aNN,B.aNP,B.aNO,B.aKS,B.aND,B.aNE,B.aNF,B.aNG,B.aLO,B.aKT,B.aN4,B.aN5,B.aKU,B.aO_,B.RL,B.aN6,B.aLP,B.Hm,B.Hn,B.aNH,B.aKg,B.aKr,B.aN7,B.aN8,B.aN9,B.aNa,B.aKs,B.aNb,B.aNc,B.aNd,B.aKC,B.aKD,B.aKV,B.aLQ,B.aKE,B.aKW,B.aKt,B.aNe,B.aNf,B.aNg,B.aKh,B.aNh,B.aL7,B.aNm,B.aNn,B.aLR,B.aNi,B.aNj,B.RM,B.aKu,B.aNk,B.aKa,B.aKX,B.aLy,B.aLz,B.aLA,B.aLB,B.aLC,B.aLD,B.aLE,B.aLF,B.aNQ,B.aNR,B.aLS,B.aNl,B.aKG,B.aNo,B.aK7,B.aK8,B.aK9,B.aNq,B.aO2,B.aO3,B.aO4,B.aO5,B.aO6,B.aO7,B.aO8,B.aNr,B.aO9,B.aOa,B.aOb,B.aOc,B.aOd,B.aOe,B.aOf,B.aOg,B.aOh,B.aOi,B.aOj,B.aOk,B.aNs,B.aOl,B.aOm,B.aOn,B.aOo,B.aOp,B.aOq,B.aOr,B.aOs,B.RJ,B.aNp,B.aKi,B.aK3,B.aNt,B.aO1,B.aKH,B.aNu,B.aL8,B.aL9,B.aKv,B.aKw,B.aNv],A.aG("R<q,as>"))
 B.dj2=new A.R(B.aTh,[4294970632,4294970633,4294967553,4294968577,4294968578,4294969089,4294969090,4294967555,4294971393,4294968065,4294968066,4294968067,4294968068,4294968579,4294970625,4294970626,4294970627,4294970882,4294970628,4294970629,4294970630,4294970631,4294970884,4294970885,4294969871,4294969873,4294969872,4294967304,4294968833,4294968834,4294970369,4294970370,4294970371,4294970372,4294970373,4294970374,4294970375,4294971394,4294968835,4294971395,4294968580,4294967556,4294970634,4294970635,4294968321,4294969857,4294970642,4294969091,4294970636,4294970637,4294970638,4294970639,4294970640,4294970641,4294969092,4294968581,4294969093,4294968322,4294968323,4294968324,4294970703,4294967423,4294970643,4294970644,4294969108,4294968836,4294968069,4294971396,4294967309,4294968325,4294967323,4294967323,4294968326,4294968582,4294970645,4294969345,4294969354,4294969355,4294969356,4294969357,4294969358,4294969359,4294969360,4294969361,4294969362,4294969363,4294969346,4294969364,4294969365,4294969366,4294969367,4294969368,4294969347,4294969348,4294969349,4294969350,4294969351,4294969352,4294969353,4294970646,4294970647,4294970648,4294970649,4294970650,4294970651,4294970652,4294970653,4294970654,4294970655,4294970656,4294970657,4294969094,4294968583,4294967558,4294967559,4294971397,4294971398,4294969095,4294969096,4294969097,4294969098,4294970658,4294970659,4294970660,4294969105,4294969106,4294969109,4294971399,4294968584,4294968841,4294969110,4294969111,4294968070,4294967560,4294970661,4294968327,4294970662,4294969107,4294969112,4294969113,4294969114,4294971905,4294971906,4294971400,4294970118,4294970113,4294970126,4294970114,4294970124,4294970127,4294970115,4294970116,4294970117,4294970125,4294970119,4294970120,4294970121,4294970122,4294970123,4294970663,4294970664,4294970665,4294970666,4294968837,4294969858,4294969859,4294969860,4294971402,4294970667,4294970704,4294970715,4294970668,4294970669,4294970670,4294970671,4294969861,4294970672,4294970673,4294970674,4294970705,4294970706,4294970707,4294970708,4294969863,4294970709,4294969864,4294969865,4294970886,4294970887,4294970889,4294970888,4294969099,4294970710,4294970711,4294970712,4294970713,4294969866,4294969100,4294970675,4294970676,4294969101,4294971401,4294967562,4294970677,4294969867,4294968071,4294968072,4294970714,4294968328,4294968585,4294970678,4294970679,4294970680,4294970681,4294968586,4294970682,4294970683,4294970684,4294968838,4294968839,4294969102,4294969868,4294968840,4294969103,4294968587,4294970685,4294970686,4294970687,4294968329,4294970688,4294969115,4294970693,4294970694,4294969869,4294970689,4294970690,4294967564,4294968588,4294970691,4294967569,4294969104,4294969601,4294969602,4294969603,4294969604,4294969605,4294969606,4294969607,4294969608,4294971137,4294971138,4294969870,4294970692,4294968842,4294970695,4294967566,4294967567,4294967568,4294970697,4294971649,4294971650,4294971651,4294971652,4294971653,4294971654,4294971655,4294970698,4294971656,4294971657,4294971658,4294971659,4294971660,4294971661,4294971662,4294971663,4294971664,4294971665,4294971666,4294971667,4294970699,4294971668,4294971669,4294971670,4294971671,4294971672,4294971673,4294971674,4294971675,4294967305,4294970696,4294968330,4294967297,4294970700,4294971403,4294968843,4294970701,4294969116,4294969117,4294968589,4294968590,4294970702],t.eL)
-B.dFj={"application/vnd.android.package-archive":0,"application/epub+zip":1,"application/gzip":2,"application/java-archive":3,"application/json":4,"application/ld+json":5,"application/msword":6,"application/octet-stream":7,"application/ogg":8,"application/pdf":9,"application/php":10,"application/rtf":11,"application/vnd.amazon.ebook":12,"application/vnd.apple.installer+xml":13,"application/vnd.mozilla.xul+xml":14,"application/vnd.ms-excel":15,"application/vnd.ms-fontobject":16,"application/vnd.ms-powerpoint":17,"application/vnd.oasis.opendocument.presentation":18,"application/vnd.oasis.opendocument.spreadsheet":19,"application/vnd.oasis.opendocument.text":20,"application/vnd.openxmlformats-officedocument.presentationml.presentation":21,"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet":22,"application/vnd.openxmlformats-officedocument.wordprocessingml.document":23,"application/vnd.rar":24,"application/vnd.visio":25,"application/x-7z-compressed":26,"application/x-abiword":27,"application/x-bzip":28,"application/x-bzip2":29,"application/x-csh":30,"application/x-freearc":31,"application/x-sh":32,"application/x-shockwave-flash":33,"application/x-tar":34,"application/xhtml+xml":35,"application/xml":36,"application/zip":37,"audio/3gpp":38,"audio/3gpp2":39,"audio/aac":40,"audio/x-aac":41,"audio/midi":42,"audio/x-midi":43,"audio/x-m4a":44,"audio/m4a":45,"audio/mpeg":46,"audio/ogg":47,"audio/opus":48,"audio/wav":49,"audio/x-wav":50,"audio/webm":51,"font/otf":52,"font/ttf":53,"font/woff":54,"font/woff2":55,"image/bmp":56,"image/gif":57,"image/jpeg":58,"image/png":59,"image/svg+xml":60,"image/tiff":61,"image/vnd.microsoft.icon":62,"image/webp":63,"text/calendar":64,"text/css":65,"text/csv":66,"text/html":67,"text/javascript":68,"text/plain":69,"text/xml":70,"video/3gpp":71,"video/3gpp2":72,"video/mp2t":73,"video/mpeg":74,"video/ogg":75,"video/webm":76,"video/x-msvideo":77,"video/quicktime":78}
-B.dj3=new A.R(B.dFj,[".apk",".epub",".gz",".jar",".json",".jsonld",".doc",".bin",".ogx",".pdf",".php",".rtf",".azw",".mpkg",".xul",".xls",".eot",".ppt",".odp",".ods",".odt",".pptx",".xlsx",".docx",".rar",".vsd",".7z",".abw",".bz",".bz2",".csh",".arc",".sh",".swf",".tar",".xhtml",".xml",".zip",".3gp",".3g2",".aac",".aac",".midi",".midi",".m4a",".m4a",".mp3",".oga",".opus",".wav",".wav",".weba",".otf",".ttf",".woff",".woff2",".bmp",".gif",".jpg",".png",".svg",".tiff",".ico",".webp",".ics",".css",".csv",".html",".js",".txt",".xml",".3gp",".3g2",".ts",".mpeg",".ogv",".webm",".avi",".mov"],t.w)
+B.dFi={"application/vnd.android.package-archive":0,"application/epub+zip":1,"application/gzip":2,"application/java-archive":3,"application/json":4,"application/ld+json":5,"application/msword":6,"application/octet-stream":7,"application/ogg":8,"application/pdf":9,"application/php":10,"application/rtf":11,"application/vnd.amazon.ebook":12,"application/vnd.apple.installer+xml":13,"application/vnd.mozilla.xul+xml":14,"application/vnd.ms-excel":15,"application/vnd.ms-fontobject":16,"application/vnd.ms-powerpoint":17,"application/vnd.oasis.opendocument.presentation":18,"application/vnd.oasis.opendocument.spreadsheet":19,"application/vnd.oasis.opendocument.text":20,"application/vnd.openxmlformats-officedocument.presentationml.presentation":21,"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet":22,"application/vnd.openxmlformats-officedocument.wordprocessingml.document":23,"application/vnd.rar":24,"application/vnd.visio":25,"application/x-7z-compressed":26,"application/x-abiword":27,"application/x-bzip":28,"application/x-bzip2":29,"application/x-csh":30,"application/x-freearc":31,"application/x-sh":32,"application/x-shockwave-flash":33,"application/x-tar":34,"application/xhtml+xml":35,"application/xml":36,"application/zip":37,"audio/3gpp":38,"audio/3gpp2":39,"audio/aac":40,"audio/x-aac":41,"audio/midi":42,"audio/x-midi":43,"audio/x-m4a":44,"audio/m4a":45,"audio/mpeg":46,"audio/ogg":47,"audio/opus":48,"audio/wav":49,"audio/x-wav":50,"audio/webm":51,"font/otf":52,"font/ttf":53,"font/woff":54,"font/woff2":55,"image/bmp":56,"image/gif":57,"image/jpeg":58,"image/png":59,"image/svg+xml":60,"image/tiff":61,"image/vnd.microsoft.icon":62,"image/webp":63,"text/calendar":64,"text/css":65,"text/csv":66,"text/html":67,"text/javascript":68,"text/plain":69,"text/xml":70,"video/3gpp":71,"video/3gpp2":72,"video/mp2t":73,"video/mpeg":74,"video/ogg":75,"video/webm":76,"video/x-msvideo":77,"video/quicktime":78}
+B.dj3=new A.R(B.dFi,[".apk",".epub",".gz",".jar",".json",".jsonld",".doc",".bin",".ogx",".pdf",".php",".rtf",".azw",".mpkg",".xul",".xls",".eot",".ppt",".odp",".ods",".odt",".pptx",".xlsx",".docx",".rar",".vsd",".7z",".abw",".bz",".bz2",".csh",".arc",".sh",".swf",".tar",".xhtml",".xml",".zip",".3gp",".3g2",".aac",".aac",".midi",".midi",".m4a",".m4a",".mp3",".oga",".opus",".wav",".wav",".weba",".otf",".ttf",".woff",".woff2",".bmp",".gif",".jpg",".png",".svg",".tiff",".ico",".webp",".ics",".css",".csv",".html",".js",".txt",".xml",".3gp",".3g2",".ts",".mpeg",".ogv",".webm",".avi",".mov"],t.w)
 B.dGO={cbd:0,res_dense:1,res_low:2,industrial:3,port:4,park:5,forest:6,farm:7}
 B.fkk=new A.De("cim_bakimli",3037756,0.1,0.12)
 B.fko=new A.De("cim_bakimli",2906676,0.06,0.12)
@@ -528140,35 +528151,35 @@ B.bpq=new A.anK("rectangular",0,"rectangular")
 B.bpp=new A.anK("pill",1,"pill")
 B.dj4=new A.aP([B.auG,B.bpq,B.cju,B.bpp],A.aG("aP<ar3,anK>"))
 B.dCs={ko:0,half:1,f:2,c:3,r:4,cor:5,sub:6,ch:7,b:8,pen:9,pm:10}
-B.dDD={KICK_OFF:0}
-B.esy=new A.bM(B.dDD,1,t.M)
-B.dDu={HALF_TIME:0}
-B.eta=new A.bM(B.dDu,1,t.M)
+B.dDC={KICK_OFF:0}
+B.esy=new A.bM(B.dDC,1,t.M)
+B.dDt={HALF_TIME:0}
+B.eta=new A.bM(B.dDt,1,t.M)
 B.dDj={FOUL:0}
 B.eua=new A.bM(B.dDj,1,t.M)
 B.dDk={YELLOW_CARD:0,RED_CARD:1,SECOND_YELLOW:2}
 B.euY=new A.bM(B.dDk,3,t.M)
-B.dEe={RED_CARD:0,SECOND_YELLOW:1}
-B.eut=new A.bM(B.dEe,2,t.M)
+B.dEd={RED_CARD:0,SECOND_YELLOW:1}
+B.eut=new A.bM(B.dEd,2,t.M)
 B.dD8={CORNER:0}
 B.et6=new A.bM(B.dD8,1,t.M)
-B.dEl={SUBSTITUTION:0}
-B.et_=new A.bM(B.dEl,1,t.M)
-B.dFL={MISS:0,SAVE:1,BLOCK:2,POST:3,BIG_CHANCE_MISS:4,SHOT:5}
-B.esM=new A.bM(B.dFL,6,t.M)
-B.dGc={MISS:0,SAVE:1,BLOCK:2,POST:3,BIG_CHANCE_MISS:4,ATTACK:5}
-B.eu2=new A.bM(B.dGc,6,t.M)
-B.dE4={PENALTY_AWARDED:0,PENALTY:1}
-B.euI=new A.bM(B.dE4,2,t.M)
-B.dDN={MISS:0,SAVE:1,PENALTY_MISS:2}
-B.etx=new A.bM(B.dDN,3,t.M)
+B.dEk={SUBSTITUTION:0}
+B.et_=new A.bM(B.dEk,1,t.M)
+B.dFK={MISS:0,SAVE:1,BLOCK:2,POST:3,BIG_CHANCE_MISS:4,SHOT:5}
+B.esM=new A.bM(B.dFK,6,t.M)
+B.dGb={MISS:0,SAVE:1,BLOCK:2,POST:3,BIG_CHANCE_MISS:4,ATTACK:5}
+B.eu2=new A.bM(B.dGb,6,t.M)
+B.dE3={PENALTY_AWARDED:0,PENALTY:1}
+B.euI=new A.bM(B.dE3,2,t.M)
+B.dDM={MISS:0,SAVE:1,PENALTY_MISS:2}
+B.etx=new A.bM(B.dDM,3,t.M)
 B.dj5=new A.R(B.dCs,[B.esy,B.eta,B.eua,B.euY,B.eut,B.et6,B.et_,B.esM,B.eu2,B.euI,B.etx],t.IZ)
 B.dj6=new A.aP([1,"e",2,"ye",3,"e",4,"e",5,"e",6,"ya",7,"ye",8,"e",9,"a"],t.qW)
-B.dFU={alias:0,allScroll:1,basic:2,cell:3,click:4,contextMenu:5,copy:6,forbidden:7,grab:8,grabbing:9,help:10,move:11,none:12,noDrop:13,precise:14,progress:15,text:16,resizeColumn:17,resizeDown:18,resizeDownLeft:19,resizeDownRight:20,resizeLeft:21,resizeLeftRight:22,resizeRight:23,resizeRow:24,resizeUp:25,resizeUpDown:26,resizeUpLeft:27,resizeUpRight:28,resizeUpLeftDownRight:29,resizeUpRightDownLeft:30,verticalText:31,wait:32,zoomIn:33,zoomOut:34}
-B.dj7=new A.R(B.dFU,["alias","all-scroll","default","cell","pointer","context-menu","copy","not-allowed","grab","grabbing","help","move","none","no-drop","crosshair","progress","text","col-resize","s-resize","sw-resize","se-resize","w-resize","ew-resize","e-resize","row-resize","n-resize","ns-resize","nw-resize","ne-resize","nwse-resize","nesw-resize","vertical-text","wait","zoom-in","zoom-out"],t.w)
+B.dFT={alias:0,allScroll:1,basic:2,cell:3,click:4,contextMenu:5,copy:6,forbidden:7,grab:8,grabbing:9,help:10,move:11,none:12,noDrop:13,precise:14,progress:15,text:16,resizeColumn:17,resizeDown:18,resizeDownLeft:19,resizeDownRight:20,resizeLeft:21,resizeLeftRight:22,resizeRight:23,resizeRow:24,resizeUp:25,resizeUpDown:26,resizeUpLeft:27,resizeUpRight:28,resizeUpLeftDownRight:29,resizeUpRightDownLeft:30,verticalText:31,wait:32,zoomIn:33,zoomOut:34}
+B.dj7=new A.R(B.dFT,["alias","all-scroll","default","cell","pointer","context-menu","copy","not-allowed","grab","grabbing","help","move","none","no-drop","crosshair","progress","text","col-resize","s-resize","sw-resize","se-resize","w-resize","ew-resize","e-resize","row-resize","n-resize","ns-resize","nw-resize","ne-resize","nwse-resize","nesw-resize","vertical-text","wait","zoom-in","zoom-out"],t.w)
 B.dGQ={ana_mesajlar:0,mac_diger_ligler:1,mac_duello:2,mac_elit_kupa:3,mac_kulup_siralamasi:4,mac_kupa:5,mac_lig:6,mac_ozel_etkinlikler:7,mac_ozel_kupa:8,mac_senaryo:9,mac_super_kupa:10,mac_ulke_siralamasi:11,mac_yukselen_kupa:12,takim_analizler:13,takim_antrenman:14,takim_kadro_aciklama:15,takim_kadro_listesi:16,takim_kadro_taktik:17,takim_konusma:18,takim_kulube:19,takim_maca_hazirlik:20,takim_numaralar:21,takim_takim_duzeni:22,takim_takim_raporu:23,transfer_gecmisi:24,transfer_gorusmeler:25,transfer_gozlemci_raporlari:26,transfer_oyuncu_kesfet:27,transfer_oyuncu_listesi:28,transfer_oyuncu_sat:29,transfer_pazari:30,yonetim_akademi:31,yonetim_antrenman_tesisi:32,yonetim_forum:33,yonetim_gozlem_agi:34,yonetim_kulup_binasi:35,yonetim_mali_durum:36,yonetim_muze:37,yonetim_saglik:38,yonetim_sponsorluklar:39,yonetim_stadyum:40,yonetim_taraftarlar:41,yonetim_teknik_kadro:42,yonetim_ticari:43,yonetim_yetki_ayarlar:44}
 B.dj8=new A.R(B.dGQ,[3,1,1,1,2,1,1,1,1,0,1,2,1,2,0,0,0,0,0,0,0,0,0,2,3,3,2,2,2,3,3,2,3,2,2,3,3,3,2,3,3,3,2,3,3],t.eL)
-B.dFT={stadium:0,clubhouse:1,sponsors:2,finance:3,training:4,staff:5,medical:6,academy:7,scout:8}
+B.dFS={stadium:0,clubhouse:1,sponsors:2,finance:3,training:4,staff:5,medical:6,academy:7,scout:8}
 B.ejV=new A.V(38.3,2.7,4)
 B.eiU=new A.V(35.4,9.6,3)
 B.ejH=new A.V(41.9,9.6,3)
@@ -528178,8 +528189,8 @@ B.eiR=new A.V(13.7,3,2)
 B.eiH=new A.V(13.7,6.4,2)
 B.efu=new A.V(9.7,15.2,3)
 B.ekE=new A.V(22.25,31.4,2)
-B.Sb=new A.R(B.dFT,[B.ejV,B.eiU,B.ejH,B.ei8,B.eis,B.eiR,B.eiH,B.efu,B.ekE],t.rw)
-B.dGj={shed:0,canopy:1,hall:2,post:3,tram:4}
+B.Sb=new A.R(B.dFS,[B.ejV,B.eiU,B.ejH,B.ei8,B.eis,B.eiR,B.eiH,B.efu,B.ekE],t.rw)
+B.dGi={shed:0,canopy:1,hall:2,post:3,tram:4}
 B.bKN=new A.c(1,0.40784313725490196,0.4666666666666667,0.6901960784313725,B.h)
 B.bZI=new A.c(1,0.5450980392156862,0.6039215686274509,0.796078431372549,B.h)
 B.d9Q=s([B.apG,B.bKN,B.bZI],t.W)
@@ -528187,13 +528198,13 @@ B.bLr=new A.c(1,0.23137254901960785,0.2901960784313726,0.5490196078431373,B.h)
 B.bV8=new A.c(1,0.3254901960784314,0.3803921568627451,0.6392156862745098,B.h)
 B.bEI=new A.c(1,0.5019607843137255,0.5686274509803921,0.7764705882352941,B.h)
 B.d4V=s([B.bLr,B.bV8,B.bEI],t.W)
-B.dj9=new A.R(B.dGj,[B.aEp,B.d9Q,B.d4V,B.a5m,B.aFp],A.aG("R<q,a_<c>>"))
-B.dFi={SE:0,NE:1,NW:2,SW:3}
+B.dj9=new A.R(B.dGi,[B.aEp,B.d9Q,B.d4V,B.a5m,B.aFp],A.aG("R<q,a_<c>>"))
+B.dFh={SE:0,NE:1,NW:2,SW:3}
 B.dP0=new A.i(0.375,0.625)
 B.dPa=new A.i(3.625,0.625)
 B.dRQ=new A.i(3.625,3.375)
 B.dQf=new A.i(0.375,3.375)
-B.a7L=new A.R(B.dFi,[B.dP0,B.dPa,B.dRQ,B.dQf],t.ft)
+B.a7L=new A.R(B.dFh,[B.dP0,B.dPa,B.dRQ,B.dQf],t.ft)
 B.ewe=new A.d8(B.jW,!1,!1,!1,!1,B.bS,!0)
 B.evU=new A.d8(B.jW,!1,!0,!1,!1,B.bS,!0)
 B.b32=new A.d8(B.jX,!1,!1,!1,!1,B.bS,!0)
@@ -528203,15 +528214,15 @@ B.ewB=new A.d8(B.jW,!1,!1,!0,!1,B.bS,!0)
 B.ew7=new A.d8(B.jX,!1,!0,!0,!1,B.bS,!0)
 B.ewv=new A.d8(B.jX,!1,!1,!0,!1,B.bS,!0)
 B.aPK=new A.aP([B.ewe,B.ca,B.evU,B.ca,B.b32,B.ca,B.b35,B.ca,B.ewh,B.ca,B.ewB,B.ca,B.ew7,B.ca,B.ewv,B.ca],t.Fp)
-B.dGa={hucumOrg:0,savunmaYerlesimi:1,presOrg:2,pres:3,savunmaGecisi:4,hucumGecisi:5,dtHucum:6,dtSavunma:7}
-B.aPL=new A.R(B.dGa,["att","def","mid","mid","lapse","counter","spAtt","spDef"],t.w)
+B.dG9={hucumOrg:0,savunmaYerlesimi:1,presOrg:2,pres:3,savunmaGecisi:4,hucumGecisi:5,dtHucum:6,dtSavunma:7}
+B.aPL=new A.R(B.dG9,["att","def","mid","mid","lapse","counter","spAtt","spDef"],t.w)
 B.dyY=new A.R(B.bW,["0 mill\xf3n","0 mill\xf3ns"],t.w)
 B.dtQ=new A.R(B.I,["00 mill\xf3ns"],t.w)
 B.dz9=new A.R(B.bW,["0 bill\xf3n","0 bill\xf3ns"],t.w)
 B.dwe=new A.R(B.I,["00 bill\xf3ns"],t.w)
 B.djb=new A.aP([6,B.dyY,7,B.dtQ,12,B.dz9,13,B.dwe],t.D)
-B.dG_={I:0,"\u0130":1,"\xe2":2,"\xee":3,"\xfb":4}
-B.djc=new A.R(B.dG_,["\u0131","i","a","i","u"],t.w)
+B.dFZ={I:0,"\u0130":1,"\xe2":2,"\xee":3,"\xfb":4}
+B.djc=new A.R(B.dFZ,["\u0131","i","a","i","u"],t.w)
 B.dvf=new A.R(B.I,["0 \u1011\u1031\u102c\u1004\u103a"],t.w)
 B.dwX=new A.R(B.I,["0 \u101e\u1031\u102c\u1004\u103a\u1038"],t.w)
 B.dpL=new A.R(B.I,["0 \u101e\u102d\u1014\u103a\u1038"],t.w)
@@ -528250,21 +528261,21 @@ B.dCt={EN:0,GB:1,UK:2}
 B.djh=new A.R(B.dCt,["gb","gb","gb"],t.w)
 B.dCR={grass:0,asphalt:1,pavement:2,water:3}
 B.dji=new A.R(B.dCR,[2,1,1,2],t.dW)
-B.dER={SNT:0,STP:1,OOS:2,OS:3,KNT:4,DOS:5,BEK:6}
-B.aPM=new A.R(B.dER,[0,1,2,3,4,5,6],t.eL)
-B.dGg={releaseOwnership:0}
-B.HL=new A.R(B.dGg,[!0],t.Fc)
+B.dEQ={SNT:0,STP:1,OOS:2,OS:3,KNT:4,DOS:5,BEK:6}
+B.aPM=new A.R(B.dEQ,[0,1,2,3,4,5,6],t.eL)
+B.dGf={releaseOwnership:0}
+B.HL=new A.R(B.dGf,[!0],t.Fc)
 B.dGI={STAR:0,WORLD_STAR:1,ICONIC:2}
 B.djj=new A.R(B.dGI,[1,2,3],t.eL)
-B.dFx={TU:0,TURK:1,TURKEY:2,UK:3,USA:4,UAE:5,KOREA:6,GERMANY:7,GER:8,NED:9,POR:10,SUI:11,CRO:12,CZE:13,DEN:14,ROM:15,POL:16,EN:17,SC:18,SCT:19,WA:20,XI:21,"CZECH REPUBLIC":22}
-B.djk=new A.R(B.dFx,["TR","TR","TR","GB","US","AE","KR","DE","DE","NL","PT","CH","HR","CZ","DK","RO","PL","ENG","SCO","SCO","WAL","NIR","CZ"],t.w)
+B.dFw={TU:0,TURK:1,TURKEY:2,UK:3,USA:4,UAE:5,KOREA:6,GERMANY:7,GER:8,NED:9,POR:10,SUI:11,CRO:12,CZE:13,DEN:14,ROM:15,POL:16,EN:17,SC:18,SCT:19,WA:20,XI:21,"CZECH REPUBLIC":22}
+B.djk=new A.R(B.dFw,["TR","TR","TR","GB","US","AE","KR","DE","DE","NL","PT","CH","HR","CZ","DK","RO","PL","ENG","SCO","SCO","WAL","NIR","CZ"],t.w)
 B.djl=new A.aP([B.qA,1,B.nJ,2,B.wq,22,B.p2,5,B.wr,1],t.Nd)
 B.djm=new A.aP([B.qA,2,B.nJ,8,B.wq,26,B.p2,3,B.wr,2],t.Nd)
 B.djn=new A.aP([B.qA,2,B.nJ,10,B.wq,20,B.p2,6,B.wr,4],t.Nd)
 B.djo=new A.aP([B.qA,2,B.nJ,4,B.wq,22,B.p2,9,B.wr,3],t.Nd)
 B.djp=new A.aP([B.qA,1,B.nJ,5,B.wq,26,B.p2,2,B.wr,1],t.Nd)
 B.djq=new A.aP([B.qA,3,B.nJ,28,B.wq,24,B.p2,3,B.wr,4],t.Nd)
-B.dEO={SE:0,NO:1,DK:2,FI:3,IS:4,GB:5,IE:6,FR:7,BE:8,NL:9,DE:10,CH:11,AT:12,ES:13,PT:14,IT:15,GR:16,HR:17,RS:18,BA:19,SI:20,AL:21,ME:22,MK:23,RO:24,BG:25,PL:26,CZ:27,SK:28,HU:29,RU:30,UA:31,BY:32,GE:33,AM:34,AZ:35,TR:36,MA:37,TN:38,DZ:39,EG:40,SA:41,QA:42,AE:43,IQ:44,IR:45,IL:46,UZ:47,NG:48,SN:49,GH:50,CM:51,CI:52,ZA:53,BR:54,AR:55,UY:56,CL:57,CO:58,PE:59,EC:60,BO:61,PY:62,VE:63,US:64,CA:65,MX:66,CR:67,JM:68,JP:69,KR:70,CN:71,AU:72}
+B.dEN={SE:0,NO:1,DK:2,FI:3,IS:4,GB:5,IE:6,FR:7,BE:8,NL:9,DE:10,CH:11,AT:12,ES:13,PT:14,IT:15,GR:16,HR:17,RS:18,BA:19,SI:20,AL:21,ME:22,MK:23,RO:24,BG:25,PL:26,CZ:27,SK:28,HU:29,RU:30,UA:31,BY:32,GE:33,AM:34,AZ:35,TR:36,MA:37,TN:38,DZ:39,EG:40,SA:41,QA:42,AE:43,IQ:44,IR:45,IL:46,UZ:47,NG:48,SN:49,GH:50,CM:51,CI:52,ZA:53,BR:54,AR:55,UY:56,CL:57,CO:58,PE:59,EC:60,BO:61,PY:62,VE:63,US:64,CA:65,MX:66,CR:67,JM:68,JP:69,KR:70,CN:71,AU:72}
 B.cWP=s([30,28,16,10,6,5,3,2],t.t)
 B.cPp=s([12,16,20,14,14,18,6],t.t)
 B.cYh=s([0,0,0,0,4,25,0,3,0,0,0,0,60,0,4,4,0,0,0],t.t)
@@ -528328,7 +528339,7 @@ B.d7z=s([22,34,28,12,3,1,0,0],t.t)
 B.d6C=s([62,30,7,0,0,0,1],t.t)
 B.cHy=s([0,0,0,0,0,5,0,0,85,10,0,0,0,0,0,0,0,0,0],t.t)
 B.Xb=new A.oC(B.d7z,B.d6C,B.cHy)
-B.djr=new A.R(B.dEO,[B.DG,B.DG,B.DG,B.DG,B.DG,B.X9,B.X9,B.DH,B.DH,B.DH,B.DH,B.DH,B.oi,B.ags,B.ags,B.n0,B.n0,B.n0,B.n0,B.n0,B.n0,B.n0,B.n0,B.n0,B.n0,B.n0,B.oi,B.oi,B.oi,B.oi,B.oi,B.oi,B.oi,B.oi,B.oi,B.agt,B.agt,B.n_,B.n_,B.n_,B.n_,B.n_,B.n_,B.n_,B.n_,B.n_,B.n_,B.n_,B.DF,B.DF,B.DF,B.DF,B.DF,B.bdj,B.bdh,B.Xa,B.Xa,B.Xa,B.rx,B.rx,B.rx,B.rx,B.rx,B.rx,B.agr,B.agr,B.rx,B.rx,B.bdi,B.Xb,B.Xb,B.Xb,B.X9],A.aG("R<q,oC>"))
+B.djr=new A.R(B.dEN,[B.DG,B.DG,B.DG,B.DG,B.DG,B.X9,B.X9,B.DH,B.DH,B.DH,B.DH,B.DH,B.oi,B.ags,B.ags,B.n0,B.n0,B.n0,B.n0,B.n0,B.n0,B.n0,B.n0,B.n0,B.n0,B.n0,B.oi,B.oi,B.oi,B.oi,B.oi,B.oi,B.oi,B.oi,B.oi,B.agt,B.agt,B.n_,B.n_,B.n_,B.n_,B.n_,B.n_,B.n_,B.n_,B.n_,B.n_,B.n_,B.DF,B.DF,B.DF,B.DF,B.DF,B.bdj,B.bdh,B.Xa,B.Xa,B.Xa,B.rx,B.rx,B.rx,B.rx,B.rx,B.rx,B.agr,B.agr,B.rx,B.rx,B.bdi,B.Xb,B.Xb,B.Xb,B.X9],A.aG("R<q,oC>"))
 B.dqr=new A.R(B.I,["0\xa0\u09b9\u09be"],t.w)
 B.dw8=new A.R(B.I,["0\xa0\u09b2\u09be"],t.w)
 B.dsQ=new A.R(B.I,["0\xa0\u0995\u09cb"],t.w)
@@ -528367,16 +528378,16 @@ B.aPN=new A.aP([B.SA,B.cJO,B.SB,B.cHo,B.I2,B.cHu,B.SC,B.cMQ],A.aG("aP<o2,a_<q>>"
 B.aTk={clubhouse:0,training:1,academy:2,medical:3,scouting:4,finance:5,staff:6}
 B.Sc=new A.R(B.aTk,["clubhouse","antrenman","akademi","medical","scout","finance","staff"],t.w)
 B.HN=new A.R(B.aTk,["clubhouse","training","academy","medical","scout","finance","staff"],t.w)
-B.dFs={s:0,m:1,l:2}
-B.djw=new A.R(B.dFs,[144,160,180],t.dW)
+B.dFr={s:0,m:1,l:2}
+B.djw=new A.R(B.dFr,[144,160,180],t.dW)
 B.cjA=new A.a8o(1,"filledBlue")
 B.cjB=new A.a8o(2,"filledBlack")
 B.bpC=new A.a6t("outline",0,"outline")
 B.bpB=new A.a6t("filled_blue",1,"filled_blue")
 B.bpA=new A.a6t("filled_black",2,"filled_black")
 B.djx=new A.aP([B.auJ,B.bpC,B.cjA,B.bpB,B.cjB,B.bpA],A.aG("aP<a8o,a6t>"))
-B.dFO={savunmaYerlesimi:0,presOrg:1,pres:2,savunmaGecisi:3,hucumOrg:4,hucumGecisi:5,dtSavunma:6,dtHucum:7}
-B.aPO=new A.R(B.dFO,[0,1,1,2,3,4,5,6],t.eL)
+B.dFN={savunmaYerlesimi:0,presOrg:1,pres:2,savunmaGecisi:3,hucumOrg:4,hucumGecisi:5,dtSavunma:6,dtHucum:7}
+B.aPO=new A.R(B.dFN,[0,1,1,2,3,4,5,6],t.eL)
 B.aTg={Europe:0,Africa:1,Asia:2,NA:3,SA:4}
 B.dL0=new A.i(520,110)
 B.dL3=new A.i(550,240)
@@ -528475,8 +528486,8 @@ B.e6A=new A.F(-33,-56)
 B.e3B=new A.F(-1.5,-78.3)
 B.cA6=s([B.e6l,B.e6t,B.e6D,B.e6C,B.e6B,B.e4M,B.e81,B.e6m,B.e_K,B.e0E,B.e5A,B.e6v,B.e6A,B.e3B],t.G)
 B.HO=new A.R(B.aTg,[B.cM0,B.cRy,B.cAm,B.d5v,B.cA6],t.W1)
-B.dEV={FIZIKSEL:0,TEKNIK:1,TAKTIK:2,SAVUNMA:3,HUCUM:4,PRESS:5,CIFT_KALE:6,DURAN_TOP:7,FORMASYON:8,MEVKI_GRUP:9,OYUN_KURMA:10,REST:11,REJENERASYON:12,KALECI_OZEL:13}
-B.aPQ=new A.R(B.dEV,["fiziksel","teknik","taktik","savunma","hucum","press","cift_kale","duran_top","formasyon","mevki_grup","oyun_kurma","rest","rejenerasyon","kaleci_ozel"],t.w)
+B.dEU={FIZIKSEL:0,TEKNIK:1,TAKTIK:2,SAVUNMA:3,HUCUM:4,PRESS:5,CIFT_KALE:6,DURAN_TOP:7,FORMASYON:8,MEVKI_GRUP:9,OYUN_KURMA:10,REST:11,REJENERASYON:12,KALECI_OZEL:13}
+B.aPQ=new A.R(B.dEU,["fiziksel","teknik","taktik","savunma","hucum","press","cift_kale","duran_top","formasyon","mevki_grup","oyun_kurma","rest","rejenerasyon","kaleci_ozel"],t.w)
 B.du1=new A.R(B.I,["0 \u1796\u17b6\u1793\u17cb"],t.w)
 B.duk=new A.R(B.I,["000\u1796\u17b6\u1793\u17cb"],t.w)
 B.dqX=new A.R(B.I,["0 \u179b\u17b6\u1793"],t.w)
@@ -528661,8 +528672,8 @@ B.fnA=new A.Hi("KONDISYON_ANTRENORU",B.avg,!1)
 B.fnz=new A.Hi("FIZYOTERAPIST",B.avh,!1)
 B.fnD=new A.Hi("GOZLEMCI",B.avq,!1)
 B.lT=new A.R(B.dCY,[B.fny,B.fnC,B.fnE,B.fnB,B.fnA,B.fnz,B.fnD],A.aG("R<q,Hi>"))
-B.dDx={"tesis_v2/akademi_ev.webp":0,"tesis_v2/akademi_okul.webp":1,"tesis_v2/akademi_saha_mini.webp":2,"tesis_v2/akademi_saha_toprak.webp":3,"tesis_v2/akademi_yurt.webp":4,"tesis_v2/antrenman_ana_bina.webp":5,"tesis_v2/antrenman_baraka.webp":6,"tesis_v2/antrenman_kondisyon.webp":7,"tesis_v2/antrenman_soyunma.webp":8,"tesis_v2/cit_saha_filesi.webp":9,"tesis_v2/kubbe_sisme.webp":10,"tesis_v2/otopark_zemin.webp":11,"tesis_v2/projektor_diregi.webp":12,"tesis_v2/saha_cim_tam.webp":13,"tesis_v2/saha_duran_top.webp":14,"tesis_v2/saha_kaleci_yarim.webp":15,"tesis_v2/saha_kuru_yarim.webp":16,"tesis_v2/saha_sentetik_tam.webp":17,"depo_kucuk.webp":18,"saglik_l1.webp":19,"saglik_l3.webp":20,"saglik_l5.webp":21,"gozlem_l1.webp":22,"analiz_merkezi_l1.webp":23,"gozlem_l3.webp":24,"analiz_merkezi_l3.webp":25,"gozlem_l5.webp":26,"analiz_merkezi_l5.webp":27,"kulup_lokali.webp":28,"kulup_binasi.webp":29,"genel_mudurluk_modern.webp":30,"mali_isler_s.webp":31,"mali_isler_l.webp":32,"a_takim_binasi_s.webp":33,"a_takim_binasi_l.webp":34,"teknik_kadro.webp":35,"sponsor_meydani.webp":36,"kulup_muzesi.webp":37,"otel_stadyum.webp":38}
-B.djN=new A.R(B.dDx,["akademi_ev","akademi_okul","akademi_saha_mini","akademi_saha_toprak","akademi_yurt","antrenman_ana_bina","antrenman_baraka","antrenman_kondisyon","antrenman_soyunma","cit_saha_filesi","kubbe_sisme","otopark_zemin","projektor_diregi","saha_cim_tam","saha_duran_top","saha_kaleci_yarim","saha_kuru_yarim","saha_sentetik_tam","depo_kucuk","saglik_l1","saglik_l3","saglik_l5","gozlem_l1","gozlem_l1","gozlem_l3","gozlem_l3","gozlem_l5","gozlem_l5","kurum_kulup_l1","kurum_kulup_l2","kurum_kulup_l3","kurum_mali_s","kurum_mali_l","kurum_kadro_s","kurum_kadro_l","kurum_kadro_s","kurum_sponsor_meydani","venue_muze","venue_otel"],t.w)
+B.dDw={"tesis_v2/akademi_ev.webp":0,"tesis_v2/akademi_okul.webp":1,"tesis_v2/akademi_saha_mini.webp":2,"tesis_v2/akademi_saha_toprak.webp":3,"tesis_v2/akademi_yurt.webp":4,"tesis_v2/antrenman_ana_bina.webp":5,"tesis_v2/antrenman_baraka.webp":6,"tesis_v2/antrenman_kondisyon.webp":7,"tesis_v2/antrenman_soyunma.webp":8,"tesis_v2/cit_saha_filesi.webp":9,"tesis_v2/kubbe_sisme.webp":10,"tesis_v2/otopark_zemin.webp":11,"tesis_v2/projektor_diregi.webp":12,"tesis_v2/saha_cim_tam.webp":13,"tesis_v2/saha_duran_top.webp":14,"tesis_v2/saha_kaleci_yarim.webp":15,"tesis_v2/saha_kuru_yarim.webp":16,"tesis_v2/saha_sentetik_tam.webp":17,"depo_kucuk.webp":18,"saglik_l1.webp":19,"saglik_l3.webp":20,"saglik_l5.webp":21,"gozlem_l1.webp":22,"analiz_merkezi_l1.webp":23,"gozlem_l3.webp":24,"analiz_merkezi_l3.webp":25,"gozlem_l5.webp":26,"analiz_merkezi_l5.webp":27,"kulup_lokali.webp":28,"kulup_binasi.webp":29,"genel_mudurluk_modern.webp":30,"mali_isler_s.webp":31,"mali_isler_l.webp":32,"a_takim_binasi_s.webp":33,"a_takim_binasi_l.webp":34,"teknik_kadro.webp":35,"sponsor_meydani.webp":36,"kulup_muzesi.webp":37,"otel_stadyum.webp":38}
+B.djN=new A.R(B.dDw,["akademi_ev","akademi_okul","akademi_saha_mini","akademi_saha_toprak","akademi_yurt","antrenman_ana_bina","antrenman_baraka","antrenman_kondisyon","antrenman_soyunma","cit_saha_filesi","kubbe_sisme","otopark_zemin","projektor_diregi","saha_cim_tam","saha_duran_top","saha_kaleci_yarim","saha_kuru_yarim","saha_sentetik_tam","depo_kucuk","saglik_l1","saglik_l3","saglik_l5","gozlem_l1","gozlem_l1","gozlem_l3","gozlem_l3","gozlem_l5","gozlem_l5","kurum_kulup_l1","kurum_kulup_l2","kurum_kulup_l3","kurum_mali_s","kurum_mali_l","kurum_kadro_s","kurum_kadro_l","kurum_kadro_s","kurum_sponsor_meydani","venue_muze","venue_otel"],t.w)
 B.dD2={parking:0,hotel:1,museum:2,store:3,cafe:4,reserve1:5,reserve2:6}
 B.exf=new A.ar(2,2.5)
 B.UP=new A.ar(2,2)
@@ -529279,14 +529290,14 @@ B.duQ=new A.R(B.I,["000 \u0645\u0644\u064a\u0648\u0646"],t.w)
 B.dqO=new A.R(B.I,["0 \u0645\u0644\u064a\u0627\u0631"],t.w)
 B.du5=new A.R(B.I,["0 \u062a\u0631\u0644\u064a\u0648\u0646"],t.w)
 B.a7R=new A.aP([3,B.dyd,4,B.dxz,6,B.dyc,8,B.duQ,9,B.dqO,12,B.du5],t.D)
-B.dFC={sehir_apartman_a:0,sehir_apartman_b:1,sehir_apartman_c:2,sehir_dukkan_a:3,sehir_dukkan_b:4,sehir_ofis_a:5,sehir_ofis_b:6,ev_mustakil_a:7,ev_mustakil_b:8,ev_mustakil_c:9,ev_sira_a:10,ev_villa_a:11,apartman_d:12,apartman_e:13,konut_kule_a:14,konut_kule_b:15,mahalle_firin:16,mahalle_market:17,kafe_restoran:18,eczane:19,benzin_istasyonu:20,okul:21,belediye:22,saat_kulesi:23,fabrika_depo:24,depo_kucuk:25,ofis_c:26,ofis_d:27,mahalle_hali_saha:28,fan_shop:29,taraftar_kafe:30,bilet_gisesi:31,tramvay_duragi:32,stadyum_totem:33,stadyum_giris_kapisi:34,otopark_giris:35,otopark_kati:36,otel_stadyum:37,kulup_muzesi:38,kopru:39,kopru_yaya:40,nehir_kiyi_a:41,nehir_kiyi_b:42,orman_kumesi_a:43,orman_kumesi_b:44,tarla_bugday:45,tarla_cicek:46,bahce_sebze:47,park_zemin:48,sira_ev_a:49,sira_ev_b:50,sira_ev_c:51,carsi:52,gar_binasi:53,metro_girisi:54,oyun_parki:55,sanayi_hol_a:56,sanayi_hol_b:57,silo:58,liman_vinci:59,konteyner_yigini:60,fener:61,marina_iskele:62}
+B.dFB={sehir_apartman_a:0,sehir_apartman_b:1,sehir_apartman_c:2,sehir_dukkan_a:3,sehir_dukkan_b:4,sehir_ofis_a:5,sehir_ofis_b:6,ev_mustakil_a:7,ev_mustakil_b:8,ev_mustakil_c:9,ev_sira_a:10,ev_villa_a:11,apartman_d:12,apartman_e:13,konut_kule_a:14,konut_kule_b:15,mahalle_firin:16,mahalle_market:17,kafe_restoran:18,eczane:19,benzin_istasyonu:20,okul:21,belediye:22,saat_kulesi:23,fabrika_depo:24,depo_kucuk:25,ofis_c:26,ofis_d:27,mahalle_hali_saha:28,fan_shop:29,taraftar_kafe:30,bilet_gisesi:31,tramvay_duragi:32,stadyum_totem:33,stadyum_giris_kapisi:34,otopark_giris:35,otopark_kati:36,otel_stadyum:37,kulup_muzesi:38,kopru:39,kopru_yaya:40,nehir_kiyi_a:41,nehir_kiyi_b:42,orman_kumesi_a:43,orman_kumesi_b:44,tarla_bugday:45,tarla_cicek:46,bahce_sebze:47,park_zemin:48,sira_ev_a:49,sira_ev_b:50,sira_ev_c:51,carsi:52,gar_binasi:53,metro_girisi:54,oyun_parki:55,sanayi_hol_a:56,sanayi_hol_b:57,silo:58,liman_vinci:59,konteyner_yigini:60,fener:61,marina_iskele:62}
 B.hZ=new A.AU(2,2,!1)
 B.iK=new A.AU(2,1,!1)
 B.bsg=new A.AU(4,1,!1)
 B.Y4=new A.AU(4,2,!0)
 B.bsh=new A.AU(4,1,!0)
 B.aiI=new A.AU(2,2,!0)
-B.Se=new A.R(B.dFC,[B.bL,B.bL,B.bL,B.bL,B.bL,B.hZ,B.hZ,B.bL,B.bL,B.bL,B.iK,B.bL,B.bL,B.bL,B.bL,B.bL,B.bL,B.bL,B.bL,B.bL,B.hZ,B.hZ,B.hZ,B.bL,B.hZ,B.iK,B.hZ,B.hZ,B.hZ,B.bL,B.bL,B.bL,B.bsg,B.bL,B.iK,B.bL,B.hZ,B.hZ,B.hZ,B.Y4,B.bsh,B.iK,B.iK,B.iK,B.iK,B.Y4,B.Y4,B.aiI,B.aiI,B.bL,B.bL,B.bL,B.iK,B.hZ,B.bL,B.bL,B.iK,B.hZ,B.hZ,B.hZ,B.hZ,B.bL,B.iK],t.Mb)
+B.Se=new A.R(B.dFB,[B.bL,B.bL,B.bL,B.bL,B.bL,B.hZ,B.hZ,B.bL,B.bL,B.bL,B.iK,B.bL,B.bL,B.bL,B.bL,B.bL,B.bL,B.bL,B.bL,B.bL,B.hZ,B.hZ,B.hZ,B.bL,B.hZ,B.iK,B.hZ,B.hZ,B.hZ,B.bL,B.bL,B.bL,B.bsg,B.bL,B.iK,B.bL,B.hZ,B.hZ,B.hZ,B.Y4,B.bsh,B.iK,B.iK,B.iK,B.iK,B.Y4,B.Y4,B.aiI,B.aiI,B.bL,B.bL,B.bL,B.iK,B.hZ,B.bL,B.bL,B.iK,B.hZ,B.hZ,B.hZ,B.hZ,B.bL,B.iK],t.Mb)
 B.Jw=new A.d8(B.u0,!1,!1,!1,!1,B.bS,!0)
 B.XM=new A.Fx()
 B.dn5=new A.aP([B.Jw,B.XM],t.Fp)
@@ -529297,12 +529308,12 @@ B.T7=new A.Ft(3,"topuTut")
 B.aTm={mentality:0,pressing:1,defensiveLine:2}
 B.dyB=new A.R(B.aTm,["HUCUM","HIGH","ILERIDE"],t.w)
 B.dyA=new A.R(B.aTm,["DEFANSIF","LOW","GERIDE"],t.w)
-B.dEK={mentality:0,pasStyle:1,pressing:2}
-B.di8=new A.R(B.dEK,["DENGELI","SHORT","LOW"],t.w)
+B.dEJ={mentality:0,pasStyle:1,pressing:2}
+B.di8=new A.R(B.dEJ,["DENGELI","SHORT","LOW"],t.w)
 B.BQ=new A.aP([B.T4,B.dyB,B.T5,B.a7E,B.T6,B.dyA,B.T7,B.di8],A.aG("aP<Ft,ah<q,q>>"))
-B.dFW={"iso_8859-1:1987":0,"iso-ir-100":1,"iso_8859-1":2,"iso-8859-1":3,latin1:4,l1:5,ibm819:6,cp819:7,csisolatin1:8,"iso-ir-6":9,"ansi_x3.4-1968":10,"ansi_x3.4-1986":11,"iso_646.irv:1991":12,"iso646-us":13,"us-ascii":14,us:15,ibm367:16,cp367:17,csascii:18,ascii:19,csutf8:20,"utf-8":21}
+B.dFV={"iso_8859-1:1987":0,"iso-ir-100":1,"iso_8859-1":2,"iso-8859-1":3,latin1:4,l1:5,ibm819:6,cp819:7,csisolatin1:8,"iso-ir-6":9,"ansi_x3.4-1968":10,"ansi_x3.4-1986":11,"iso_646.irv:1991":12,"iso646-us":13,"us-ascii":14,us:15,ibm367:16,cp367:17,csascii:18,ascii:19,csutf8:20,"utf-8":21}
 B.n4=new A.aYm()
-B.dn6=new A.R(B.dFW,[B.n5,B.n5,B.n5,B.n5,B.n5,B.n5,B.n5,B.n5,B.n5,B.n4,B.n4,B.n4,B.n4,B.n4,B.n4,B.n4,B.n4,B.n4,B.n4,B.n4,B.bd,B.bd],A.aG("R<q,Ot>"))
+B.dn6=new A.R(B.dFV,[B.n5,B.n5,B.n5,B.n5,B.n5,B.n5,B.n5,B.n5,B.n5,B.n4,B.n4,B.n4,B.n4,B.n4,B.n4,B.n4,B.n4,B.n4,B.n4,B.n4,B.bd,B.bd],A.aG("R<q,Ot>"))
 B.dn7=new A.aP([1,"a",2,"ye",3,"a",4,"a",5,"ye"],t.qW)
 B.fpY=new A.F(1,2)
 B.brh=new A.Ep(600,3)
@@ -529315,8 +529326,8 @@ B.brk=new A.Ep(990,9)
 B.aZS=new A.F(3,4)
 B.brg=new A.Ep(1120,12)
 B.dn8=new A.aP([1,B.brh,2,B.bri,3,B.brj,4,B.brk,5,B.brg],A.aG("aP<w,Ep>"))
-B.dFX={down:0,run:1,treat:2,signal:3,bearers:4,load:5,carry:6}
-B.aQj=new A.R(B.dFX,[27,24,19,18,15.5,12,7],t.dW)
+B.dFW={down:0,run:1,treat:2,signal:3,bearers:4,load:5,carry:6}
+B.aQj=new A.R(B.dFW,[27,24,19,18,15.5,12,7],t.dW)
 B.dH0={aliceblue:0,antiquewhite:1,aqua:2,aquamarine:3,azure:4,beige:5,bisque:6,black:7,blanchedalmond:8,blue:9,blueviolet:10,brown:11,burlywood:12,cadetblue:13,chartreuse:14,chocolate:15,coral:16,cornflowerblue:17,cornsilk:18,crimson:19,cyan:20,darkblue:21,darkcyan:22,darkgoldenrod:23,darkgray:24,darkgreen:25,darkgrey:26,darkkhaki:27,darkmagenta:28,darkolivegreen:29,darkorange:30,darkorchid:31,darkred:32,darksalmon:33,darkseagreen:34,darkslateblue:35,darkslategray:36,darkslategrey:37,darkturquoise:38,darkviolet:39,deeppink:40,deepskyblue:41,dimgray:42,dimgrey:43,dodgerblue:44,firebrick:45,floralwhite:46,forestgreen:47,fuchsia:48,gainsboro:49,ghostwhite:50,gold:51,goldenrod:52,gray:53,grey:54,green:55,greenyellow:56,honeydew:57,hotpink:58,indianred:59,indigo:60,ivory:61,khaki:62,lavender:63,lavenderblush:64,lawngreen:65,lemonchiffon:66,lightblue:67,lightcoral:68,lightcyan:69,lightgoldenrodyellow:70,lightgray:71,lightgreen:72,lightgrey:73,lightpink:74,lightsalmon:75,lightseagreen:76,lightskyblue:77,lightslategray:78,lightslategrey:79,lightsteelblue:80,lightyellow:81,lime:82,limegreen:83,linen:84,magenta:85,maroon:86,mediumaquamarine:87,mediumblue:88,mediumorchid:89,mediumpurple:90,mediumseagreen:91,mediumslateblue:92,mediumspringgreen:93,mediumturquoise:94,mediumvioletred:95,midnightblue:96,mintcream:97,mistyrose:98,moccasin:99,navajowhite:100,navy:101,oldlace:102,olive:103,olivedrab:104,orange:105,orangered:106,orchid:107,palegoldenrod:108,palegreen:109,paleturquoise:110,palevioletred:111,papayawhip:112,peachpuff:113,peru:114,pink:115,plum:116,powderblue:117,purple:118,red:119,rosybrown:120,royalblue:121,saddlebrown:122,salmon:123,sandybrown:124,seagreen:125,seashell:126,sienna:127,silver:128,skyblue:129,slateblue:130,slategray:131,slategrey:132,snow:133,springgreen:134,steelblue:135,tan:136,teal:137,thistle:138,tomato:139,transparent:140,turquoise:141,violet:142,wheat:143,white:144,whitesmoke:145,yellow:146,yellowgreen:147}
 B.bwi=new A.cl(4293982463)
 B.bws=new A.cl(4294634455)
@@ -529459,7 +529470,7 @@ B.dn9=new A.R(B.dH0,[B.bwi,B.bws,B.aje,B.bvv,B.bwk,B.bwn,B.bwL,B.rH,B.bwN,B.bv_,
 B.dqj=new A.R(B.I,["0 milioi"],t.w)
 B.dt0=new A.R(B.I,["0 bilioi"],t.w)
 B.dna=new A.aP([6,B.dqj,12,B.dt0],t.D)
-B.dEI={addressCity:0,addressCityAndState:1,addressState:2,birthday:3,birthdayDay:4,birthdayMonth:5,birthdayYear:6,countryCode:7,countryName:8,creditCardExpirationDate:9,creditCardExpirationDay:10,creditCardExpirationMonth:11,creditCardExpirationYear:12,creditCardFamilyName:13,creditCardGivenName:14,creditCardMiddleName:15,creditCardName:16,creditCardNumber:17,creditCardSecurityCode:18,creditCardType:19,email:20,familyName:21,fullStreetAddress:22,gender:23,givenName:24,impp:25,jobTitle:26,language:27,location:28,middleInitial:29,middleName:30,name:31,namePrefix:32,nameSuffix:33,newPassword:34,newUsername:35,nickname:36,oneTimeCode:37,organizationName:38,password:39,photo:40,postalAddress:41,postalAddressExtended:42,postalAddressExtendedPostalCode:43,postalCode:44,streetAddressLevel1:45,streetAddressLevel2:46,streetAddressLevel3:47,streetAddressLevel4:48,streetAddressLine1:49,streetAddressLine2:50,streetAddressLine3:51,sublocality:52,telephoneNumber:53,telephoneNumberAreaCode:54,telephoneNumberCountryCode:55,telephoneNumberDevice:56,telephoneNumberExtension:57,telephoneNumberLocal:58,telephoneNumberLocalPrefix:59,telephoneNumberLocalSuffix:60,telephoneNumberNational:61,transactionAmount:62,transactionCurrency:63,url:64,username:65}
+B.dEH={addressCity:0,addressCityAndState:1,addressState:2,birthday:3,birthdayDay:4,birthdayMonth:5,birthdayYear:6,countryCode:7,countryName:8,creditCardExpirationDate:9,creditCardExpirationDay:10,creditCardExpirationMonth:11,creditCardExpirationYear:12,creditCardFamilyName:13,creditCardGivenName:14,creditCardMiddleName:15,creditCardName:16,creditCardNumber:17,creditCardSecurityCode:18,creditCardType:19,email:20,familyName:21,fullStreetAddress:22,gender:23,givenName:24,impp:25,jobTitle:26,language:27,location:28,middleInitial:29,middleName:30,name:31,namePrefix:32,nameSuffix:33,newPassword:34,newUsername:35,nickname:36,oneTimeCode:37,organizationName:38,password:39,photo:40,postalAddress:41,postalAddressExtended:42,postalAddressExtendedPostalCode:43,postalCode:44,streetAddressLevel1:45,streetAddressLevel2:46,streetAddressLevel3:47,streetAddressLevel4:48,streetAddressLine1:49,streetAddressLine2:50,streetAddressLine3:51,sublocality:52,telephoneNumber:53,telephoneNumberAreaCode:54,telephoneNumberCountryCode:55,telephoneNumberDevice:56,telephoneNumberExtension:57,telephoneNumberLocal:58,telephoneNumberLocalPrefix:59,telephoneNumberLocalSuffix:60,telephoneNumberNational:61,transactionAmount:62,transactionCurrency:63,url:64,username:65}
 B.kB=new A.ue(9,null,null)
 B.rc=new A.ue(4,null,null)
 B.o8=new A.ue(2,!1,!1)
@@ -529469,9 +529480,9 @@ B.uI=new A.ue(5,null,null)
 B.adq=new A.ue(6,null,null)
 B.px=new A.ue(3,null,null)
 B.eBm=new A.ue(2,!1,!0)
-B.dnb=new A.R(B.dEI,[B.kB,B.kB,B.kB,B.rc,B.rc,B.rc,B.rc,B.o8,B.jz,B.rc,B.rc,B.rc,B.rc,B.o9,B.o9,B.o9,B.o9,B.o8,B.o8,B.jz,B.uI,B.o9,B.kB,B.jz,B.o9,B.adq,B.jz,B.jz,B.kB,B.o9,B.o9,B.o9,B.o9,B.o9,B.jz,B.jz,B.jz,B.jz,B.jz,B.jz,B.jz,B.kB,B.kB,B.o8,B.o8,B.kB,B.kB,B.kB,B.kB,B.kB,B.kB,B.kB,B.kB,B.px,B.px,B.px,B.px,B.px,B.px,B.px,B.px,B.px,B.eBm,B.jz,B.adq,B.jz],A.aG("R<q,ue>"))
-B.dDt={"/yonetim/stadyum":0,"/yonetim/antrenman":1,"/yonetim/altyapi":2,"/yonetim/saglik":3,"/yonetim/gozlem-agi":4}
-B.aQk=new A.R(B.dDt,["STADIUM","TRAINING","ACADEMY","MEDICAL","SCOUT"],t.w)
+B.dnb=new A.R(B.dEH,[B.kB,B.kB,B.kB,B.rc,B.rc,B.rc,B.rc,B.o8,B.jz,B.rc,B.rc,B.rc,B.rc,B.o9,B.o9,B.o9,B.o9,B.o8,B.o8,B.jz,B.uI,B.o9,B.kB,B.jz,B.o9,B.adq,B.jz,B.jz,B.kB,B.o9,B.o9,B.o9,B.o9,B.o9,B.jz,B.jz,B.jz,B.jz,B.jz,B.jz,B.jz,B.kB,B.kB,B.o8,B.o8,B.kB,B.kB,B.kB,B.kB,B.kB,B.kB,B.kB,B.kB,B.px,B.px,B.px,B.px,B.px,B.px,B.px,B.px,B.px,B.eBm,B.jz,B.adq,B.jz],A.aG("R<q,ue>"))
+B.dDs={"/yonetim/stadyum":0,"/yonetim/antrenman":1,"/yonetim/altyapi":2,"/yonetim/saglik":3,"/yonetim/gozlem-agi":4}
+B.aQk=new A.R(B.dDs,["STADIUM","TRAINING","ACADEMY","MEDICAL","SCOUT"],t.w)
 B.dCx={SUPER_HISTORIC:0,HISTORIC:1,BIG_CITY:2,RISING_POWER:3,PASSIONATE:4,INDUSTRIAL:5,PORT_CITY:6}
 B.BR=new A.R(B.dCx,["classic","classic","modern","modern","fortress","fortress","harbour"],t.w)
 B.aTf={THROW_IN:0,GOAL_KICK:1,CORNER:2,FREE_KICK:3}
@@ -529485,8 +529496,8 @@ B.dnc=new A.R(B.dCP,["c","C","g","G","i","I","o","O","s","S","u","U"],t.w)
 B.aTl={S:0,M:1,L:2,XL:3}
 B.dnd=new A.R(B.aTl,[0,1,2,3],t.eL)
 B.aQm=new A.R(B.aTl,[0.8,0.8,0.8,0.8],t.dW)
-B.dEf={jog:0,cooldown:1,warmup:2,jogSlow:3,closing:4}
-B.dnf=new A.R(B.dEf,[4.2,4.2,4.2,3.2,3.2],t.dW)
+B.dEe={jog:0,cooldown:1,warmup:2,jogSlow:3,closing:4}
+B.dnf=new A.R(B.dEe,[4.2,4.2,4.2,3.2,3.2],t.dW)
 B.dGB={ofis:0,mesajlar:1,takvim:2,kadro:3,"kadro-taktik":4,"mac-hazirlik":5,antrenman:6,fikstur:7,"puan-durumu":8,kupa:9,pazar:10,kesif:11,gorusmeler:12,"gozlemci-raporlari":13,"oyuncu-ara":14,finans:15,sponsorluklar:16,stadyum:17,taraftarlar:18,altyapi:19,"tesis-antrenman":20,"gozlem-agi":21,menajer:22,ayarlar:23,"yasal-kosullar":24,"yasal-gizlilik":25}
 B.cv0=new A.kt("/news")
 B.cuP=new A.kt("/ofis/mesajlar")
@@ -529515,7 +529526,7 @@ B.cuV=new A.kt("/yonetim/yetki")
 B.cv6=new A.a9G("TERMS")
 B.cv5=new A.a9G("PRIVACY_POLICY")
 B.aQn=new A.R(B.dGB,[B.cv0,B.cuP,B.cv3,B.cv4,B.cuJ,B.cv_,B.cuX,B.cuU,B.cv2,B.cuS,B.cuT,B.cuL,B.cuR,B.cuQ,B.cv1,B.cuN,B.cuK,B.cuZ,B.cuI,B.cuW,B.cuY,B.cuO,B.cuM,B.cuV,B.cv6,B.cv5],A.aG("R<q,a9E>"))
-B.dDF={GK:0,CB:1,FB:2,DM:3,CM:4,W:5,ST:6}
+B.dDE={GK:0,CB:1,FB:2,DM:3,CM:4,W:5,ST:6}
 B.d3s=s(["kaleci_uzun"],t.s)
 B.d8N=s(["stoper_iri_kel","defansif_topuz"],t.s)
 B.d3t=s(["kanat_kisa_afro","defansif_topuz"],t.s)
@@ -529523,7 +529534,7 @@ B.cXV=s(["defansif_topuz","ortasaha_uzun_sac"],t.s)
 B.d6d=s(["ortasaha_uzun_sac","forvet_uzun"],t.s)
 B.d3u=s(["kanat_kisa_afro","forvet_uzun"],t.s)
 B.d0J=s(["forvet_uzun","stoper_iri_kel"],t.s)
-B.dng=new A.R(B.dDF,[B.d3s,B.d8N,B.d3t,B.cXV,B.d6d,B.d3u,B.d0J],t.VJ)
+B.dng=new A.R(B.dDE,[B.d3s,B.d8N,B.d3t,B.cXV,B.d6d,B.d3u,B.d0J],t.VJ)
 B.doJ=new A.R(B.I,["\xa40\xa0k"],t.w)
 B.dub=new A.R(B.I,["\xa40\xa0m"],t.w)
 B.drv=new A.R(B.I,["\xa40\xa0mjd"],t.w)
@@ -529551,7 +529562,7 @@ B.aQq=new A.aP([1,10,2,18,3,26,4,35,5,44,6,53,7,62,8,70,9,78,10,86,11,93,12,100]
 B.a7S=new A.aP([1,0,2,0,3,0,4,100,5,250,6,500,7,1000,8,1800,9,3000,10,5000,11,8000,12,14e3],t.KL)
 B.dGz={type:0}
 B.dnj=new A.R(B.dGz,["line"],t.w)
-B.dFq={ev_a_faul:0,ev_a_kurtaris:1}
+B.dFp={ev_a_faul:0,ev_a_kurtaris:1}
 B.cS3=s([0,290,108,90,54,64.8],t.n)
 B.cHz=s([120,298,115,88,57.5,63.4],t.n)
 B.cOE=s([266,293,96,93,48,83.7],t.n)
@@ -529566,7 +529577,7 @@ B.d5i=s([708,199,106,88,53,86],t.n)
 B.cAN=s([821,199,59,90,29.5,88],t.n)
 B.dcn=s([891,199,62,94,31,92],t.n)
 B.dij=new A.aP([403,B.d5i,404,B.cAN,405,B.dcn],t.JE)
-B.aQr=new A.R(B.dFq,[B.diX,B.dij],A.aG("R<q,ah<w,a_<v>>>"))
+B.aQr=new A.R(B.dFp,[B.diX,B.dij],A.aG("R<q,ah<w,a_<v>>>"))
 B.dnk=new A.R(B.cr,[],A.aG("R<wG,v>"))
 B.fpK=new A.R(B.cr,[],A.aG("R<qJ,v>"))
 B.aQA=new A.R(B.cr,[],A.aG("R<ao,ahF>"))
@@ -529674,7 +529685,7 @@ B.cOf=s([B.Hm,null,null,B.Hs],t.ia)
 B.cYJ=s([B.Hn,null,null,B.Hu],t.ia)
 B.cEV=s([B.ph,B.ph,B.qK,null],t.ia)
 B.dnz=new A.aP(["*",B.cCX,"+",B.d0Z,"-",B.cKM,".",B.cSR,"/",B.cyy,"0",B.d7l,"1",B.d41,"2",B.cE0,"3",B.d9D,"4",B.d3V,"5",B.cDH,"6",B.cAn,"7",B.cGj,"8",B.d17,"9",B.d25,"Alt",B.cES,"AltGraph",B.d7n,"ArrowDown",B.cOa,"ArrowLeft",B.cOb,"ArrowRight",B.cOc,"ArrowUp",B.d8m,"Clear",B.d3z,"Control",B.cET,"Delete",B.cWn,"End",B.cOd,"Enter",B.cDj,"Home",B.cOe,"Insert",B.d3A,"Meta",B.cEU,"PageDown",B.cOf,"PageUp",B.cYJ,"Shift",B.cEV],A.aG("aP<q,a_<as?>>"))
-B.dFH={PARK:0,KORDON:1,MEYDAN:2,OKUL:3,IBADET:4,PAZAR:5,HASTANE:6,BELEDIYE:7,KULTUR:8,SPOR_REZERV:9,SPOR_YAN:10,YESIL:11}
+B.dFG={PARK:0,KORDON:1,MEYDAN:2,OKUL:3,IBADET:4,PAZAR:5,HASTANE:6,BELEDIYE:7,KULTUR:8,SPOR_REZERV:9,SPOR_YAN:10,YESIL:11}
 B.bJe=new A.c(1,0.6509803921568628,0.8352941176470589,0.6078431372549019,B.h)
 B.bsV=new A.c(1,0.9098039215686274,0.8627450980392157,0.7764705882352941,B.h)
 B.c0g=new A.c(1,0.9137254901960784,0.8901960784313725,0.8117647058823529,B.h)
@@ -529684,7 +529695,7 @@ B.byt=new A.c(1,0.8470588235294118,0.9019607843137255,0.8,B.h)
 B.bZ9=new A.c(1,0.9019607843137255,0.8627450980392157,0.796078431372549,B.h)
 B.bTb=new A.c(1,0.9058823529411765,0.8784313725490196,0.8392156862745098,B.h)
 B.bY3=new A.c(1,0.788235294117647,0.8745098039215686,0.6235294117647059,B.h)
-B.aQE=new A.R(B.dFH,[B.apy,B.bJe,B.bsV,B.c0g,B.bSm,B.bBl,B.byt,B.bZ9,B.bTb,B.bY3,B.amx,B.ZO],t.Kx)
+B.aQE=new A.R(B.dFG,[B.apy,B.bJe,B.bsV,B.c0g,B.bSm,B.bBl,B.byt,B.bZ9,B.bTb,B.bY3,B.amx,B.ZO],t.Kx)
 B.dGD={final:0,cup:1,friendly:2,opener:3,afterLoss:4,streak:5,underdog:6,favourite:7,home:8,away:9}
 B.dnA=new A.R(B.dGD,["final","kupa","hazirlik","acilis","yenilgi","seri","zor","favori","ic","dis"],t.w)
 B.ewn=new A.d8(B.u1,!1,!1,!1,!1,B.bS,!1)
@@ -529716,8 +529727,8 @@ B.dON=new A.i(0.61,0.31)
 B.dNQ=new A.i(0.505,0.47)
 B.cPJ=s([B.dR7,B.dON,B.dNQ],t.L)
 B.dnE=new A.R(B.dD7,[B.cPJ],t.OU)
-B.dEs={HIGH_PRESS:0,POSSESSION:1,COUNTER:2,ATTACKING:3,DEFENSIVE:4}
-B.dnF=new A.R(B.dEs,["assets/images/tactics/press.png","assets/images/tactics/possession.png","assets/images/tactics/counter.png","assets/images/tactics/attacking.png","assets/images/tactics/defensive.png"],t.w)
+B.dEr={HIGH_PRESS:0,POSSESSION:1,COUNTER:2,ATTACKING:3,DEFENSIVE:4}
+B.dnF=new A.R(B.dEr,["assets/images/tactics/press.png","assets/images/tactics/possession.png","assets/images/tactics/counter.png","assets/images/tactics/attacking.png","assets/images/tactics/defensive.png"],t.w)
 B.cDb=s([500,2000,4000,8000,16e3,32e3],t.t)
 B.cBz=s([500,1500,4000,9000,18e3],t.t)
 B.czm=s([1000,2500,5000],t.t)
@@ -529734,8 +529745,8 @@ B.eqO=new A.pT(10,"star")
 B.eqP=new A.pT(12,"chart")
 B.b0Y=new A.pT(13,"person")
 B.dnG=new A.aP([B.b0X,'<path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/>',B.eqN,'<path d="M2 8h15v8H2zm2 2v4h6v-4zm15 0h2v4h-2z"/>',B.abk,'<path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 8.5 8.5 0 1 0 21 14.5z"/>',B.eqQ,'<path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.6V6h-2v7.4l5 3 1-1.7z"/>',B.b0Z,'<path d="M15 6a7 7 0 1 0 0 12 7 7 0 0 0 6.7-5H14V6zm-6 4a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/>',B.Uj,'<path d="M12 21S3 14.5 3 8.9A4.9 4.9 0 0 1 12 6a4.9 4.9 0 0 1 9 2.9C21 14.5 12 21 12 21z"/>',B.eqR,'<path d="M12 3l7 8h-4v3h-6v-3H5z"/><path d="M12 12l7 8h-4v1h-6v-1H5z"/>',B.eqS,'<path d="M12 5l7 9h-4v5h-6v-5H5z"/>',B.eqT,'<path d="M4 10h16v4H4z"/>',B.eqU,'<path d="M6 2h12v5l-4 5 4 5v5H6v-5l4-5-4-5z"/>',B.eqO,'<path d="M12 2l3 6.5 7 .9-5 4.8 1.3 7L12 17.9 5.7 21.2 7 14.2 2 9.4l7-.9z"/>',B.J9,'<path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 3.2l3.6 2.6-1.4 4.2H9.8L8.4 7.8z"/>',B.eqP,'<path d="M4 19h16v2H4zM6 10h3v7H6zm5-5h3v12h-3zm5 8h3v4h-3z"/>',B.b0Y,'<path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.7-9 6v2h18v-2c0-3.3-4-6-9-6z"/>'],A.aG("aP<pT,q>"))
-B.dEh={EN:0,ENG:1,ENGLAND:2,SC:3,SCO:4,SCT:5,SCOTLAND:6,WAL:7,WALES:8,NIR:9,WA:10,XI:11}
-B.dnH=new A.R(B.dEh,["gb-eng","gb-eng","gb-eng","gb-sct","gb-sct","gb-sct","gb-sct","gb-wls","gb-wls","gb-nir","gb-wls","gb"],t.w)
+B.dEg={EN:0,ENG:1,ENGLAND:2,SC:3,SCO:4,SCT:5,SCOTLAND:6,WAL:7,WALES:8,NIR:9,WA:10,XI:11}
+B.dnH=new A.R(B.dEg,["gb-eng","gb-eng","gb-eng","gb-sct","gb-sct","gb-sct","gb-sct","gb-wls","gb-wls","gb-nir","gb-wls","gb"],t.w)
 B.dhM=new A.R(B.pl,["0 mh\xedle","0 m\xedle","0 mh\xedle","0 m\xedle","0 mh\xedle"],t.w)
 B.dvm=new A.R(B.I,["00 m\xedle"],t.w)
 B.dhN=new A.R(B.pl,["0 mhilli\xfan","0 milli\xfan","0 mhilli\xfan","0 milli\xfan","0 mhilli\xfan"],t.w)
@@ -529750,7 +529761,7 @@ B.dnI=new A.aP([3,B.dhM,4,B.dvm,6,B.dhN,7,B.dq9,9,B.dhE,10,B.dhI,11,B.duX,12,B.d
 B.aTc={STP:0,BEK:1,DOS:2,OS:3,OOS:4,KNT:5,SNT:6}
 B.dxH=new A.R(B.aTc,[0.34,0.88,0.3,0.62,0.5,0.84,0.38],t.dW)
 B.dxI=new A.R(B.aTc,[0,0.12,0.36,0.5,0.66,0.72,1],t.dW)
-B.dDU={multiply:0,screen:1,overlay:2,darken:3,lighten:4,"color-dodge":5,"color-burn":6,"hard-light":7,"soft-light":8,difference:9,exclusion:10,hue:11,saturation:12,color:13,luminosity:14}
+B.dDT={multiply:0,screen:1,overlay:2,darken:3,lighten:4,"color-dodge":5,"color-burn":6,"hard-light":7,"soft-light":8,difference:9,exclusion:10,hue:11,saturation:12,color:13,luminosity:14}
 B.be5=new A.oD(24,"multiply")
 B.bdO=new A.oD(14,"screen")
 B.bdQ=new A.oD(15,"overlay")
@@ -529766,7 +529777,7 @@ B.be7=new A.oD(25,"hue")
 B.be9=new A.oD(26,"saturation")
 B.beb=new A.oD(27,"color")
 B.bed=new A.oD(28,"luminosity")
-B.dxJ=new A.R(B.dDU,[B.be5,B.bdO,B.bdQ,B.bdR,B.bdT,B.bdV,B.bdX,B.bdZ,B.be0,B.be2,B.be4,B.be7,B.be9,B.beb,B.bed],A.aG("R<q,oD>"))
+B.dxJ=new A.R(B.dDT,[B.be5,B.bdO,B.bdQ,B.bdR,B.bdT,B.bdV,B.bdX,B.bdZ,B.be0,B.be2,B.be4,B.be7,B.be9,B.beb,B.bed],A.aG("R<q,oD>"))
 B.dnQ=new A.R(B.I,["0L"],t.w)
 B.doD=new A.R(B.I,["0Cr"],t.w)
 B.dpI=new A.R(B.I,["0KCr"],t.w)
@@ -529782,10 +529793,10 @@ B.dxw=new A.R(B.I,["0 \u0915\u0930\u094b\u0921"],t.w)
 B.dvd=new A.R(B.I,["00 \u0916\u0930\u092c"],t.w)
 B.duB=new A.R(B.I,["0 \u0936\u0902\u0916"],t.w)
 B.dxM=new A.aP([3,B.aRb,5,B.a84,6,B.dxw,9,B.aR1,12,B.dvd,13,B.duB],t.D)
-B.dEH={PLAYOFF:0,R16:1,QF:2,SF:3,FINAL:4}
-B.dy1=new A.R(B.dEH,[8,8,4,2,1],t.eL)
-B.dFB={STADIUM:0,TRAINING:1,ACADEMY:2,MEDICAL:3,SCOUT:4}
-B.aRJ=new A.R(B.dFB,["stadium","training","academy","medical","scout"],t.w)
+B.dEG={PLAYOFF:0,R16:1,QF:2,SF:3,FINAL:4}
+B.dy1=new A.R(B.dEG,[8,8,4,2,1],t.eL)
+B.dFA={STADIUM:0,TRAINING:1,ACADEMY:2,MEDICAL:3,SCOUT:4}
+B.aRJ=new A.R(B.dFA,["stadium","training","academy","medical","scout"],t.w)
 B.UO=new A.d8(B.BB,!1,!1,!1,!1,B.bS,!0)
 B.ewy=new A.d8(B.wO,!1,!1,!1,!1,B.bS,!0)
 B.b2X=new A.d8(B.u1,!1,!1,!1,!1,B.bS,!0)
@@ -529808,7 +529819,7 @@ B.e1T=new A.F(0.7,0.43)
 B.e1E=new A.F(0.82,0.24)
 B.e62=new A.F(0.56,0.43)
 B.dy3=new A.aP([1,B.e1T,2,B.e1E,3,B.e62],A.aG("aP<w,+(v,v)>"))
-B.dFA={"I.greet":0,"I.type.league":1,"I.type.cup":2,"I.type.opening":3,"I.type.final":4,"I.teams":5,"I.close":6,"I.handoff":7,"Y.pre.hello":8,"Y.pre.favHome":9,"Y.pre.favAway":10,"Y.pre.even":11,"Y.pre.cup":12,"Y.pre.final":13,"T.stands":14}
+B.dFz={"I.greet":0,"I.type.league":1,"I.type.cup":2,"I.type.opening":3,"I.type.final":4,"I.teams":5,"I.close":6,"I.handoff":7,"Y.pre.hello":8,"Y.pre.favHome":9,"Y.pre.favAway":10,"Y.pre.even":11,"Y.pre.cup":12,"Y.pre.final":13,"T.stands":14}
 B.cN5=s(["I.greet.0","I.greet.1","I.greet.2"],t.s)
 B.d8n=s(["I.type.league.0","I.type.league.1"],t.s)
 B.cTs=s(["I.type.cup.0","I.type.cup.1"],t.s)
@@ -529824,24 +529835,24 @@ B.cKB=s(["Y.pre.even.0","Y.pre.even.1"],t.s)
 B.cUm=s(["Y.pre.cup.0"],t.s)
 B.daz=s(["Y.pre.final.0"],t.s)
 B.cJq=s(["T.stands.0","T.stands.1"],t.s)
-B.dy4=new A.R(B.dFA,[B.cN5,B.d8n,B.cTs,B.cCG,B.cCH,B.d5O,B.dbT,B.cLB,B.cLU,B.cQ2,B.cIh,B.cKB,B.cUm,B.daz,B.cJq],t.VJ)
-B.dGn={saha_cim_tam:0,saha_sentetik_tam:1}
+B.dy4=new A.R(B.dFz,[B.cN5,B.d8n,B.cTs,B.cCG,B.cCH,B.d5O,B.dbT,B.cLB,B.cLU,B.cQ2,B.cIh,B.cKB,B.cUm,B.daz,B.cJq],t.VJ)
+B.dGm={saha_cim_tam:0,saha_sentetik_tam:1}
 B.dJ5=new A.i(264,132)
 B.dLh=new A.i(599,295)
 B.dJQ=new A.i(368,414)
 B.dJd=new A.i(28,251)
 B.cA1=s([B.dJ5,B.dLh,B.dJQ,B.dJd],t.L)
-B.dy5=new A.R(B.dGn,[B.aCd,B.cA1],t.OU)
+B.dy5=new A.R(B.dGm,[B.aCd,B.cA1],t.OU)
 B.dy6=new A.aP([B.lr,0.93,B.mN,0.98,B.mO,0.88],A.aG("aP<u5,v>"))
-B.dDQ={fetch:0,carry:1,drop:2,settle:3}
-B.dy7=new A.R(B.dDQ,[3.4,3.2,2.2,3],t.dW)
-B.dFy={finish:0,replay:1,pattern:2,kind:3,action:4,card:5,start:6}
-B.dy8=new A.R(B.dFy,[3,3,3,2,2,2,1],t.eL)
+B.dDP={fetch:0,carry:1,drop:2,settle:3}
+B.dy7=new A.R(B.dDP,[3.4,3.2,2.2,3],t.dW)
+B.dFx={finish:0,replay:1,pattern:2,kind:3,action:4,card:5,start:6}
+B.dy8=new A.R(B.dFx,[3,3,3,2,2,2,1],t.eL)
 B.dDi={MODERATE:0,LIGHT:1,MINOR:2}
-B.dEN={down:0,run:1,treat:2,help:3}
-B.dhT=new A.R(B.dEN,[19,16,12,7],t.dW)
-B.dEG={down:0,run:1,treat:2}
-B.djy=new A.R(B.dEG,[9,5.5,1.8],t.dW)
+B.dEM={down:0,run:1,treat:2,help:3}
+B.dhT=new A.R(B.dEM,[19,16,12,7],t.dW)
+B.dEF={down:0,run:1,treat:2}
+B.djy=new A.R(B.dEF,[9,5.5,1.8],t.dW)
 B.dye=new A.R(B.dDi,[B.aQj,B.dhT,B.djy],t.Ic)
 B.cjv=new A.a8n(1,"medium")
 B.cjw=new A.a8n(2,"small")
@@ -529865,8 +529876,8 @@ B.bpz=new A.Vd("signup_with",1,"signup_with")
 B.bpw=new A.Vd("continue_with",2,"continue_with")
 B.bpx=new A.Vd("signin",3,"signin")
 B.dyh=new A.aP([B.cjx,B.bpy,B.cjy,B.bpz,B.auI,B.bpw,B.cjz,B.bpx],A.aG("aP<WF,Vd>"))
-B.dEn={stadium:0,clubhouse:1,training:2,academy:3,medical:4,scout:5,finance:6,staff:7}
-B.HZ=new A.R(B.dEn,["/yonetim/stadyum","/yonetim/kunye","/yonetim/antrenman","/yonetim/altyapi","/yonetim/saglik","/yonetim/gozlem-agi","/yonetim/finans","/yonetim/personel"],t.w)
+B.dEm={stadium:0,clubhouse:1,training:2,academy:3,medical:4,scout:5,finance:6,staff:7}
+B.HZ=new A.R(B.dEm,["/yonetim/stadyum","/yonetim/kunye","/yonetim/antrenman","/yonetim/altyapi","/yonetim/saglik","/yonetim/gozlem-agi","/yonetim/finans","/yonetim/personel"],t.w)
 B.doR=new A.R(B.I,["0 Tausend"],t.w)
 B.dz5=new A.R(B.bW,["0 Million","0 Millionen"],t.w)
 B.dpW=new A.R(B.I,["00 Millionen"],t.w)
@@ -529902,12 +529913,12 @@ B.dyk=new A.aP([3,B.doT,6,B.djF,7,B.djE,9,B.djG,12,B.djH],t.D)
 B.dCK={Europe:0,SA:1,NA:2,Africa:3,Asia:4}
 B.dDf={GB:0,IE:1,ES:2,PT:3,FR:4,IT:5,DE:6,NL:7,BE:8,LU:9,CH:10,AT:11,CZ:12,SK:13,PL:14,HU:15,SI:16,HR:17,BA:18,RS:19,ME:20,AL:21,MK:22,XK:23,GR:24,BG:25,RO:26,MD:27,UA:28,BY:29,LT:30,LV:31,EE:32,FI:33,SE:34,NO:35,DK:36,IS:37,TR:38,RU:39,CY:40}
 B.b2o=new A.bM(B.dDf,41,t.M)
-B.dG1={BR:0,AR:1,UY:2,PY:3,BO:4,CL:5,PE:6,EC:7,CO:8,VE:9,GY:10,SR:11}
-B.b2j=new A.bM(B.dG1,12,t.M)
-B.dEa={US:0,MX:1,CA:2,GT:3,HN:4,SV:5,NI:6,CR:7,PA:8,CU:9,DO:10,HT:11,JM:12,BZ:13}
-B.b2n=new A.bM(B.dEa,14,t.M)
-B.dF5={MA:0,DZ:1,TN:2,LY:3,EG:4,SD:5,SS:6,ET:7,ER:8,DJ:9,SO:10,KE:11,UG:12,TZ:13,RW:14,BI:15,CD:16,CG:17,GA:18,GQ:19,CM:20,CF:21,TD:22,NE:23,NG:24,BJ:25,TG:26,GH:27,CI:28,LR:29,SL:30,GN:31,GW:32,SN:33,GM:34,ML:35,BF:36,MR:37,EH:38,AO:39,ZM:40,MW:41,MZ:42,ZW:43,BW:44,NA:45,ZA:46,LS:47,SZ:48,MG:49}
-B.b2d=new A.bM(B.dF5,50,t.M)
+B.dG0={BR:0,AR:1,UY:2,PY:3,BO:4,CL:5,PE:6,EC:7,CO:8,VE:9,GY:10,SR:11}
+B.b2j=new A.bM(B.dG0,12,t.M)
+B.dE9={US:0,MX:1,CA:2,GT:3,HN:4,SV:5,NI:6,CR:7,PA:8,CU:9,DO:10,HT:11,JM:12,BZ:13}
+B.b2n=new A.bM(B.dE9,14,t.M)
+B.dF4={MA:0,DZ:1,TN:2,LY:3,EG:4,SD:5,SS:6,ET:7,ER:8,DJ:9,SO:10,KE:11,UG:12,TZ:13,RW:14,BI:15,CD:16,CG:17,GA:18,GQ:19,CM:20,CF:21,TD:22,NE:23,NG:24,BJ:25,TG:26,GH:27,CI:28,LR:29,SL:30,GN:31,GW:32,SN:33,GM:34,ML:35,BF:36,MR:37,EH:38,AO:39,ZM:40,MW:41,MZ:42,ZW:43,BW:44,NA:45,ZA:46,LS:47,SZ:48,MG:49}
+B.b2d=new A.bM(B.dF4,50,t.M)
 B.dD9={JP:0,KR:1,KP:2,CN:3,MN:4,TW:5,PH:6,VN:7,LA:8,KH:9,TH:10,MM:11,MY:12,ID:13,BD:14,IN:15,LK:16,NP:17,BT:18,PK:19,AF:20,IR:21,IQ:22,SY:23,LB:24,IL:25,JO:26,SA:27,YE:28,OM:29,AE:30,QA:31,KW:32,KZ:33,UZ:34,TM:35,KG:36,TJ:37,AZ:38,AM:39,GE:40,TL:41,PG:42,AU:43,NZ:44}
 B.euz=new A.bM(B.dD9,45,t.M)
 B.Sx=new A.R(B.dCK,[B.b2o,B.b2j,B.b2n,B.b2d,B.euz],t.IZ)
@@ -530001,8 +530012,8 @@ B.dCN={modular_modern_l8:0,monument_crystal_cocoon_l9:1,monument_steel_nest_l10:
 B.a8l=new A.R(B.dCN,["modular_british_fortress_l8","monument_column_temple_l9","monument_sun_crown_l10","monument_cyber_wave_l11","monument_olympus_l12"],t.w)
 B.dH_={PAS_K:0,PAS_G:1,PAS_O:2,PAS_U:3,PAS_A:4,ORTA:5,UZAK:6,CROSS:7}
 B.dyw=new A.R(B.dH_,[1.8,3.5,6,9,12,7,9,4],t.dW)
-B.dFb={"I.type.league.0":0,"I.type.league.1":1,"I.type.cup.0":2,"I.type.cup.1":3,"I.type.opening.0":4,"I.type.final.0":5,"T.table.close.0":6,"T.table.gap.0":7,"Y.toren.table.0":8}
-B.a8m=new A.R(B.dFb,[2.8,2.8,4.1,3.1,4.4,4,2.734,3.7,4.3],t.dW)
+B.dFa={"I.type.league.0":0,"I.type.league.1":1,"I.type.cup.0":2,"I.type.cup.1":3,"I.type.opening.0":4,"I.type.final.0":5,"T.table.close.0":6,"T.table.gap.0":7,"Y.toren.table.0":8}
+B.a8m=new A.R(B.dFa,[2.8,2.8,4.1,3.1,4.4,4,2.734,3.7,4.3],t.dW)
 B.bLH=new A.c(1,0.14901960784313725,0.20784313725490197,0.43137254901960786,B.h)
 B.bz5=new A.c(1,0.23137254901960785,0.2980392156862745,0.5882352941176471,B.h)
 B.bKv=new A.c(1,0.43529411764705883,0.8392156862745098,0.8784313725490196,B.h)
@@ -530016,7 +530027,7 @@ B.bDx=new A.c(1,0.30980392156862746,0.34901960784313724,0.5176470588235295,B.h)
 B.enc=new A.cr([B.btB,B.bTB,B.bDx,28])
 B.emP=new A.cr([B.akI,B.z7,B.aoF,34])
 B.I0=new A.aP([B.VP,B.elY,B.ya,B.emE,B.uO,B.elZ,B.ri,B.enc,B.VO,B.emP],A.aG("aP<GM,+(c,c,c,v)>"))
-B.dF3={"stadyum_v2/stadyum_b1_canak.webp":0,"stadyum_v2/stadyum_b2_canak.webp":1,"stadyum_v2/stadyum_b3_canak.webp":2,"stadyum_v2/stadyum_b4_canak.webp":3,"stadyum_v2/stadyum_b5_canak.webp":4,"stadyum_v2/stadyum_b6_canak.webp":5,"stadyum_v2/stadyum_b7_canak.webp":6,"stadyum_v2/stadyum_b1_klasik.webp":7,"stadyum_v2/stadyum_b2_klasik.webp":8,"stadyum_v2/stadyum_b3_klasik.webp":9,"stadyum_v2/stadyum_b4_klasik.webp":10,"stadyum_v2/stadyum_b5_klasik.webp":11,"stadyum_v2/stadyum_b6_klasik.webp":12,"stadyum_v2/stadyum_b7_klasik.webp":13,"stadyum_v2/stadyum_kasaba_parki.webp":14,"stadyum_v2/stadyum_tugla_bahce.webp":15,"stadyum_v2/stadyum_liman_tribunu.webp":16,"stadyum_v2/stadyum_ingiliz_kalesi.webp":17,"stadyum_v2/stadyum_balkon_kalesi.webp":18,"stadyum_v2/stadyum_bogaz_kalesi.webp":19,"stadyum_v2/stadyum_asma_direkli.webp":20,"stadyum_v2/stadyum_kuzey_yildizi.webp":21,"stadyum_v2/stadyum_kizil_cephe.webp":22,"stadyum_v2/stadyum_akdeniz_dalgasi.webp":23,"stadyum_v2/stadyum_kuzey_isigi.webp":24,"stadyum_v2/stadyum_anadolu_canagi.webp":25,"stadyum_v2/stadyum_bavyera_canagi.webp":26,"stadyum_v2/stadyum_kraliyet_kemeri.webp":27,"stadyum_v2/stadyum_sarmal_kuleler.webp":28,"stadyum_v2/stadyum_gumus_tac.webp":29,"stadyum_v2/stadyum_katalan_canagi.webp":30,"stadyum_v2/stadyum_guney_efsanesi.webp":31}
+B.dF2={"stadyum_v2/stadyum_b1_canak.webp":0,"stadyum_v2/stadyum_b2_canak.webp":1,"stadyum_v2/stadyum_b3_canak.webp":2,"stadyum_v2/stadyum_b4_canak.webp":3,"stadyum_v2/stadyum_b5_canak.webp":4,"stadyum_v2/stadyum_b6_canak.webp":5,"stadyum_v2/stadyum_b7_canak.webp":6,"stadyum_v2/stadyum_b1_klasik.webp":7,"stadyum_v2/stadyum_b2_klasik.webp":8,"stadyum_v2/stadyum_b3_klasik.webp":9,"stadyum_v2/stadyum_b4_klasik.webp":10,"stadyum_v2/stadyum_b5_klasik.webp":11,"stadyum_v2/stadyum_b6_klasik.webp":12,"stadyum_v2/stadyum_b7_klasik.webp":13,"stadyum_v2/stadyum_kasaba_parki.webp":14,"stadyum_v2/stadyum_tugla_bahce.webp":15,"stadyum_v2/stadyum_liman_tribunu.webp":16,"stadyum_v2/stadyum_ingiliz_kalesi.webp":17,"stadyum_v2/stadyum_balkon_kalesi.webp":18,"stadyum_v2/stadyum_bogaz_kalesi.webp":19,"stadyum_v2/stadyum_asma_direkli.webp":20,"stadyum_v2/stadyum_kuzey_yildizi.webp":21,"stadyum_v2/stadyum_kizil_cephe.webp":22,"stadyum_v2/stadyum_akdeniz_dalgasi.webp":23,"stadyum_v2/stadyum_kuzey_isigi.webp":24,"stadyum_v2/stadyum_anadolu_canagi.webp":25,"stadyum_v2/stadyum_bavyera_canagi.webp":26,"stadyum_v2/stadyum_kraliyet_kemeri.webp":27,"stadyum_v2/stadyum_sarmal_kuleler.webp":28,"stadyum_v2/stadyum_gumus_tac.webp":29,"stadyum_v2/stadyum_katalan_canagi.webp":30,"stadyum_v2/stadyum_guney_efsanesi.webp":31}
 B.elk=new A.V(0.3,1,48)
 B.elE=new A.V(0.12,1.2,22)
 B.ehM=new A.V(0.12,1.3,22)
@@ -530034,9 +530045,9 @@ B.ab3=new A.V(0.06,0.4,12)
 B.ege=new A.V(0.05,1.2,14)
 B.xF=new A.V(0.05,1.3,16)
 B.eko=new A.V(0.05,1.2,16)
-B.dyx=new A.R(B.dF3,[B.elk,B.elE,B.ehM,B.ejI,B.b0i,B.b0i,B.edg,B.egl,B.ejF,B.IY,B.IY,B.IY,B.b0l,B.b0l,B.IY,B.eev,B.eha,B.ab2,B.ab2,B.ab3,B.ab2,B.ab3,B.ege,B.xF,B.xF,B.xF,B.xF,B.eko,B.ab3,B.xF,B.xF,B.xF],t.rw)
-B.dEy={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK:10,KeyL:11,KeyM:12,KeyN:13,KeyO:14,KeyP:15,KeyQ:16,KeyR:17,KeyS:18,KeyT:19,KeyU:20,KeyV:21,KeyW:22,KeyX:23,KeyY:24,KeyZ:25,Digit1:26,Digit2:27,Digit3:28,Digit4:29,Digit5:30,Digit6:31,Digit7:32,Digit8:33,Digit9:34,Digit0:35,Minus:36,Equal:37,BracketLeft:38,BracketRight:39,Backslash:40,Semicolon:41,Quote:42,Backquote:43,Comma:44,Period:45,Slash:46}
-B.a8n=new A.R(B.dEy,["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","1","2","3","4","5","6","7","8","9","0","-","=","[","]","\\",";","'","`",",",".","/"],t.w)
+B.dyx=new A.R(B.dF2,[B.elk,B.elE,B.ehM,B.ejI,B.b0i,B.b0i,B.edg,B.egl,B.ejF,B.IY,B.IY,B.IY,B.b0l,B.b0l,B.IY,B.eev,B.eha,B.ab2,B.ab2,B.ab3,B.ab2,B.ab3,B.ege,B.xF,B.xF,B.xF,B.xF,B.eko,B.ab3,B.xF,B.xF,B.xF],t.rw)
+B.dEx={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK:10,KeyL:11,KeyM:12,KeyN:13,KeyO:14,KeyP:15,KeyQ:16,KeyR:17,KeyS:18,KeyT:19,KeyU:20,KeyV:21,KeyW:22,KeyX:23,KeyY:24,KeyZ:25,Digit1:26,Digit2:27,Digit3:28,Digit4:29,Digit5:30,Digit6:31,Digit7:32,Digit8:33,Digit9:34,Digit0:35,Minus:36,Equal:37,BracketLeft:38,BracketRight:39,Backslash:40,Semicolon:41,Quote:42,Backquote:43,Comma:44,Period:45,Slash:46}
+B.a8n=new A.R(B.dEx,["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","1","2","3","4","5","6","7","8","9","0","-","=","[","]","\\",";","'","`",",",".","/"],t.w)
 B.dCO={kosu6_ortasaha_uzun_sac:0,kosu6_stoper_iri_kel:1,kosu6_kanat_kisa_afro:2,kosu6_defansif_topuz:3,kosu6_kaleci_uzun:4}
 B.dbp=s([78,72,77,80,79,77,77],t.t)
 B.aFk=s([81,67,73,78,78,79,73],t.t)
@@ -530073,15 +530084,15 @@ B.cjC=new A.ar4(1,"icon")
 B.bpD=new A.anM("icon",1,"icon")
 B.bpE=new A.anM("standard",0,"standard")
 B.dyz=new A.aP([B.cjC,B.bpD,B.auK,B.bpE],A.aG("aP<ar4,anM>"))
-B.dEU={ST:0,CB:1,AM:2,CM:3,W:4,DM:5,FB:6,WB:7}
-B.dyC=new A.R(B.dEU,[0,1,2,3,4,5,6,6],t.eL)
-B.dGt={png:0,jpeg:1,jpg:2,webp:3,gif:4,bmp:5}
+B.dET={ST:0,CB:1,AM:2,CM:3,W:4,DM:5,FB:6,WB:7}
+B.dyC=new A.R(B.dET,[0,1,2,3,4,5,6,6],t.eL)
+B.dGs={png:0,jpeg:1,jpg:2,webp:3,gif:4,bmp:5}
 B.cqh=new A.OW(0,"png")
 B.ax6=new A.OW(1,"jpeg")
 B.cqi=new A.OW(2,"webp")
 B.cqj=new A.OW(3,"gif")
 B.cqk=new A.OW(4,"bmp")
-B.dyD=new A.R(B.dGt,[B.cqh,B.ax6,B.ax6,B.cqi,B.cqj,B.cqk],A.aG("R<q,OW>"))
+B.dyD=new A.R(B.dGs,[B.cqh,B.ax6,B.ax6,B.cqi,B.cqj,B.cqk],A.aG("R<q,OW>"))
 B.dzJ=new A.aP([B.IE,6,B.IF,6,B.IG,4],t.KJ)
 B.dzK=new A.aP([B.IE,0,B.IF,6,B.IG,12],t.KJ)
 B.dw4=new A.R(B.I,["0 \u06c1\u0632\u0627\u0631"],t.w)
@@ -530163,7 +530174,7 @@ B.dvH=new A.R(B.I,["0\xa0\u0905\u0930\u092c"],t.w)
 B.dpK=new A.R(B.I,["0\xa0\u0916\u0930\u092c"],t.w)
 B.dwL=new A.R(B.I,["0\xa0\u0936\u0902\u0916"],t.w)
 B.dzW=new A.aP([3,B.dpz,5,B.a87,7,B.dsE,9,B.dvH,11,B.dpK,13,B.dwL],t.D)
-B.dEP={"stadyum_l4.webp":0,"stadyum_l10.webp":1,"stadyum_l7.webp":2,"stadyum_l1.webp":3,"stadyum_v2/stadyum_b1_canak.webp":4,"stadyum_v2/stadyum_b1_klasik.webp":5,"stadyum_v2/stadyum_b2_canak.webp":6,"stadyum_v2/stadyum_b2_klasik.webp":7,"stadyum_v2/stadyum_b3_canak.webp":8,"stadyum_v2/stadyum_b3_klasik.webp":9,"stadyum_v2/stadyum_b4_canak.webp":10,"stadyum_v2/stadyum_b4_klasik.webp":11,"stadyum_v2/stadyum_b5_canak.webp":12,"stadyum_v2/stadyum_b5_klasik.webp":13,"stadyum_v2/stadyum_b6_canak.webp":14,"stadyum_v2/stadyum_b6_klasik.webp":15,"stadyum_v2/stadyum_b7_canak.webp":16,"stadyum_v2/stadyum_b7_klasik.webp":17}
+B.dEO={"stadyum_l4.webp":0,"stadyum_l10.webp":1,"stadyum_l7.webp":2,"stadyum_l1.webp":3,"stadyum_v2/stadyum_b1_canak.webp":4,"stadyum_v2/stadyum_b1_klasik.webp":5,"stadyum_v2/stadyum_b2_canak.webp":6,"stadyum_v2/stadyum_b2_klasik.webp":7,"stadyum_v2/stadyum_b3_canak.webp":8,"stadyum_v2/stadyum_b3_klasik.webp":9,"stadyum_v2/stadyum_b4_canak.webp":10,"stadyum_v2/stadyum_b4_klasik.webp":11,"stadyum_v2/stadyum_b5_canak.webp":12,"stadyum_v2/stadyum_b5_klasik.webp":13,"stadyum_v2/stadyum_b6_canak.webp":14,"stadyum_v2/stadyum_b6_klasik.webp":15,"stadyum_v2/stadyum_b7_canak.webp":16,"stadyum_v2/stadyum_b7_klasik.webp":17}
 B.d8Q=s([82,610,95,580,150,545,260,510,380,480,500,465,600,462,700,475,800,505,880,545,925,580,940,605,935,620,800,695,640,730,480,748,330,735,200,683,100,645],t.n)
 B.d7T=s([270,605,285,580,380,540,500,520,600,522,700,545,750,570,768,595,750,615,700,640,620,660,520,672,420,670,330,650,285,625],t.n)
 B.fog=new A.pk(B.d8Q,B.d7T,B.hP,!1)
@@ -530211,7 +530222,7 @@ B.baM=new A.pk(B.d9W,null,B.cWS,!0)
 B.d6b=s([56,332,78,292,150,240,240,215,330,170,420,130,512,112,600,125,690,150,760,190,830,215,920,260,965,320,962,360,930,420,850,465,740,510,640,535,530,552,420,545,300,510,200,465,110,410,60,365],t.n)
 B.daK=s([215,375,240,335,330,290,440,258,512,245,600,255,700,285,770,315,800,350,785,385,700,420,610,465,520,490,430,480,330,445,255,410],t.n)
 B.fob=new A.pk(B.d6b,B.daK,B.hP,!1)
-B.Sy=new A.R(B.dEP,[B.fog,B.foj,B.fol,B.foe,B.foa,B.fok,B.foi,B.fof,B.foc,B.foh,B.fo9,B.baN,B.fo8,B.baN,B.fod,B.baM,B.fob,B.baM],A.aG("R<q,pk>"))
+B.Sy=new A.R(B.dEO,[B.fog,B.foj,B.fol,B.foe,B.foa,B.fok,B.foi,B.fof,B.foc,B.foh,B.fo9,B.baN,B.fo8,B.baN,B.fod,B.baM,B.fob,B.baM],A.aG("R<q,pk>"))
 B.aTe={HIGH_PRESS:0,POSSESSION:1,COUNTER:2,ATTACKING:3,DEFENSIVE:4,BALANCED:5}
 B.dh_=new A.R(B.C6,["DENGELI","HIGH","MIXED","ILERIDE","GENIS"],t.w)
 B.dh1=new A.R(B.C6,["DENGELI","MEDIUM","SHORT","ORTA","GENIS"],t.w)
@@ -530230,8 +530241,8 @@ B.aRV=new A.aP([0,B.La,1,B.va,2,B.La,3,B.La],t.mR)
 B.aTd={down:0,run:1,treat:2,signal:3,bearers:4,load:5,carry:6,help:7,up:8,sub:9}
 B.dA_=new A.R(B.aTd,[1,1.7,2.4,1,1.3,1,1.25,1.25,1,1],t.dW)
 B.a8o=new A.R(B.aTd,[2.4,1.8,2.2,2,2.2,2.1,2,2,1.8,1.7],t.dW)
-B.dEg={OS:0,OOS:1,KNT:2,SNT:3,DOS:4}
-B.dA0=new A.R(B.dEg,[3,5,4,4,1],t.dW)
+B.dEf={OS:0,OOS:1,KNT:2,SNT:3,DOS:4}
+B.dA0=new A.R(B.dEf,[3,5,4,4,1],t.dW)
 B.acg=new A.d8(B.pf,!1,!1,!0,!1,B.bS,!0)
 B.acd=new A.d8(B.mF,!1,!1,!0,!1,B.bS,!0)
 B.ace=new A.d8(B.mG,!1,!1,!0,!1,B.bS,!0)
@@ -530245,7 +530256,7 @@ B.b2S=new A.d8(B.mG,!0,!1,!1,!1,B.bS,!0)
 B.b30=new A.d8(B.mF,!0,!0,!1,!1,B.bS,!0)
 B.b31=new A.d8(B.mG,!0,!0,!1,!1,B.bS,!0)
 B.aRW=new A.aP([B.acg,B.ca,B.acd,B.ca,B.ace,B.ca,B.acf,B.ca,B.b2P,B.ca,B.b2M,B.ca,B.b2N,B.ca,B.b2O,B.ca,B.xP,B.ca,B.uu,B.ca,B.uv,B.ca,B.xO,B.ca,B.b2R,B.ca,B.b2S,B.ca,B.b30,B.ca,B.b31,B.ca,B.UO,B.ca,B.Jw,B.ca],t.Fp)
-B.dDC={ay:0,bireysel:1,cift_kale:2,duran_top:3,fiziksel:4,formasyon:5,gunes:6,hucum:7,kaleci_ozel:8,mevki_grup:9,oyun_kurma:10,press:11,rejenerasyon:12,rest:13,savunma:14,taktik:15,teknik:16}
+B.dDB={ay:0,bireysel:1,cift_kale:2,duran_top:3,fiziksel:4,formasyon:5,gunes:6,hucum:7,kaleci_ozel:8,mevki_grup:9,oyun_kurma:10,press:11,rejenerasyon:12,rest:13,savunma:14,taktik:15,teknik:16}
 B.IX=new A.F(0.9347826086956522,0.9420289855072463)
 B.e7E=new A.F(0.5579710144927537,0.9420289855072463)
 B.e5q=new A.F(0.9420289855072463,0.8115942028985508)
@@ -530258,11 +530269,11 @@ B.e0L=new A.F(0.9420289855072463,0.8840579710144928)
 B.dZc=new A.F(0.9420289855072463,0.782608695652174)
 B.e6F=new A.F(0.9420289855072463,0.8405797101449275)
 B.e1x=new A.F(0.9420289855072463,0.9420289855072463)
-B.dA9=new A.R(B.dDC,[B.IX,B.e7E,B.e5q,B.e0A,B.e0d,B.e1c,B.IX,B.IX,B.IX,B.b_v,B.e6S,B.b_v,B.e0L,B.IX,B.dZc,B.e6F,B.e1x],t.hi)
+B.dA9=new A.R(B.dDB,[B.IX,B.e7E,B.e5q,B.e0A,B.e0d,B.e1c,B.IX,B.IX,B.IX,B.b_v,B.e6S,B.b_v,B.e0L,B.IX,B.dZc,B.e6F,B.e1x],t.hi)
 B.dAa=new A.aP([B.K3,-7,B.D6,1,B.Vr,7,B.y2,-1],A.aG("aP<Lw,w>"))
-B.dDV={matrix:0,translate:1,scale:2,rotate:3,skewX:4,skewY:5}
-B.dAb=new A.R(B.dDV,[A.hTV(),A.hU_(),A.hTX(),A.hTW(),A.hTY(),A.hTZ()],A.aG("R<q,AD(a_<v>,AD)>"))
-B.dDH={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
+B.dDU={matrix:0,translate:1,scale:2,rotate:3,skewX:4,skewY:5}
+B.dAb=new A.R(B.dDU,[A.hTV(),A.hU_(),A.hTX(),A.hTW(),A.hTY(),A.hTZ()],A.aG("R<q,AD(a_<v>,AD)>"))
+B.dDG={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 B.aXC=new A.b8(458907)
 B.aXi=new A.b8(458873)
 B.Cg=new A.b8(458978)
@@ -530493,8 +530504,8 @@ B.aVc=new A.b8(22)
 B.aXj=new A.b8(458874)
 B.aXP=new A.b8(65667)
 B.aYh=new A.b8(786994)
-B.aRX=new A.R(B.dDH,[B.aXC,B.aXi,B.Cg,B.Ci,B.Cc,B.Cb,B.Ca,B.Cd,B.aXq,B.aXo,B.aXp,B.aWm,B.aWj,B.aWc,B.aWh,B.aWi,B.aXS,B.aXR,B.aYc,B.aYg,B.aYd,B.aYb,B.aYf,B.aYa,B.aYe,B.xn,B.aWn,B.aX0,B.Ce,B.Ir,B.aXv,B.aXl,B.aXk,B.aWH,B.aWa,B.aW1,B.aW2,B.aW3,B.aW4,B.aW5,B.aW6,B.aW7,B.aW8,B.aW9,B.aXQ,B.aY0,B.aWI,B.aWb,B.aWg,B.a9W,B.a9W,B.aWq,B.aWz,B.aWA,B.aWB,B.aX3,B.aX4,B.aX5,B.aX6,B.aX7,B.aX8,B.aX9,B.aWr,B.aXa,B.aXb,B.aXc,B.aXd,B.aXe,B.aWs,B.aWt,B.aWu,B.aWv,B.aWw,B.aWx,B.aWy,B.aXn,B.Iq,B.aV9,B.aVf,B.aVo,B.aVp,B.aVq,B.aVr,B.aVs,B.aVt,B.aVu,B.aVg,B.aVh,B.aVi,B.aVj,B.aVk,B.aVl,B.aVm,B.aVn,B.aVv,B.aVw,B.aVx,B.aVy,B.aVz,B.aVA,B.aVB,B.aVC,B.aVD,B.aVE,B.aVF,B.aVG,B.aVH,B.aVI,B.aVJ,B.aXg,B.aWF,B.aV7,B.aWE,B.aX_,B.aXs,B.aXu,B.aXt,B.a9O,B.aVK,B.aVL,B.a9P,B.a9Q,B.a9R,B.aVM,B.aVN,B.aVO,B.aVP,B.aVQ,B.aVR,B.aVS,B.aVT,B.aVU,B.aVV,B.a9S,B.a9T,B.a9U,B.aVW,B.aVX,B.aVY,B.a9V,B.aVZ,B.aW_,B.aW0,B.aYl,B.aXx,B.aXy,B.aXz,B.aXA,B.aXB,B.aY5,B.aY4,B.aY9,B.aY6,B.aY3,B.aY8,B.aYj,B.aYi,B.aYk,B.aXW,B.aXU,B.aXT,B.aY1,B.aXV,B.aXX,B.aY2,B.aY_,B.aXY,B.aXZ,B.Ch,B.It,B.aVe,B.aWf,B.aXw,B.Tw,B.aWY,B.aWP,B.aWQ,B.aWR,B.aWS,B.aWT,B.aWU,B.aWV,B.aWW,B.aWX,B.aWN,B.aXG,B.aXM,B.aXN,B.aXr,B.aWZ,B.aWK,B.aWO,B.aX2,B.aXK,B.aXJ,B.aXI,B.aXH,B.aXL,B.aWL,B.aXE,B.aXF,B.aWM,B.aXf,B.aWJ,B.aWG,B.aXm,B.aWD,B.aWo,B.aX1,B.aWC,B.aVd,B.aXD,B.aWl,B.aVb,B.Tv,B.aXh,B.aY7,B.aWk,B.Cf,B.Is,B.aYm,B.aWp,B.aXO,B.aWe,B.aV8,B.aVa,B.aWd,B.aVc,B.aXj,B.aXP,B.aYh],A.aG("R<q,b8>"))
-B.dEu={w_b1:0,w_b2:1,w_b3:2,w_b4:3,w_b5:4,w_b6:5,e_b1:6,e_b2:7,e_b3:8,e_b4:9,e_b5:10,e_b6:11,n_b1:12,n_b2:13,n_b3:14,n_b4:15,n_b5:16,s_b1:17,s_b2:18,s_b3:19,s_b4:20,s_b5:21,nw_b1:22,nw_b2:23,nw_b3:24,ne_b1:25,ne_b2:26,ne_b3:27,se_b1:28,se_b2:29,se_b3:30,sw_b1:31,sw_b2:32,sw_b3:33}
+B.aRX=new A.R(B.dDG,[B.aXC,B.aXi,B.Cg,B.Ci,B.Cc,B.Cb,B.Ca,B.Cd,B.aXq,B.aXo,B.aXp,B.aWm,B.aWj,B.aWc,B.aWh,B.aWi,B.aXS,B.aXR,B.aYc,B.aYg,B.aYd,B.aYb,B.aYf,B.aYa,B.aYe,B.xn,B.aWn,B.aX0,B.Ce,B.Ir,B.aXv,B.aXl,B.aXk,B.aWH,B.aWa,B.aW1,B.aW2,B.aW3,B.aW4,B.aW5,B.aW6,B.aW7,B.aW8,B.aW9,B.aXQ,B.aY0,B.aWI,B.aWb,B.aWg,B.a9W,B.a9W,B.aWq,B.aWz,B.aWA,B.aWB,B.aX3,B.aX4,B.aX5,B.aX6,B.aX7,B.aX8,B.aX9,B.aWr,B.aXa,B.aXb,B.aXc,B.aXd,B.aXe,B.aWs,B.aWt,B.aWu,B.aWv,B.aWw,B.aWx,B.aWy,B.aXn,B.Iq,B.aV9,B.aVf,B.aVo,B.aVp,B.aVq,B.aVr,B.aVs,B.aVt,B.aVu,B.aVg,B.aVh,B.aVi,B.aVj,B.aVk,B.aVl,B.aVm,B.aVn,B.aVv,B.aVw,B.aVx,B.aVy,B.aVz,B.aVA,B.aVB,B.aVC,B.aVD,B.aVE,B.aVF,B.aVG,B.aVH,B.aVI,B.aVJ,B.aXg,B.aWF,B.aV7,B.aWE,B.aX_,B.aXs,B.aXu,B.aXt,B.a9O,B.aVK,B.aVL,B.a9P,B.a9Q,B.a9R,B.aVM,B.aVN,B.aVO,B.aVP,B.aVQ,B.aVR,B.aVS,B.aVT,B.aVU,B.aVV,B.a9S,B.a9T,B.a9U,B.aVW,B.aVX,B.aVY,B.a9V,B.aVZ,B.aW_,B.aW0,B.aYl,B.aXx,B.aXy,B.aXz,B.aXA,B.aXB,B.aY5,B.aY4,B.aY9,B.aY6,B.aY3,B.aY8,B.aYj,B.aYi,B.aYk,B.aXW,B.aXU,B.aXT,B.aY1,B.aXV,B.aXX,B.aY2,B.aY_,B.aXY,B.aXZ,B.Ch,B.It,B.aVe,B.aWf,B.aXw,B.Tw,B.aWY,B.aWP,B.aWQ,B.aWR,B.aWS,B.aWT,B.aWU,B.aWV,B.aWW,B.aWX,B.aWN,B.aXG,B.aXM,B.aXN,B.aXr,B.aWZ,B.aWK,B.aWO,B.aX2,B.aXK,B.aXJ,B.aXI,B.aXH,B.aXL,B.aWL,B.aXE,B.aXF,B.aWM,B.aXf,B.aWJ,B.aWG,B.aXm,B.aWD,B.aWo,B.aX1,B.aWC,B.aVd,B.aXD,B.aWl,B.aVb,B.Tv,B.aXh,B.aY7,B.aWk,B.Cf,B.Is,B.aYm,B.aWp,B.aXO,B.aWe,B.aV8,B.aVa,B.aWd,B.aVc,B.aXj,B.aXP,B.aYh],A.aG("R<q,b8>"))
+B.dEt={w_b1:0,w_b2:1,w_b3:2,w_b4:3,w_b5:4,w_b6:5,e_b1:6,e_b2:7,e_b3:8,e_b4:9,e_b5:10,e_b6:11,n_b1:12,n_b2:13,n_b3:14,n_b4:15,n_b5:16,s_b1:17,s_b2:18,s_b3:19,s_b4:20,s_b5:21,nw_b1:22,nw_b2:23,nw_b3:24,ne_b1:25,ne_b2:26,ne_b3:27,se_b1:28,se_b2:29,se_b3:30,sw_b1:31,sw_b2:32,sw_b3:33}
 B.enI=new A.ix(["stadyum_tribun/w_b1.webp",105.5,211,"stadyum_tribun/w_b1_m.webp",27.5,104.5,188.5,377])
 B.enF=new A.ix(["stadyum_tribun/w_b2.webp",120,240,"stadyum_tribun/w_b2_m.webp",37,119,198,396])
 B.env=new A.ix(["stadyum_tribun/w_b3.webp",141.5,283,"stadyum_tribun/w_b3_m.webp",47.5,140.5,208.5,417])
@@ -530529,7 +530540,7 @@ B.enG=new A.ix(["stadyum_tribun/se_b3.webp",107.5,215,"stadyum_tribun/se_b3_m.we
 B.enz=new A.ix(["stadyum_tribun/sw_b1.webp",72.5,145,"stadyum_tribun/sw_b1_m.webp",15.5,81,64.5,129])
 B.enU=new A.ix(["stadyum_tribun/sw_b2.webp",110,220,"stadyum_tribun/sw_b2_m.webp",39.5,113.5,88.5,177])
 B.enu=new A.ix(["stadyum_tribun/sw_b3.webp",123.5,247,"stadyum_tribun/sw_b3_m.webp",60,122,109,218])
-B.Sz=new A.R(B.dEu,[B.enI,B.enF,B.env,B.enE,B.enP,B.enO,B.enZ,B.enJ,B.enB,B.enV,B.enD,B.enw,B.enM,B.enX,B.enH,B.eo_,B.enN,B.enY,B.enW,B.enK,B.eo0,B.enQ,B.enx,B.enC,B.enR,B.enA,B.enT,B.eny,B.enL,B.enS,B.enG,B.enz,B.enU,B.enu],A.aG("R<q,+dosya,hDp,hPx,maske,oxDp,oyDp,wDp,wPx(q,v,w,q,v,v,v,w)>"))
+B.Sz=new A.R(B.dEt,[B.enI,B.enF,B.env,B.enE,B.enP,B.enO,B.enZ,B.enJ,B.enB,B.enV,B.enD,B.enw,B.enM,B.enX,B.enH,B.eo_,B.enN,B.enY,B.enW,B.enK,B.eo0,B.enQ,B.enx,B.enC,B.enR,B.enA,B.enT,B.eny,B.enL,B.enS,B.enG,B.enz,B.enU,B.enu],A.aG("R<q,+dosya,hDp,hPx,maske,oxDp,oyDp,wDp,wPx(q,v,w,q,v,v,v,w)>"))
 B.dCT={tr:0,en:1,de:2,fr:3,it:4,es:5,pt:6,ar:7}
 B.d7F=s([" milyar"," milyon"," bin"],t.s)
 B.cGX=s(["B","M","K"],t.s)
@@ -530540,8 +530551,8 @@ B.cU7=s([" mil M"," M"," mil"],t.s)
 B.d9F=s([" bi"," mi"," mil"],t.s)
 B.d7U=s([" \u0645\u0644\u064a\u0627\u0631"," \u0645\u0644\u064a\u0648\u0646"," \u0623\u0644\u0641"],t.s)
 B.a8p=new A.R(B.dCT,[B.d7F,B.cGX,B.dcm,B.cMG,B.cM9,B.cU7,B.d9F,B.d7U],t.VJ)
-B.dFe={HUCUM:0,SAVUNMA:1,PRESS:2,TAKTIK:3,CIFT_KALE:4,DURAN_TOP:5,FORMASYON:6}
-B.dAc=new A.R(B.dFe,['<path d="M2.5 2.5h19v9h-2.4V4.9H4.9v6.6H2.5z"/><path d="M10.8 22v-7.6H7.4L12 8.9l4.6 5.5h-3.4V22z"/>','<path d="M12 2l8.5 3.2v6.1c0 5.2-3.6 9.4-8.5 10.9-4.9-1.5-8.5-5.7-8.5-10.9V5.2z"/>','<circle cx="12" cy="12" r="3.2"/><path d="M1 10.6h4.5V7.5L10 12l-4.5 4.5v-3.1H1z"/><path d="M23 10.6h-4.5V7.5L14 12l4.5 4.5v-3.1H23z"/>','<path fill-rule="evenodd" d="M1.5 3h21v18h-21zm2.2 2.2v13.6h16.6V5.2z"/><path d="M5.4 7.4l1.1-1.1 1.5 1.5 1.5-1.5 1.1 1.1-1.5 1.5 1.5 1.5-1.1 1.1-1.5-1.5-1.5 1.5-1.1-1.1 1.5-1.5z"/><path d="M9.8 12.4l1.1-1.1 2.6 2.6.9-.9.5 3.5-3.5-.5.9-.9z"/><path fill-rule="evenodd" d="M17.2 12.2a2.4 2.4 0 1 1 0 4.8 2.4 2.4 0 0 1 0-4.8zm0 1.3a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z"/>','<path fill-rule="evenodd" d="M2 4h20v16H2zm2 2v12h16V6z"/><path d="M11.2 5h1.6v14h-1.6z"/><path fill-rule="evenodd" d="M12 8.6a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8zm0 1.6a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/>','<path d="M5.5 2h2.2v20H5.5z"/><path d="M7.7 3H20l-3.4 4.3L20 11.6H7.7z"/>','<circle cx="8" cy="4.5" r="2.6"/><circle cx="16" cy="4.5" r="2.6"/><circle cx="4.5" cy="12" r="2.6"/><circle cx="12" cy="12" r="2.6"/><circle cx="19.5" cy="12" r="2.6"/><circle cx="8" cy="19.5" r="2.6"/><circle cx="16" cy="19.5" r="2.6"/>'],t.w)
+B.dFd={HUCUM:0,SAVUNMA:1,PRESS:2,TAKTIK:3,CIFT_KALE:4,DURAN_TOP:5,FORMASYON:6}
+B.dAc=new A.R(B.dFd,['<path d="M2.5 2.5h19v9h-2.4V4.9H4.9v6.6H2.5z"/><path d="M10.8 22v-7.6H7.4L12 8.9l4.6 5.5h-3.4V22z"/>','<path d="M12 2l8.5 3.2v6.1c0 5.2-3.6 9.4-8.5 10.9-4.9-1.5-8.5-5.7-8.5-10.9V5.2z"/>','<circle cx="12" cy="12" r="3.2"/><path d="M1 10.6h4.5V7.5L10 12l-4.5 4.5v-3.1H1z"/><path d="M23 10.6h-4.5V7.5L14 12l4.5 4.5v-3.1H23z"/>','<path fill-rule="evenodd" d="M1.5 3h21v18h-21zm2.2 2.2v13.6h16.6V5.2z"/><path d="M5.4 7.4l1.1-1.1 1.5 1.5 1.5-1.5 1.1 1.1-1.5 1.5 1.5 1.5-1.1 1.1-1.5-1.5-1.5 1.5-1.1-1.1 1.5-1.5z"/><path d="M9.8 12.4l1.1-1.1 2.6 2.6.9-.9.5 3.5-3.5-.5.9-.9z"/><path fill-rule="evenodd" d="M17.2 12.2a2.4 2.4 0 1 1 0 4.8 2.4 2.4 0 0 1 0-4.8zm0 1.3a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z"/>','<path fill-rule="evenodd" d="M2 4h20v16H2zm2 2v12h16V6z"/><path d="M11.2 5h1.6v14h-1.6z"/><path fill-rule="evenodd" d="M12 8.6a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8zm0 1.6a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/>','<path d="M5.5 2h2.2v20H5.5z"/><path d="M7.7 3H20l-3.4 4.3L20 11.6H7.7z"/>','<circle cx="8" cy="4.5" r="2.6"/><circle cx="16" cy="4.5" r="2.6"/><circle cx="4.5" cy="12" r="2.6"/><circle cx="12" cy="12" r="2.6"/><circle cx="19.5" cy="12" r="2.6"/><circle cx="8" cy="19.5" r="2.6"/><circle cx="16" cy="19.5" r="2.6"/>'],t.w)
 B.dDc={ev_a_surme:0,ev_a_pas:1,ev_a_sut:2,ev_a_kayma:3,ev_a_faul:4,ev_sinematik_anlar_a:5,ev_a_hava:6,ev_duran_top_an_a:7,ev_a_sevinc:8,ev_a_uzgun:9,ev_a_kurtaris:10}
 B.dAd=new A.R(B.dDc,[84,83,80,84,86,86,83,92,84,87,82],t.dW)
 B.dGL={"deleteBackward:":0,"deleteWordBackward:":1,"deleteToBeginningOfLine:":2,"deleteForward:":3,"deleteWordForward:":4,"deleteToEndOfLine:":5,"moveLeft:":6,"moveRight:":7,"moveForward:":8,"moveBackward:":9,"moveUp:":10,"moveDown:":11,"moveLeftAndModifySelection:":12,"moveRightAndModifySelection:":13,"moveUpAndModifySelection:":14,"moveDownAndModifySelection:":15,"moveWordLeft:":16,"moveWordRight:":17,"moveToBeginningOfParagraph:":18,"moveToEndOfParagraph:":19,"moveWordLeftAndModifySelection:":20,"moveWordRightAndModifySelection:":21,"moveParagraphBackwardAndModifySelection:":22,"moveParagraphForwardAndModifySelection:":23,"moveToLeftEndOfLine:":24,"moveToRightEndOfLine:":25,"moveToBeginningOfDocument:":26,"moveToEndOfDocument:":27,"moveToLeftEndOfLineAndModifySelection:":28,"moveToRightEndOfLineAndModifySelection:":29,"moveToBeginningOfDocumentAndModifySelection:":30,"moveToEndOfDocumentAndModifySelection:":31,"transpose:":32,"scrollToBeginningOfDocument:":33,"scrollToEndOfDocument:":34,"scrollPageUp:":35,"scrollPageDown:":36,"pageUpAndModifySelection:":37,"pageDownAndModifySelection:":38,"cancelOperation:":39,"insertTab:":40,"insertBacktab:":41}
@@ -530582,17 +530593,17 @@ B.cEl=s([7],t.t)
 B.cix=new A.kL("hakem",B.cEl,0,!1)
 B.ciu=new A.kL("yanhakem",B.bM,3,!1)
 B.aRY=new A.aP([B.Ao,B.ciB,B.a2D,B.cit,B.aug,B.ciC,B.Ox,B.cio,B.auh,B.ciq,B.qm,B.cii,B.Oy,B.cim,B.As,B.cik,B.a2F,B.Oz,B.w8,B.ciw,B.Ap,B.cip,B.auf,B.cir,B.FK,B.cij,B.Ou,B.ciz,B.FL,B.cin,B.nv,B.ciy,B.tj,B.cih,B.Ov,B.civ,B.ql,B.cis,B.FM,B.ciD,B.a2E,B.cil,B.w7,B.ciA,B.tk,B.cix,B.Aq,B.ciu,B.Ar,B.Oz,B.Ow,B.Oz,B.FN,B.Oz],A.aG("aP<iV,kL>"))
-B.dFG={stadyum_totem:0,fan_shop:1,bilet_gisesi:2,otopark_giris:3,otopark_kati:4,kafe_restoran:5,kulup_muzesi:6,otel_stadyum:7}
+B.dFF={stadyum_totem:0,fan_shop:1,bilet_gisesi:2,otopark_giris:3,otopark_kati:4,kafe_restoran:5,kulup_muzesi:6,otel_stadyum:7}
 B.cyX=s([0,2,2,-1],t.t)
 B.cz8=s([0,-1,-1,-1],t.t)
 B.czT=s([1,2,2,-1],t.t)
 B.czX=s([1,2,-1,-1],t.t)
 B.a4U=s([0,0,-1,-1],t.t)
 B.cyL=s([0,0,0,-1],t.t)
-B.aRZ=new A.R(B.dFG,[B.cyX,B.cz8,B.czT,B.czX,B.a4U,B.a4U,B.a4U,B.cyL],t.SQ)
-B.dF6={alan:0}
-B.dAg=new A.R(B.dF6,["kadro"],t.yf)
-B.dE7={W:0,E:1,N:2,S:3,NW:4,NE:5,SE:6,SW:7}
+B.aRZ=new A.R(B.dFF,[B.cyX,B.cz8,B.czT,B.czX,B.a4U,B.a4U,B.a4U,B.cyL],t.SQ)
+B.dF5={alan:0}
+B.dAg=new A.R(B.dF5,["kadro"],t.yf)
+B.dE6={W:0,E:1,N:2,S:3,NW:4,NE:5,SE:6,SW:7}
 B.dOu=new A.i(0.75,2.75)
 B.aUM=new A.i(2.5,1.25)
 B.eiE=new A.DB(6,B.dOu,B.aUM)
@@ -530611,7 +530622,7 @@ B.elh=new A.DB(3,B.dNL,B.Tl)
 B.eiV=new A.DB(3,B.P,B.Tl)
 B.dR2=new A.i(0,2.75)
 B.ehh=new A.DB(3,B.dR2,B.Tl)
-B.I1=new A.R(B.dE7,[B.eiE,B.eb7,B.ekV,B.ek6,B.ejR,B.elh,B.eiV,B.ehh],A.aG("R<q,+maxLv,o,t(w,i,i)>"))
+B.I1=new A.R(B.dE6,[B.eiE,B.eb7,B.ekV,B.ek6,B.ejR,B.elh,B.eiV,B.ehh],A.aG("R<q,+maxLv,o,t(w,i,i)>"))
 B.dv4=new A.R(B.I,["0\xa0\u043c\u044f\u043d\u0433\u0430"],t.w)
 B.dwb=new A.R(B.I,["0\xa0\u0441\u0430\u044f"],t.w)
 B.dqA=new A.R(B.I,["0\xa0\u0442\u044d\u0440\u0431\u0443\u043c"],t.w)
@@ -530632,20 +530643,20 @@ B.dt6=new A.R(B.I,["0\xa0\u10db\u10da\u10e0\u10d3."],t.w)
 B.dwA=new A.R(B.I,["000\xa0\u10db\u10da\u10e0."],t.w)
 B.dxE=new A.R(B.I,["0\xa0\u10e2\u10e0\u10da."],t.w)
 B.dAk=new A.aP([3,B.drf,6,B.dtD,9,B.dt6,11,B.dwA,12,B.dxE],t.D)
-B.dG8={sert:0,plase:1,vole:2,yarivole:3,rovasata:4,asirtma:5}
-B.dAl=new A.R(B.dG8,["plase","sert","yarivole","vole","vole","plase"],t.w)
-B.dF_={FORMASYON:0,MEVKI_GRUP:1,OYUN_KURMA:2,FIZIKSEL:3,TEKNIK:4,TAKTIK:5,SAVUNMA:6,HUCUM:7,PRESS:8,DURAN_TOP:9,REST:10,REJENERASYON:11,KALECI_OZEL:12}
+B.dG7={sert:0,plase:1,vole:2,yarivole:3,rovasata:4,asirtma:5}
+B.dAl=new A.R(B.dG7,["plase","sert","yarivole","vole","vole","plase"],t.w)
+B.dEZ={FORMASYON:0,MEVKI_GRUP:1,OYUN_KURMA:2,FIZIKSEL:3,TEKNIK:4,TAKTIK:5,SAVUNMA:6,HUCUM:7,PRESS:8,DURAN_TOP:9,REST:10,REJENERASYON:11,KALECI_OZEL:12}
 B.cm7=new A.ay(983338,"MaterialIcons",null,!1)
 B.cmy=new A.ay(983752,"MaterialIcons",null,!1)
 B.cmD=new A.ay(983927,"MaterialIcons",null,!1)
 B.clw=new A.ay(63072,"MaterialIcons",null,!1)
 B.cmh=new A.ay(983487,"MaterialIcons",null,!1)
-B.dAm=new A.R(B.dF_,[B.cm7,B.cmy,B.awA,B.lL,B.ex,B.cmD,B.AQ,B.a3s,B.clw,B.Ph,B.a3v,B.awo,B.cmh],A.aG("R<q,ay>"))
-B.dFp={BU:0,DD:1,FX:2,TP:3,YD:4,ZR:5}
-B.pj=new A.R(B.dFp,["MM","DE","FR","TL","YE","CD"],t.w)
-B.dG0={ic:0,dis:1,favori:2,zor:3,yenilgi:4,seri:5,acilis:6,kupa:7,final:8,hazirlik:9}
-B.dAn=new A.R(B.dG0,[3,3,2,2,2,2,2,2,2,2],t.eL)
-B.dFr={GK:0,CB:1,LB:2,RB:3,CDM:4,CM:5,CAM:6,LW:7,RW:8,ST:9}
+B.dAm=new A.R(B.dEZ,[B.cm7,B.cmy,B.awA,B.lL,B.ex,B.cmD,B.AQ,B.a3s,B.clw,B.Ph,B.a3v,B.awo,B.cmh],A.aG("R<q,ay>"))
+B.dFo={BU:0,DD:1,FX:2,TP:3,YD:4,ZR:5}
+B.pj=new A.R(B.dFo,["MM","DE","FR","TL","YE","CD"],t.w)
+B.dG_={ic:0,dis:1,favori:2,zor:3,yenilgi:4,seri:5,acilis:6,kupa:7,final:8,hazirlik:9}
+B.dAn=new A.R(B.dG_,[3,3,2,2,2,2,2,2,2,2],t.eL)
+B.dFq={GK:0,CB:1,LB:2,RB:3,CDM:4,CM:5,CAM:6,LW:7,RW:8,ST:9}
 B.cMB=s(["LB","RB","CDM"],t.s)
 B.cHp=s(["CB","LW","CDM"],t.s)
 B.cHq=s(["CB","RW","CDM"],t.s)
@@ -530655,9 +530666,9 @@ B.cHE=s(["CM","LW","RW","ST"],t.s)
 B.cMA=s(["LB","CAM","ST"],t.s)
 B.cQg=s(["RB","CAM","ST"],t.s)
 B.cHm=s(["CAM","LW","RW"],t.s)
-B.dAo=new A.R(B.dFr,[B.aI,B.cMB,B.cHp,B.cHq,B.cHn,B.cHt,B.cHE,B.cMA,B.cQg,B.cHm],t.VJ)
-B.dFz={SC:0,SCO:1,SCT:2,EN:3,ENG:4,ENGLAND:5,SCOTLAND:6,WAL:7,WALES:8,WA:9,XI:10}
-B.dAp=new A.R(B.dFz,["\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc77\udb40\udc6c\udb40\udc73\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc77\udb40\udc6c\udb40\udc73\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc77\udb40\udc6c\udb40\udc73\udb40\udc7f","\ud83c\uddec\ud83c\udde7"],t.w)
+B.dAo=new A.R(B.dFq,[B.aI,B.cMB,B.cHp,B.cHq,B.cHn,B.cHt,B.cHE,B.cMA,B.cQg,B.cHm],t.VJ)
+B.dFy={SC:0,SCO:1,SCT:2,EN:3,ENG:4,ENGLAND:5,SCOTLAND:6,WAL:7,WALES:8,WA:9,XI:10}
+B.dAp=new A.R(B.dFy,["\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc77\udb40\udc6c\udb40\udc73\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc77\udb40\udc6c\udb40\udc73\udb40\udc7f","\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc77\udb40\udc6c\udb40\udc73\udb40\udc7f","\ud83c\uddec\ud83c\udde7"],t.w)
 B.dwa=new A.R(B.I,["0\xa0\u1011\u1031\u102c\u1004\u103a"],t.w)
 B.do8=new A.R(B.I,["0\xa0\u101e\u1031\u102c\u1004\u103a\u1038"],t.w)
 B.do9=new A.R(B.I,["0\xa0\u101e\u102d\u1014\u103a\u1038"],t.w)
@@ -530720,8 +530731,8 @@ B.dUb=new A.b8(787065)
 B.dAr=new A.aP([16,B.aV7,17,B.aV8,18,B.Iq,19,B.aV9,20,B.aVa,21,B.aVb,22,B.aVc,23,B.aVd,24,B.aVe,65666,B.aXO,65667,B.aXP,65717,B.aXQ,392961,B.aVf,392962,B.aVg,392963,B.aVh,392964,B.aVi,392965,B.aVj,392966,B.aVk,392967,B.aVl,392968,B.aVm,392969,B.aVn,392970,B.aVo,392971,B.aVp,392972,B.aVq,392973,B.aVr,392974,B.aVs,392975,B.aVt,392976,B.aVu,392977,B.aVv,392978,B.aVw,392979,B.aVx,392980,B.aVy,392981,B.aVz,392982,B.aVA,392983,B.aVB,392984,B.aVC,392985,B.aVD,392986,B.aVE,392987,B.aVF,392988,B.aVG,392989,B.aVH,392990,B.aVI,392991,B.aVJ,458752,B.dTA,458753,B.dTB,458754,B.dTC,458755,B.dTD,458756,B.a9O,458757,B.aVK,458758,B.aVL,458759,B.a9P,458760,B.a9Q,458761,B.a9R,458762,B.aVM,458763,B.aVN,458764,B.aVO,458765,B.aVP,458766,B.aVQ,458767,B.aVR,458768,B.aVS,458769,B.aVT,458770,B.aVU,458771,B.aVV,458772,B.a9S,458773,B.a9T,458774,B.a9U,458775,B.aVW,458776,B.aVX,458777,B.aVY,458778,B.a9V,458779,B.aVZ,458780,B.aW_,458781,B.aW0,458782,B.aW1,458783,B.aW2,458784,B.aW3,458785,B.aW4,458786,B.aW5,458787,B.aW6,458788,B.aW7,458789,B.aW8,458790,B.aW9,458791,B.aWa,458792,B.aWb,458793,B.a9W,458794,B.aWc,458795,B.aWd,458796,B.aWe,458797,B.aWf,458798,B.aWg,458799,B.aWh,458800,B.aWi,458801,B.aWj,458803,B.aWk,458804,B.aWl,458805,B.aWm,458806,B.aWn,458807,B.aWo,458808,B.aWp,458809,B.xn,458810,B.aWq,458811,B.aWr,458812,B.aWs,458813,B.aWt,458814,B.aWu,458815,B.aWv,458816,B.aWw,458817,B.aWx,458818,B.aWy,458819,B.aWz,458820,B.aWA,458821,B.aWB,458822,B.aWC,458823,B.Tv,458824,B.aWD,458825,B.aWE,458826,B.aWF,458827,B.aWG,458828,B.aWH,458829,B.aWI,458830,B.aWJ,458831,B.Ca,458832,B.Cb,458833,B.Cc,458834,B.Cd,458835,B.Tw,458836,B.aWK,458837,B.aWL,458838,B.aWM,458839,B.aWN,458840,B.aWO,458841,B.aWP,458842,B.aWQ,458843,B.aWR,458844,B.aWS,458845,B.aWT,458846,B.aWU,458847,B.aWV,458848,B.aWW,458849,B.aWX,458850,B.aWY,458851,B.aWZ,458852,B.aX_,458853,B.aX0,458854,B.aX1,458855,B.aX2,458856,B.aX3,458857,B.aX4,458858,B.aX5,458859,B.aX6,458860,B.aX7,458861,B.aX8,458862,B.aX9,458863,B.aXa,458864,B.aXb,458865,B.aXc,458866,B.aXd,458867,B.aXe,458868,B.aXf,458869,B.aXg,458871,B.aXh,458873,B.aXi,458874,B.aXj,458875,B.aXk,458876,B.aXl,458877,B.aXm,458878,B.aXn,458879,B.aXo,458880,B.aXp,458881,B.aXq,458885,B.aXr,458887,B.aXs,458888,B.aXt,458889,B.aXu,458890,B.aXv,458891,B.aXw,458896,B.aXx,458897,B.aXy,458898,B.aXz,458899,B.aXA,458900,B.aXB,458907,B.aXC,458915,B.aXD,458934,B.aXE,458935,B.aXF,458939,B.aXG,458960,B.aXH,458961,B.aXI,458962,B.aXJ,458963,B.aXK,458964,B.aXL,458967,B.dTE,458968,B.aXM,458969,B.aXN,458976,B.Ce,458977,B.Cf,458978,B.Cg,458979,B.Ch,458980,B.Ir,458981,B.Is,458982,B.Ci,458983,B.It,786528,B.dTF,786529,B.dTG,786543,B.aXR,786544,B.aXS,786546,B.dTH,786547,B.dTI,786548,B.dTJ,786549,B.dTK,786553,B.dTL,786554,B.dTM,786563,B.dTN,786572,B.dTO,786573,B.dTP,786580,B.dTQ,786588,B.dTR,786589,B.dTS,786608,B.aXT,786609,B.aXU,786610,B.aXV,786611,B.aXW,786612,B.aXX,786613,B.aXY,786614,B.aXZ,786615,B.aY_,786616,B.aY0,786637,B.aY1,786639,B.dTT,786661,B.dTU,786819,B.aY2,786820,B.dTV,786822,B.dTW,786826,B.aY3,786829,B.dTX,786830,B.dTY,786834,B.aY4,786836,B.aY5,786838,B.dTZ,786844,B.dU_,786846,B.dU0,786847,B.aY6,786850,B.aY7,786855,B.dU1,786859,B.dU2,786862,B.dU3,786865,B.aY8,786871,B.dU4,786891,B.aY9,786945,B.dU5,786947,B.dU6,786951,B.dU7,786952,B.dU8,786977,B.aYa,786979,B.aYb,786980,B.aYc,786981,B.aYd,786982,B.aYe,786983,B.aYf,786986,B.aYg,786989,B.dU9,786990,B.dUa,786994,B.aYh,787065,B.dUb,787081,B.aYi,787083,B.aYj,787084,B.aYk,787101,B.aYl,787103,B.aYm],A.aG("aP<w,b8>"))
 B.aTi={saha_kuru_yarim:0,akademi_saha_toprak:1}
 B.aS_=new A.R(B.aTi,["saha_cim_tam","akademi_saha_mini"],t.w)
-B.dDM={MEVKI_GRUP:0}
-B.dAt=new A.R(B.dDM,["assets/images/takim/hero-antrenman.webp"],t.w)
+B.dDL={MEVKI_GRUP:0}
+B.dAt=new A.R(B.dDL,["assets/images/takim/hero-antrenman.webp"],t.w)
 B.Jn=new A.bM(B.cr,0,A.aG("bM<o2>"))
 B.aS0=new A.z_(B.Jn,B.am,!1,!0,null,null,null,null,null,null,B.SD,B.xc,!1,B.am)
 B.a8r=new A.z_(B.Jn,B.am,!1,!1,null,null,null,null,null,null,B.SD,B.xc,!1,B.am)
@@ -533413,252 +533424,250 @@ B.est=new A.adJ(2,"freekick")
 B.esu=new A.adJ(3,"corner")
 B.dCF={stadium:0,clubhouse:1,training:2,academy:3,medical:4,scouting:5,finance:6,staff:7}
 B.esv=new A.bM(B.dCF,8,t.M)
-B.dE8={YELLOW_CARD:0,RED_CARD:1,FOUL:2,INJURY:3}
-B.esw=new A.bM(B.dE8,4,t.M)
+B.dE7={YELLOW_CARD:0,RED_CARD:1,FOUL:2,INJURY:3}
+B.esw=new A.bM(B.dE7,4,t.M)
 B.dCU={POST:0,PUT:1,PATCH:2,DELETE:3}
 B.esx=new A.bM(B.dCU,4,t.M)
-B.dE9={mailto:0,tel:1,sms:2}
-B.b28=new A.bM(B.dE9,3,t.M)
+B.dE8={mailto:0,tel:1,sms:2}
+B.b28=new A.bM(B.dE8,3,t.M)
 B.dGX={CLUB_OWNED:0,TX_BOUND:1,INVALID_TRANSACTION:2,ALREADY_OWNED:3}
 B.esz=new A.bM(B.dGX,4,t.M)
-B.dEi={SNAPSHOT:0,LIVE:1}
-B.esA=new A.bM(B.dEi,2,t.M)
-B.dDq={GOL:0,KAFA_GOL:1}
-B.abP=new A.bM(B.dDq,2,t.M)
+B.dEh={SNAPSHOT:0,LIVE:1}
+B.esA=new A.bM(B.dEh,2,t.M)
+B.dDp={GOL:0,KAFA_GOL:1}
+B.abP=new A.bM(B.dDp,2,t.M)
 B.xM=new A.eU([1,2],t.Ih)
 B.UB=new A.eU([B.lb],t.qa)
 B.esB=new A.eU([B.qz,B.tB,B.Gs],t.qa)
-B.dEr={COK_IYI:0,IYI:1,ORTA:2,ZAYIF:3}
-B.UC=new A.bM(B.dEr,4,t.M)
+B.dEq={COK_IYI:0,IYI:1,ORTA:2,ZAYIF:3}
+B.UC=new A.bM(B.dEq,4,t.M)
 B.abQ=new A.eU([B.pn,B.Tr,B.a9G],A.aG("eU<K0>"))
 B.dGK={KOSU:0,OVERLAP:1,PRESS:2,FOUL:3,OFFSIDE:4,GOAL:5,CELEBRATE:6,CARD:7,SUB:8,WHISTLE:9}
 B.abR=new A.bM(B.dGK,10,t.M)
-B.dEL={kind:0,finish:1,start:2,action:3,pattern:4,replay:5}
-B.abS=new A.bM(B.dEL,6,t.M)
+B.dEK={kind:0,finish:1,start:2,action:3,pattern:4,replay:5}
+B.abS=new A.bM(B.dEK,6,t.M)
 B.dGJ={ligi:0,"d\xfcnyas\u0131":1,"kupas\u0131":2,"turnuvas\u0131":3,serisi:4}
 B.esC=new A.bM(B.dGJ,5,t.M)
 B.b29=new A.eU([B.tz,B.qx,B.la,B.p0],t.QA)
-B.dDZ={OWN_PLAYER:0}
-B.esD=new A.bM(B.dDZ,1,t.M)
-B.dEB={mouthPx:0,openingPx:1,exitLv:2}
-B.esE=new A.bM(B.dEB,3,t.M)
-B.dEW={good:0,bad:1,hl:2,band:3}
-B.b2a=new A.bM(B.dEW,4,t.M)
+B.dDY={OWN_PLAYER:0}
+B.esD=new A.bM(B.dDY,1,t.M)
+B.dEA={mouthPx:0,openingPx:1,exitLv:2}
+B.esE=new A.bM(B.dEA,3,t.M)
+B.dEV={good:0,bad:1,hl:2,band:3}
+B.b2a=new A.bM(B.dEV,4,t.M)
 B.esF=new A.eU([B.nI,B.Gs,B.jo,B.qz],t.qa)
 B.esG=new A.eU([B.nI,B.jo],t.qa)
-B.dEA={CLUB_OWNED:0,TX_BOUND:1,NO_CLUB:2,ALREADY_OWNED:3}
-B.b2b=new A.bM(B.dEA,4,t.M)
+B.dEz={CLUB_OWNED:0,TX_BOUND:1,NO_CLUB:2,ALREADY_OWNED:3}
+B.b2b=new A.bM(B.dEz,4,t.M)
 B.abT=new A.eU([1],t.Ih)
 B.dD_={"":0,"/":1,"/index.html":2}
 B.esH=new A.bM(B.dD_,3,t.M)
-B.dE6={PROMPT:0,RESPONSIVE:1}
-B.esI=new A.bM(B.dE6,2,t.M)
+B.dE5={PROMPT:0,RESPONSIVE:1}
+B.esI=new A.bM(B.dE5,2,t.M)
 B.dDd={ad:0,ae:1,af:2,ag:3,ai:4,al:5,am:6,ao:7,aq:8,ar:9,as:10,at:11,au:12,aw:13,ax:14,az:15,ba:16,bb:17,bd:18,be:19,bf:20,bg:21,bh:22,bi:23,bj:24,bl:25,bm:26,bn:27,bo:28,bq:29,br:30,bs:31,bt:32,bv:33,bw:34,by:35,bz:36,ca:37,cc:38,cd:39,cf:40,cg:41,ch:42,ci:43,ck:44,cl:45,cm:46,cn:47,co:48,cr:49,cu:50,cv:51,cw:52,cx:53,cy:54,cz:55,de:56,dj:57,dk:58,dm:59,do:60,dz:61,ec:62,ee:63,eg:64,eh:65,er:66,es:67,et:68,fi:69,fj:70,fk:71,fm:72,fo:73,fr:74,ga:75,gb:76,"gb-eng":77,"gb-nir":78,"gb-sct":79,"gb-wls":80,gd:81,ge:82,gf:83,gg:84,gh:85,gi:86,gl:87,gm:88,gn:89,gp:90,gq:91,gr:92,gs:93,gt:94,gu:95,gw:96,gy:97,hk:98,hm:99,hn:100,hr:101,ht:102,hu:103,id:104,ie:105,il:106,im:107,in:108,io:109,iq:110,ir:111,is:112,it:113,je:114,jm:115,jo:116,jp:117,ke:118,kg:119,kh:120,ki:121,km:122,kn:123,kp:124,kr:125,kw:126,ky:127,kz:128,la:129,lb:130,lc:131,li:132,lk:133,lr:134,ls:135,lt:136,lu:137,lv:138,ly:139,ma:140,mc:141,md:142,me:143,mf:144,mg:145,mh:146,mk:147,ml:148,mm:149,mn:150,mo:151,mp:152,mq:153,mr:154,ms:155,mt:156,mu:157,mv:158,mw:159,mx:160,my:161,mz:162,na:163,nc:164,ne:165,nf:166,ng:167,ni:168,nl:169,no:170,np:171,nr:172,nu:173,nz:174,om:175,pa:176,pe:177,pf:178,pg:179,ph:180,pk:181,pl:182,pm:183,pn:184,pr:185,ps:186,pt:187,pw:188,py:189,qa:190,re:191,ro:192,rs:193,ru:194,rw:195,sa:196,sb:197,sc:198,sd:199,se:200,sg:201,sh:202,si:203,sj:204,sk:205,sl:206,sm:207,sn:208,so:209,sr:210,ss:211,st:212,sv:213,sx:214,sy:215,sz:216,tc:217,td:218,tf:219,tg:220,th:221,tj:222,tk:223,tl:224,tm:225,tn:226,to:227,tr:228,tt:229,tv:230,tw:231,tz:232,ua:233,ug:234,um:235,us:236,uy:237,uz:238,va:239,vc:240,ve:241,vg:242,vi:243,vn:244,vu:245,wf:246,ws:247,xk:248,ye:249,yt:250,za:251,zm:252,zw:253}
 B.b2c=new A.bM(B.dDd,254,t.M)
 B.dCQ={STRONG:0,LIGHT:1,NONE:2}
 B.esJ=new A.bM(B.dCQ,3,t.M)
-B.dEq={ev_a_sut:0,ev_a_pas:1,ev_a_surme:2,ev_a_hava:3,ev_duran_top_an_a:4,ev_a_kurtaris:5,ev_a_kayma:6}
-B.b2e=new A.bM(B.dEq,7,t.M)
+B.dEp={ev_a_sut:0,ev_a_pas:1,ev_a_surme:2,ev_a_hava:3,ev_duran_top_an_a:4,ev_a_kurtaris:5,ev_a_kayma:6}
+B.b2e=new A.bM(B.dEp,7,t.M)
 B.esK=new A.eU([B.a9b,B.T2],t.Q3)
 B.dCA={FORUM_DISABLED:0,FORUM_CATEGORY_NOT_FOUND:1,FORUM_THREAD_NOT_FOUND:2,FORUM_WRITE_DISABLED:3,FORUM_TERMS_REQUIRED:4,FORUM_SUSPENDED:5,FORUM_NOT_ALLOWED:6,FORUM_RATE_LIMITED:7,FORUM_CONTENT_REJECTED:8,FORUM_THREAD_LOCKED:9,FORUM_POST_NOT_FOUND:10,FORUM_EDIT_WINDOW_CLOSED:11}
 B.esL=new A.bM(B.dCA,12,t.M)
 B.dGw={tr:0}
 B.esN=new A.bM(B.dGw,1,t.M)
-B.dEx={U19_PLAYER_SWAP:0}
-B.esO=new A.bM(B.dEx,1,t.M)
-B.dFM={JOB_REQUEST_DISABLED:0,JOB_REQUEST_INVALID:1,JOB_REQUEST_COOLDOWN:2,JOB_REQUEST_LIMIT:3,OFFER_REQUEST_USED:4,JOB_POSITION_FILLED:5,JOB_NOT_ELIGIBLE:6}
-B.esP=new A.bM(B.dFM,7,t.M)
+B.dEw={U19_PLAYER_SWAP:0}
+B.esO=new A.bM(B.dEw,1,t.M)
+B.dFL={JOB_REQUEST_DISABLED:0,JOB_REQUEST_INVALID:1,JOB_REQUEST_COOLDOWN:2,JOB_REQUEST_LIMIT:3,OFFER_REQUEST_USED:4,JOB_POSITION_FILLED:5,JOB_NOT_ELIGIBLE:6}
+B.esP=new A.bM(B.dFL,7,t.M)
 B.abU=new A.eU([B.BJ,B.wY,B.wW],t.fd)
-B.dDz={a:0,"\u0131":1,o:2,u:3}
-B.UD=new A.bM(B.dDz,4,t.M)
-B.dDT={agac_cam:0,agac_yuvarlak:1,calilik:2,direk_lamba:3,bayrak_diregi:4,bank:5,arac_a:6,arac_b:7,giris_kapisi:8}
-B.esQ=new A.bM(B.dDT,9,t.M)
-B.dDI={finance:0,scout:1,academy:2,staff:3,medical:4,training:5}
-B.abV=new A.bM(B.dDI,6,t.M)
-B.dEZ={attack:0,mid:1,defense:2}
-B.esR=new A.bM(B.dEZ,3,t.M)
-B.dF2={SALDIRI:0,SAVUNMA:1,DENGELI:2,BASKI:3,MOTIVASYON:4}
-B.esT=new A.bM(B.dF2,5,t.M)
-B.dF4={GOL:0,KURTARIS:1,DIREK:2,BLOK:3,ISKA_YANDAN:4,ISKA_USTTEN:5}
-B.esU=new A.bM(B.dF4,6,t.M)
-B.dEk={SQUAD_NUMBER_TAKEN:0,U19_PLAYER:1}
-B.esV=new A.bM(B.dEk,2,t.M)
+B.dDy={a:0,"\u0131":1,o:2,u:3}
+B.UD=new A.bM(B.dDy,4,t.M)
+B.dDS={agac_cam:0,agac_yuvarlak:1,calilik:2,direk_lamba:3,bayrak_diregi:4,bank:5,arac_a:6,arac_b:7,giris_kapisi:8}
+B.esQ=new A.bM(B.dDS,9,t.M)
+B.dDH={finance:0,scout:1,academy:2,staff:3,medical:4,training:5}
+B.abV=new A.bM(B.dDH,6,t.M)
+B.dEY={attack:0,mid:1,defense:2}
+B.esR=new A.bM(B.dEY,3,t.M)
+B.dF1={SALDIRI:0,SAVUNMA:1,DENGELI:2,BASKI:3,MOTIVASYON:4}
+B.esT=new A.bM(B.dF1,5,t.M)
+B.dF3={GOL:0,KURTARIS:1,DIREK:2,BLOK:3,ISKA_YANDAN:4,ISKA_USTTEN:5}
+B.esU=new A.bM(B.dF3,6,t.M)
+B.dEj={SQUAD_NUMBER_TAKEN:0,U19_PLAYER:1}
+B.esV=new A.bM(B.dEj,2,t.M)
 B.bbg=new A.Uq(0,"mixWithOthers")
 B.esW=new A.eU([B.bbg],A.aG("eU<Uq>"))
-B.dGv={TEAM:0,BASE:1,FINAL:2}
-B.esX=new A.bM(B.dGv,3,t.M)
+B.dGu={TEAM:0,BASE:1,FINAL:2}
+B.esX=new A.bM(B.dGu,3,t.M)
 B.dGU={OFFER_NOT_PENDING:0,OFFER_EXPIRED:1,OFFER_ALREADY_HANDLED:2,CLUB_NOT_AVAILABLE:3}
 B.abW=new A.bM(B.dGU,4,t.M)
-B.dGo={INVALID_TRANSACTION:0,PAYMENT_REFUND_PENDING:1}
-B.esY=new A.bM(B.dGo,2,t.M)
-B.dEF={xiPower:0,offPosition:1,experience:2,star:3,emptySlot:4,manager:5,chemistry:6,captain:7,fitness:8,morale:9,form:10}
-B.esZ=new A.bM(B.dEF,11,t.M)
+B.dGn={INVALID_TRANSACTION:0,PAYMENT_REFUND_PENDING:1}
+B.esY=new A.bM(B.dGn,2,t.M)
+B.dEE={xiPower:0,offPosition:1,experience:2,star:3,emptySlot:4,manager:5,chemistry:6,captain:7,fitness:8,morale:9,form:10}
+B.esZ=new A.bM(B.dEE,11,t.M)
 B.et0=new A.eU([B.jo,B.nI,B.tB,B.lb],t.qa)
 B.b2f=new A.eU([B.aue,B.auc],t.A7)
-B.dDo={GOAL:0,SAVE:1,MISS:2,BLOCK:3,POST:4}
-B.abX=new A.bM(B.dDo,5,t.M)
 B.et1=new A.eU([B.nI,B.tB,B.jo,B.lb],t.qa)
 B.et2=new A.eU([10,11,12,13,133,8232,8233],t.Ih)
 B.et3=new A.eU([5,6,7,8,11,15,18,19,22,24],t.Ih)
 B.dCI={serif:0,"sans-serif":1,monospace:2,cursive:3,fantasy:4,"system-ui":5,math:6,emoji:7,fangsong:8}
 B.et4=new A.bM(B.dCI,9,t.M)
-B.dDO={OPEN:0,ANSWERED:1,UNANSWERED:2}
-B.et5=new A.bM(B.dDO,3,t.M)
-B.dE1={servis_minibus:0,malzeme_kamyonet:1}
-B.et7=new A.bM(B.dE1,2,t.M)
-B.dFh={ch:0,b:1}
-B.et8=new A.bM(B.dFh,2,t.M)
-B.dG4={"/welcome":0,"/login":1,"/register":2,"/consents":3,"/forgot-password":4,"/age-restricted":5,"/auth-error":6,"/auth-cancelled":7,"/splash":8,"/complete-profile":9,"/verify-email":10,"/auth-done":11,"/onboarding":12,"/takeover":13,"/acilis":14,"/oyuna-gir":15,"/imza-gecesi":16}
-B.abY=new A.bM(B.dG4,17,t.M)
-B.dEc={GB:0,ES:1,IT:2,DE:3,FR:4,TR:5,RU:6,GR:7,HR:8,RS:9,PT:10,NL:11,PL:12,BE:13,CH:14,CZ:15,NO:16,DK:17,SE:18,UA:19,BG:20}
-B.r8=new A.bM(B.dEc,21,t.M)
-B.dFm={PASS_SHORT:0,PASS_LONG:1,PASS_THROUGH:2,PASS_WIDE:3,CROSS:4,BACK_PASS:5}
-B.et9=new A.bM(B.dFm,6,t.M)
-B.dEw={MANAGER_MOOD_DISABLED:0,MANAGER_MOOD_LOCKED:1,NO_CLUB:2}
-B.etb=new A.bM(B.dEw,3,t.M)
+B.dDN={OPEN:0,ANSWERED:1,UNANSWERED:2}
+B.et5=new A.bM(B.dDN,3,t.M)
+B.dE0={servis_minibus:0,malzeme_kamyonet:1}
+B.et7=new A.bM(B.dE0,2,t.M)
+B.dFg={ch:0,b:1}
+B.et8=new A.bM(B.dFg,2,t.M)
+B.dG3={"/welcome":0,"/login":1,"/register":2,"/consents":3,"/forgot-password":4,"/age-restricted":5,"/auth-error":6,"/auth-cancelled":7,"/splash":8,"/complete-profile":9,"/verify-email":10,"/auth-done":11,"/onboarding":12,"/takeover":13,"/acilis":14,"/oyuna-gir":15,"/imza-gecesi":16}
+B.abX=new A.bM(B.dG3,17,t.M)
+B.dEb={GB:0,ES:1,IT:2,DE:3,FR:4,TR:5,RU:6,GR:7,HR:8,RS:9,PT:10,NL:11,PL:12,BE:13,CH:14,CZ:15,NO:16,DK:17,SE:18,UA:19,BG:20}
+B.r8=new A.bM(B.dEb,21,t.M)
+B.dFl={PASS_SHORT:0,PASS_LONG:1,PASS_THROUGH:2,PASS_WIDE:3,CROSS:4,BACK_PASS:5}
+B.et9=new A.bM(B.dFl,6,t.M)
+B.dEv={MANAGER_MOOD_DISABLED:0,MANAGER_MOOD_LOCKED:1,NO_CLUB:2}
+B.etb=new A.bM(B.dEv,3,t.M)
 B.dGy={saha_cim_tam:0,saha_sentetik_tam:1,otopark_zemin:2,saha_kaleci_yarim:3,saha_duran_top:4,akademi_saha_mini:5}
 B.etc=new A.bM(B.dGy,6,t.M)
-B.dG3={pm:0}
-B.etd=new A.bM(B.dG3,1,t.M)
-B.dFR={VENUE_HOTEL:0,VENUE_PARKING:1,VENUE_STORE:2,VENUE_CAFE:3}
-B.ete=new A.bM(B.dFR,4,t.M)
+B.dG2={pm:0}
+B.etd=new A.bM(B.dG2,1,t.M)
+B.dFQ={VENUE_HOTEL:0,VENUE_PARKING:1,VENUE_STORE:2,VENUE_CAFE:3}
+B.ete=new A.bM(B.dFQ,4,t.M)
 B.etf=new A.eU([B.jo,B.qz,B.nI,B.lb,B.B2],t.qa)
-B.dFv={NEAR:0,FAR:1,ABROAD:2}
-B.etg=new A.bM(B.dFv,3,t.M)
+B.dFu={NEAR:0,FAR:1,ABROAD:2}
+B.etg=new A.bM(B.dFu,3,t.M)
 B.dCw={"super":0,league:1,division:2,amateur:3,first:4,second:5,third:6,fourth:7,fifth:8,sixth:9,seventh:10,eighth:11,ninth:12,tenth:13,champions:14,cup:15,euro:16,continental:17,asia:18,africa:19,sur:20,norte:21,premier:22,championship:23}
 B.eth=new A.bM(B.dCw,24,t.M)
 B.dCu={"writing-mode":0,"glyph-orientation-vertical":1,"glyph-orientation-horizontal":2,direction:3,"text-anchor":4,"font-family":5,"font-style":6,"font-variant":7,"font-weight":8,"font-stretch":9,"font-size":10,"font-size-adjust":11,font:12,kerning:13,"letter-spacing":14,"word-spacing":15,fill:16,"fill-rule":17,"fill-opacity":18,stroke:19,"stroke-width":20,"stroke-linecap":21,"stroke-linejoin":22,"stroke-miterlimit":23,"stroke-dasharray":24,"stroke-dashoffset":25,"stroke-opacity":26,visibility:27,"marker-start":28,marker:29,"color-interpolation":30,"color-interpolation-filters":31,"color-rendering":32,"shape-rendering":33,"text-rendering":34,"image-rendering":35,color:36,"color-profile":37,"clip-rule":38,"pointer-events":39,cursor:40}
 B.eti=new A.bM(B.dCu,41,t.M)
-B.dEX={GOAL:0,SAVE:1,MISS:2,BLOCK:3,POST:4,BIG_CHANCE_MISS:5}
-B.b2g=new A.bM(B.dEX,6,t.M)
+B.dEW={GOAL:0,SAVE:1,MISS:2,BLOCK:3,POST:4,BIG_CHANCE_MISS:5}
+B.b2g=new A.bM(B.dEW,6,t.M)
 B.etj=new A.bM(B.aTi,2,t.M)
 B.dDb={APPLIED:0,CANCELLED:1,REJECTED:2,DROPPED:3,MISSED:4,FAILED:5}
 B.etk=new A.bM(B.dDb,6,t.M)
-B.dDS={widthPx:0,farScale:1,pivot:2,carrierPivot:3,carrierWidth:4}
-B.etl=new A.bM(B.dDS,5,t.M)
-B.dFg={ch:0}
-B.etm=new A.bM(B.dFg,1,t.M)
-B.dDJ={AMPLIFIED:0,SOFTENED:1,SHRUNK:2,WORSENED:3}
-B.etn=new A.bM(B.dDJ,4,t.M)
-B.dFu={version:0,plate:1,crowdTile:2,token:3,ball:4,dot:5,note:6}
-B.eto=new A.bM(B.dFu,7,t.M)
+B.dDR={widthPx:0,farScale:1,pivot:2,carrierPivot:3,carrierWidth:4}
+B.etl=new A.bM(B.dDR,5,t.M)
+B.dFf={ch:0}
+B.etm=new A.bM(B.dFf,1,t.M)
+B.dDI={AMPLIFIED:0,SOFTENED:1,SHRUNK:2,WORSENED:3}
+B.etn=new A.bM(B.dDI,4,t.M)
+B.dFt={version:0,plate:1,crowdTile:2,token:3,ball:4,dot:5,note:6}
+B.eto=new A.bM(B.dFt,7,t.M)
 B.dDa={GOAL:0,CELEBRATE:1,CARD:2,SUB:3,WHISTLE:4}
 B.etp=new A.bM(B.dDa,5,t.M)
 B.etq=new A.eU([B.dW,B.kx,B.cK],t.MA)
-B.dEj={SOMETIMES_SILENT:0,KEEPS_WAITING:1}
-B.etr=new A.bM(B.dEj,2,t.M)
+B.dEi={SOMETIMES_SILENT:0,KEEPS_WAITING:1}
+B.etr=new A.bM(B.dEi,2,t.M)
 B.ets=new A.eU([B.jo,B.lb],t.qa)
 B.dDn={stadium:0,clubhouse:1,training:2,academy:3,medical:4,scout:5,finance:6,sponsors:7,staff:8}
 B.b2h=new A.bM(B.dDn,9,t.M)
-B.dF7={NO_FUNDS:0,ALREADY_TREATED:1,NOT_TREATABLE:2,NO_INJURY:3,TREATMENT_TOKEN_INSUFFICIENT:4,TREATMENT_CLIENT_UPDATE_REQUIRED:5,TREATMENT_PRICE_CHANGED:6,REFUND_REVIEW:7}
-B.UE=new A.bM(B.dF7,8,t.M)
+B.dF6={NO_FUNDS:0,ALREADY_TREATED:1,NOT_TREATABLE:2,NO_INJURY:3,TREATMENT_TOKEN_INSUFFICIENT:4,TREATMENT_CLIENT_UPDATE_REQUIRED:5,TREATMENT_PRICE_CHANGED:6,REFUND_REVIEW:7}
+B.UE=new A.bM(B.dF6,8,t.M)
 B.dCD={"canvaskit.js":0}
 B.ett=new A.bM(B.dCD,1,t.M)
-B.dEC={ch:0,cor:1,pen:2}
-B.b2i=new A.bM(B.dEC,3,t.M)
+B.dEB={ch:0,cor:1,pen:2}
+B.b2i=new A.bM(B.dEB,3,t.M)
 B.dDl={LW:0,RW:1,ST:2,CF:3,SS:4}
 B.etu=new A.bM(B.dDl,5,t.M)
-B.dF9={TEAM_TALK:0,TEAM_ORG:1,TACTIC_ORG_CROSS:2}
-B.etv=new A.bM(B.dF9,3,t.M)
-B.dGf={r:0,c:1}
-B.etw=new A.bM(B.dGf,2,t.M)
-B.dED={da:0,das:1,de:2,del:3,della:4,di:5,do:6,dos:7,du:8,van:9,von:10,der:11,den:12,al:13,el:14,bin:15,ben:16,le:17,la:18,ter:19,ten:20}
-B.ety=new A.bM(B.dED,21,t.M)
-B.dFa={bank:0,direk_lamba:1}
-B.etz=new A.bM(B.dFa,2,t.M)
+B.dF8={TEAM_TALK:0,TEAM_ORG:1,TACTIC_ORG_CROSS:2}
+B.etv=new A.bM(B.dF8,3,t.M)
+B.dGe={r:0,c:1}
+B.etw=new A.bM(B.dGe,2,t.M)
+B.dEC={da:0,das:1,de:2,del:3,della:4,di:5,do:6,dos:7,du:8,van:9,von:10,der:11,den:12,al:13,el:14,bin:15,ben:16,le:17,la:18,ter:19,ten:20}
+B.ety=new A.bM(B.dEC,21,t.M)
+B.dF9={bank:0,direk_lamba:1}
+B.etz=new A.bM(B.dF9,2,t.M)
 B.b2k=new A.eU([1,2,5,6,7,8,9,10,11,12,13,14,15,16,18,19,20,21,22,24,25,26,27,28,29,30,31,32],t.Ih)
 B.dCS={ACK:0,CLOSE:1,DECIDE:2}
 B.etA=new A.bM(B.dCS,3,t.M)
-B.dFD={inner:0,outer:1}
-B.etB=new A.bM(B.dFD,2,t.M)
+B.dFC={inner:0,outer:1}
+B.etB=new A.bM(B.dFC,2,t.M)
 B.dCE={KICK_OFF:0,CORNER:1,FREE_KICK:2,THROW_IN:3,GOAL_KICK:4}
 B.etC=new A.bM(B.dCE,5,t.M)
-B.dFY={no_poss:0,poss_short:1}
-B.b2l=new A.bM(B.dFY,2,t.M)
-B.dDK={MID_CONTROL:0,ATTACK_VS_DEFENSE:1,DEFENSE_VS_ATTACK:2,PACE_TRAP:3}
-B.etD=new A.bM(B.dDK,4,t.M)
-B.dG5={MANDATE_REVISE_HOLD:0,MANDATE_WITHDRAW:1}
-B.etE=new A.bM(B.dG5,2,t.M)
-B.dFE={g:0,pg:1,r:2,sub:3,pm:4}
-B.etF=new A.bM(B.dFE,5,t.M)
-B.dFZ={np:0}
-B.etG=new A.bM(B.dFZ,1,t.M)
-B.dDE={TUT:0,CIKIS:1,KORNER:2,TAC:3,AUT:4,DONEN:5,KAZANDI:6}
-B.etH=new A.bM(B.dDE,7,t.M)
-B.dDB={"\u0131":0,i:1,u:2,"\xfc":3}
-B.etI=new A.bM(B.dDB,4,t.M)
+B.dFX={no_poss:0,poss_short:1}
+B.b2l=new A.bM(B.dFX,2,t.M)
+B.dDJ={MID_CONTROL:0,ATTACK_VS_DEFENSE:1,DEFENSE_VS_ATTACK:2,PACE_TRAP:3}
+B.etD=new A.bM(B.dDJ,4,t.M)
+B.dG4={MANDATE_REVISE_HOLD:0,MANDATE_WITHDRAW:1}
+B.etE=new A.bM(B.dG4,2,t.M)
+B.dFD={g:0,pg:1,r:2,sub:3,pm:4}
+B.etF=new A.bM(B.dFD,5,t.M)
+B.dFY={np:0}
+B.etG=new A.bM(B.dFY,1,t.M)
+B.dDD={TUT:0,CIKIS:1,KORNER:2,TAC:3,AUT:4,DONEN:5,KAZANDI:6}
+B.etH=new A.bM(B.dDD,7,t.M)
+B.dDA={"\u0131":0,i:1,u:2,"\xfc":3}
+B.etI=new A.bM(B.dDA,4,t.M)
 B.etJ=new A.bM(B.aTj,9,t.M)
 B.dGR={MUCH_STRONGER:0,STRONGER:1,EVEN:2,WEAKER:3,MUCH_WEAKER:4}
 B.etK=new A.bM(B.dGR,5,t.M)
 B.etL=new A.eU([B.PL],t.qa)
-B.dGl={"dinamik/insan/kmp_yuruyus.webp":0,"dinamik/insan/kmp_pas_kontrol_surme.webp":1,"dinamik/insan/kmp_kaleci.webp":2,"dinamik/insan/kmp_isinma_esneme.webp":3}
-B.etM=new A.bM(B.dGl,4,t.M)
+B.dGk={"dinamik/insan/kmp_yuruyus.webp":0,"dinamik/insan/kmp_pas_kontrol_surme.webp":1,"dinamik/insan/kmp_kaleci.webp":2,"dinamik/insan/kmp_isinma_esneme.webp":3}
+B.etM=new A.bM(B.dGk,4,t.M)
 B.b2m=new A.eU([B.mK,B.iF,B.fl,B.kr,B.iZ],t.Lu)
-B.dFP={left:0,right:1}
-B.etN=new A.bM(B.dFP,2,t.M)
-B.dFc={JOB_NOT_ELIGIBLE:0,JOB_POSITION_FILLED:1,JOB_APPLICATION_PENDING:2,JOB_LISTING_NOT_FOUND:3,RESIGNED_FROM_CLUB_THIS_SEASON:4}
-B.etO=new A.bM(B.dFc,5,t.M)
+B.dFO={left:0,right:1}
+B.etN=new A.bM(B.dFO,2,t.M)
+B.dFb={JOB_NOT_ELIGIBLE:0,JOB_POSITION_FILLED:1,JOB_APPLICATION_PENDING:2,JOB_LISTING_NOT_FOUND:3,RESIGNED_FROM_CLUB_THIS_SEASON:4}
+B.etO=new A.bM(B.dFb,5,t.M)
 B.etP=new A.bM(B.aTf,4,t.M)
 B.dD4={FULL:0,HALF:1,NONE:2}
 B.etQ=new A.bM(B.dD4,3,t.M)
-B.dFJ={javascript:0}
-B.etR=new A.bM(B.dFJ,1,t.M)
+B.dFI={javascript:0}
+B.etR=new A.bM(B.dFI,1,t.M)
 B.etS=new A.eU([B.nG,B.lM,B.tz,B.qx,B.la,B.p0],t.QA)
-B.dF8={canvasPx:0,pitchQuadPx:1,pitchInsetPx:2,pitchMarginM:3,standQuadsPx:4,standApron:5,standBlocksPx:6,standPolygonsApproxPx:7,seatDepth:8,benches:9,tunnel:10,note:11}
-B.etT=new A.bM(B.dF8,12,t.M)
-B.dFQ={CHAT_REPLY_EXPIRED:0,PRESS_CLOSED:1,PRESS_EXPIRED:2,CHAT_ALREADY_ANSWERED:3,CHAT_NO_OPEN_QUESTION:4}
-B.etU=new A.bM(B.dFQ,5,t.M)
+B.dF7={canvasPx:0,pitchQuadPx:1,pitchInsetPx:2,pitchMarginM:3,standQuadsPx:4,standApron:5,standBlocksPx:6,standPolygonsApproxPx:7,seatDepth:8,benches:9,tunnel:10,note:11}
+B.etT=new A.bM(B.dF7,12,t.M)
+B.dFP={CHAT_REPLY_EXPIRED:0,PRESS_CLOSED:1,PRESS_EXPIRED:2,CHAT_ALREADY_ANSWERED:3,CHAT_NO_OPEN_QUESTION:4}
+B.etU=new A.bM(B.dFP,5,t.M)
 B.etV=new A.eU([B.fl,B.iF,B.mK],t.Lu)
-B.dE2={PASS_VS_PRESS:0}
-B.etW=new A.bM(B.dE2,1,t.M)
-B.dES={takim_otobusu_on:0,takim_otobusu_arka:1}
-B.etX=new A.bM(B.dES,2,t.M)
+B.dE1={PASS_VS_PRESS:0}
+B.etW=new A.bM(B.dE1,1,t.M)
+B.dER={takim_otobusu_on:0,takim_otobusu_arka:1}
+B.etX=new A.bM(B.dER,2,t.M)
 B.etY=new A.eU([B.T0,B.Ic,B.a9c,B.C3,B.a9d],t.Q3)
-B.dEd={GOAL:0,SAVE:1,MISS:2,BLOCK:3,POST:4,BIG_CHANCE_MISS:5,FOUL:6,CORNER:7,PENALTY_AWARDED:8,OFFSIDE:9,INJURY:10,THROW_IN:11,GOAL_KICK:12,FREE_KICK:13}
-B.abZ=new A.bM(B.dEd,14,t.M)
-B.dG7={click:0,keyup:1,keydown:2,mouseup:3,mousedown:4,pointerdown:5,pointerup:6}
-B.etZ=new A.bM(B.dG7,7,t.M)
+B.dEc={GOAL:0,SAVE:1,MISS:2,BLOCK:3,POST:4,BIG_CHANCE_MISS:5,FOUL:6,CORNER:7,PENALTY_AWARDED:8,OFFSIDE:9,INJURY:10,THROW_IN:11,GOAL_KICK:12,FREE_KICK:13}
+B.abY=new A.bM(B.dEc,14,t.M)
+B.dG6={click:0,keyup:1,keydown:2,mouseup:3,mousedown:4,pointerdown:5,pointerup:6}
+B.etZ=new A.bM(B.dG6,7,t.M)
 B.dCL={"/lig/tablo":0,"/lig/fikstur":1,"/lig/gol-kralligi":2,"/lig/turkiye-kupasi":3,"/lig/dizin":4,"/lig/ulke-siralamasi":5,"/lig/takim-siralamasi":6,"/league-reputation":7,"/maca-hazirlik":8,"/maca-hazirlik/son-onay":9,"/maca-hazirlik/kulube":10,"/mac/etkinlikler":11,"/mac/senaryo":12,"/mac/duello":13,"/mac/ozel-kupa":14,"/arkadaslar":15,"/takim/analizler":16,"/takim/rapor":17,"/takim/duzeni":18,"/squad-numbers":19,"/training":20,"/transfer/gecmis":21,"/transfer/kesif":22,"/transfer/oyuncu-ara":23,"/transfer/satis":24,"/transfer/gorusmeler":25,"/yonetim/sponsorluklar":26,"/yonetim/sponsorluklar/is-birlikleri":27,"/yonetim/stadyum":28,"/yonetim/ticari":29,"/yonetim/muze":30,"/yonetim/antrenman":31,"/yonetim/gozlem-agi":32,"/yonetim/altyapi":33,"/yonetim/finans":34,"/yonetim/finans/bilanco":35,"/yonetim/kunye":36,"/yonetim/personel":37,"/yonetim/saglik":38,"/yonetim/yetki":39,"/taraftarlar":40,"/season-calendar":41,"/ranking":42,"/jobs":43,"/manager":44,"/manager/sozlesme":45,"/elmas":46,"/elmas/ownership":47,"/notifications":48,"/settings":49,"/settings/ses":50,"/settings/hakkinda":51,"/settings/notifications-preferences":52,"/basin-toplantisi":53}
 B.eu_=new A.bM(B.dCL,54,t.M)
-B.dE5={PRESIDENT_BONUS:0,STARTING_GRANT:1}
-B.b2p=new A.bM(B.dE5,2,t.M)
+B.dE4={PRESIDENT_BONUS:0,STARTING_GRANT:1}
+B.b2p=new A.bM(B.dE4,2,t.M)
 B.b2q=new A.eU([B.au9,B.aua,B.aub],t.A7)
-B.dGs={us:0,them:1,even:2}
-B.eu0=new A.bM(B.dGs,3,t.M)
+B.dGr={us:0,them:1,even:2}
+B.eu0=new A.bM(B.dGr,3,t.M)
 B.dD3={ANTRENOR:0,KALECI_ANTRENORU:1,KONDISYON_ANTRENORU:2}
 B.eu1=new A.bM(B.dD3,3,t.M)
 B.dGY={DEVRE:0,MAC_SONU:1,DEGISIKLIK:2}
 B.b2r=new A.bM(B.dGY,3,t.M)
-B.dFV={e:0,i:1,"\xf6":2,"\xfc":3}
-B.ac_=new A.bM(B.dFV,4,t.M)
-B.dEE={g:0,pg:1,pm:2,ch:3}
-B.eu3=new A.bM(B.dEE,4,t.M)
-B.dG9={PAS_U:0,UZAK:1,ORTA:2}
-B.CF=new A.bM(B.dG9,3,t.M)
+B.dFU={e:0,i:1,"\xf6":2,"\xfc":3}
+B.abZ=new A.bM(B.dFU,4,t.M)
+B.dED={g:0,pg:1,pm:2,ch:3}
+B.eu3=new A.bM(B.dED,4,t.M)
+B.dG8={PAS_U:0,UZAK:1,ORTA:2}
+B.CF=new A.bM(B.dG8,3,t.M)
 B.dGx={NEW_ACCOUNT_HOLD:0,REFUND_REVIEW:1,CLUB_SLEEPING:2,NOT_OWNER:3,CREDIT_CLOSED:4,NO_CLUB:5}
 B.eu4=new A.bM(B.dGx,6,t.M)
 B.eu5=new A.eU([B.jo,B.tB,B.nI],t.qa)
-B.dE0={KOSU:0,OVERLAP:1,PRESS:2}
-B.b2s=new A.bM(B.dE0,3,t.M)
+B.dE_={KOSU:0,OVERLAP:1,PRESS:2}
+B.b2s=new A.bM(B.dE_,3,t.M)
 B.eu6=new A.eU([B.dW,B.cK,B.kx],t.MA)
-B.dEp={px:0,people:1,widthM:2,sideFaces:3}
-B.eu7=new A.bM(B.dEp,4,t.M)
+B.dEo={px:0,people:1,widthM:2,sideFaces:3}
+B.eu7=new A.bM(B.dEo,4,t.M)
 B.dD0={farLeft:0,farRight:1,nearRight:2,nearLeft:3}
 B.eu8=new A.bM(B.dD0,4,t.M)
-B.dEo={saha_kuru_yarim:0,saha_cim_tam:1,saha_sentetik_tam:2,saha_kaleci_yarim:3,saha_duran_top:4,otopark_zemin:5,akademi_saha_toprak:6,akademi_saha_mini:7}
-B.CG=new A.bM(B.dEo,8,t.M)
-B.dGp={b1:0,b2:1,b3:2,b4:3}
-B.ac0=new A.bM(B.dGp,4,t.M)
-B.dDy={sehir_apartman_a:0,sehir_apartman_b:1,sehir_apartman_c:2,sehir_dukkan_a:3,sehir_dukkan_b:4,sehir_ofis_a:5,sehir_ofis_b:6,ev_mustakil_a:7,ev_mustakil_b:8,ev_mustakil_c:9,ev_sira_a:10,ev_villa_a:11,apartman_d:12,apartman_e:13,konut_kule_a:14,konut_kule_b:15,mahalle_firin:16,mahalle_market:17,kafe_restoran:18,eczane:19,ofis_c:20,ofis_d:21,depo_kucuk:22,fabrika_depo:23,sira_ev_a:24,sira_ev_b:25,sira_ev_c:26,sanayi_hol_a:27,sanayi_hol_b:28,konteyner_yigini:29}
-B.eu9=new A.bM(B.dDy,30,t.M)
+B.dEn={saha_kuru_yarim:0,saha_cim_tam:1,saha_sentetik_tam:2,saha_kaleci_yarim:3,saha_duran_top:4,otopark_zemin:5,akademi_saha_toprak:6,akademi_saha_mini:7}
+B.CG=new A.bM(B.dEn,8,t.M)
+B.dGo={b1:0,b2:1,b3:2,b4:3}
+B.ac_=new A.bM(B.dGo,4,t.M)
+B.dDx={sehir_apartman_a:0,sehir_apartman_b:1,sehir_apartman_c:2,sehir_dukkan_a:3,sehir_dukkan_b:4,sehir_ofis_a:5,sehir_ofis_b:6,ev_mustakil_a:7,ev_mustakil_b:8,ev_mustakil_c:9,ev_sira_a:10,ev_villa_a:11,apartman_d:12,apartman_e:13,konut_kule_a:14,konut_kule_b:15,mahalle_firin:16,mahalle_market:17,kafe_restoran:18,eczane:19,ofis_c:20,ofis_d:21,depo_kucuk:22,fabrika_depo:23,sira_ev_a:24,sira_ev_b:25,sira_ev_c:26,sanayi_hol_a:27,sanayi_hol_b:28,konteyner_yigini:29}
+B.eu9=new A.bM(B.dDx,30,t.M)
 B.dCz={"tesis_v2/cit_saha_filesi.webp":0,"tesis_v2/projektor_diregi.webp":1}
 B.b2t=new A.bM(B.dCz,2,t.M)
 B.dCp={"/manager":0}
 B.b2u=new A.bM(B.dCp,1,t.M)
-B.dGu={goal:0,save:1,missed:2,post:3,offside:4,yellow:5,red:6,secondYellow:7}
-B.eub=new A.bM(B.dGu,8,t.M)
-B.dDp={GK:0}
-B.euc=new A.bM(B.dDp,1,t.M)
+B.dGt={goal:0,save:1,missed:2,post:3,offside:4,yellow:5,red:6,secondYellow:7}
+B.eub=new A.bM(B.dGt,8,t.M)
+B.dDo={GK:0}
+B.euc=new A.bM(B.dDo,1,t.M)
 B.fq5=new A.bM(B.cr,0,A.aG("bM<Uq>"))
 B.eud=new A.bM(B.cr,0,A.aG("bM<cdM<jb>>"))
 B.UF=new A.bM(B.cr,0,A.aG("bM<X9>"))
@@ -533671,50 +533680,52 @@ B.b2w=new A.bM(B.cr,0,A.aG("bM<+(w,w)>"))
 B.euh=new A.eU([B.fl,B.iY,B.iZ,B.iF,B.kr],t.Lu)
 B.dCX={ACCOUNT_CLOSED:0,ACCOUNT_DELETED:1}
 B.eui=new A.bM(B.dCX,2,t.M)
-B.dEb={THROW_IN:0,GOAL_KICK:1,CORNER:2,FREE_KICK:3,KICKOFF:4}
-B.euj=new A.bM(B.dEb,5,t.M)
-B.dFf={c:0}
-B.euk=new A.bM(B.dFf,1,t.M)
-B.dGb={id:0,side:1,tier:2,bands:3,inner:4,outer:5}
-B.eul=new A.bM(B.dGb,6,t.M)
+B.dEa={THROW_IN:0,GOAL_KICK:1,CORNER:2,FREE_KICK:3,KICKOFF:4}
+B.euj=new A.bM(B.dEa,5,t.M)
+B.dFe={c:0}
+B.euk=new A.bM(B.dFe,1,t.M)
+B.dGa={id:0,side:1,tier:2,bands:3,inner:4,outer:5}
+B.eul=new A.bM(B.dGa,6,t.M)
 B.dCo={fence:0,poly:1,path:2,stalls:3,pitch:4,pond:5,fill:6}
 B.eum=new A.bM(B.dCo,7,t.M)
 B.eun=new A.eU([B.kl,B.lM,B.p_,B.oZ,B.nF],t.QA)
 B.dD1={HIGH_PRESS:0,POSSESSION:1,COUNTER:2,BALANCED:3,DEFENSIVE:4,ATTACKING:5}
-B.ac1=new A.bM(B.dD1,6,t.M)
+B.ac0=new A.bM(B.dD1,6,t.M)
 B.euo=new A.eU([B.lb,B.tB,B.B2],t.qa)
 B.dDh={plaza:0,parking:1,store:2,museum:3,hotel:4,cafe:5}
 B.eup=new A.bM(B.dDh,6,t.M)
-B.ac2=new A.eU([B.BH,B.HB,B.BJ,B.wY,B.wZ,B.wW,B.BI,B.RS,B.x_,B.x0,B.x1,B.wX,B.HC,B.u3],t.fd)
+B.ac1=new A.eU([B.BH,B.HB,B.BJ,B.wY,B.wZ,B.wW,B.BI,B.RS,B.x_,B.x0,B.x1,B.wX,B.HC,B.u3],t.fd)
 B.b2x=new A.eU([B.lb,B.jo],t.qa)
 B.euq=new A.eU([32,8203],t.Ih)
-B.dFN={POSSESSION:0,HIGH_PRESS:1,COUNTER:2,ATTACKING:3,DEFENSIVE:4,BALANCED:5}
-B.eur=new A.bM(B.dFN,6,t.M)
+B.dFM={POSSESSION:0,HIGH_PRESS:1,COUNTER:2,ATTACKING:3,DEFENSIVE:4,BALANCED:5}
+B.eur=new A.bM(B.dFM,6,t.M)
+B.dGv={GOAL:0,SAVE:1,MISS:2,BLOCK:3,POST:4,PENALTY_GOAL:5,PENALTY_MISS:6}
+B.ac2=new A.bM(B.dGv,7,t.M)
 B.c2=new A.i3(1,"focused")
 B.c0=new A.i3(0,"hovered")
 B.co=new A.i3(2,"pressed")
 B.eus=new A.eU([B.c2,B.c0,B.co],A.aG("eU<i3>"))
-B.dDP={SHOT:0,HEADER:1,CROSS:2}
-B.b2y=new A.bM(B.dDP,3,t.M)
-B.dDA={"":0,"/":1,"/welcome":2}
-B.euu=new A.bM(B.dDA,3,t.M)
-B.dGq={stadium:0,clubhouse:1}
-B.euv=new A.bM(B.dGq,2,t.M)
-B.dFI={"/welcome":0,"/login":1,"/register":2,"/consents":3,"/forgot-password":4,"/age-restricted":5,"/auth-error":6,"/auth-cancelled":7}
-B.euw=new A.bM(B.dFI,8,t.M)
-B.dFK={hotel:0,parking:1,store:2,cafe:3}
-B.UG=new A.bM(B.dFK,4,t.M)
+B.dDO={SHOT:0,HEADER:1,CROSS:2}
+B.b2y=new A.bM(B.dDO,3,t.M)
+B.dDz={"":0,"/":1,"/welcome":2}
+B.euu=new A.bM(B.dDz,3,t.M)
+B.dGp={stadium:0,clubhouse:1}
+B.euv=new A.bM(B.dGp,2,t.M)
+B.dFH={"/welcome":0,"/login":1,"/register":2,"/consents":3,"/forgot-password":4,"/age-restricted":5,"/auth-error":6,"/auth-cancelled":7}
+B.euw=new A.bM(B.dFH,8,t.M)
+B.dFJ={hotel:0,parking:1,store:2,cafe:3}
+B.UG=new A.bM(B.dFJ,4,t.M)
 B.ac3=new A.bM(B.aTb,6,t.M)
 B.eux=new A.eU([B.qz,B.Gs,B.jo,B.lb],t.qa)
-B.dEz={HIGH_PRESS:0,POSSESSION:1,COUNTER:2,DEFENSIVE:3,ATTACKING:4,BALANCED:5}
-B.euy=new A.bM(B.dEz,6,t.M)
+B.dEy={HIGH_PRESS:0,POSSESSION:1,COUNTER:2,DEFENSIVE:3,ATTACKING:4,BALANCED:5}
+B.euy=new A.bM(B.dEy,6,t.M)
 B.dD5={BR:0,AR:1,MX:2,US:3}
 B.b2z=new A.bM(B.dD5,4,t.M)
-B.dG2={pg:0}
-B.euA=new A.bM(B.dG2,1,t.M)
+B.dG1={pg:0}
+B.euA=new A.bM(B.dG1,1,t.M)
 B.euB=new A.eU([3,5,6,7,8,11],t.Ih)
-B.dEY={clubhouse:0,finance:1,staff:2,scout:3,academy:4,medical:5,training:6}
-B.euC=new A.bM(B.dEY,7,t.M)
+B.dEX={clubhouse:0,finance:1,staff:2,scout:3,academy:4,medical:5,training:6}
+B.euC=new A.bM(B.dEX,7,t.M)
 B.dCZ={click:0,touchstart:1,touchend:2,pointerdown:3,pointermove:4,pointerup:5}
 B.euD=new A.bM(B.dCZ,6,t.M)
 B.b2A=new A.eU([B.wX,B.HC,B.u3],t.fd)
@@ -533722,51 +533733,51 @@ B.dCW={g:0,c:1,r:2,sub:3,ko:4,half:5,ft:6,pg:7,pm:8,cor:9}
 B.euE=new A.bM(B.dCW,10,t.M)
 B.dCJ={GOAL:0,SAVED:1,OUT:2,BLOCKED:3,CLAIMED:4}
 B.b2B=new A.bM(B.dCJ,5,t.M)
-B.dDv={amount:0,required:1,available:2,minBid:3}
-B.euF=new A.bM(B.dDv,4,t.M)
+B.dDu={amount:0,required:1,available:2,minBid:3}
+B.euF=new A.bM(B.dDu,4,t.M)
 B.euG=new A.eU([B.b20,B.b1W],A.aG("eU<pX>"))
-B.dFd={slide:0,tackle:1,block:2,cheer_run:3,head:4,cheer_fist:5,gk_catchHigh:6,gk_catchChest:7,gk_catchLow:8}
-B.euH=new A.bM(B.dFd,9,t.M)
+B.dFc={slide:0,tackle:1,block:2,cheer_run:3,head:4,cheer_fist:5,gk_catchHigh:6,gk_catchChest:7,gk_catchLow:8}
+B.euH=new A.bM(B.dFc,9,t.M)
 B.euK=new A.eU([B.B2,B.PL,B.lb,B.jo],t.qa)
 B.dGZ={akademi_ev:0,akademi_okul:1,akademi_yurt:2}
 B.b2C=new A.bM(B.dGZ,3,t.M)
-B.dFl={p:0,"\xe7":1,t:2,k:3,f:4,h:5,s:6,"\u015f":7}
-B.euL=new A.bM(B.dFl,8,t.M)
-B.dFw={g:0,pg:1}
-B.CH=new A.bM(B.dFw,2,t.M)
+B.dFk={p:0,"\xe7":1,t:2,k:3,f:4,h:5,s:6,"\u015f":7}
+B.euL=new A.bM(B.dFk,8,t.M)
+B.dFv={g:0,pg:1}
+B.CH=new A.bM(B.dFv,2,t.M)
 B.euM=new A.eU([B.fl,B.iF,B.mK,B.iZ,B.kr],t.Lu)
 B.dCG={ANTIDOTE:0,HELPFUL:1,NEUTRAL:2,RISKY:3,THEIR_WISH:4}
 B.euN=new A.bM(B.dCG,5,t.M)
-B.dDG={KICK_OFF:0,CORNER:1,FREE_KICK:2,THROW_IN:3,GOAL_KICK:4,PENALTY:5,PENALTY_AWARDED:6,INJURY:7,SUBSTITUTION:8}
-B.b2D=new A.bM(B.dDG,9,t.M)
+B.dDF={KICK_OFF:0,CORNER:1,FREE_KICK:2,THROW_IN:3,GOAL_KICK:4,PENALTY:5,PENALTY_AWARDED:6,INJURY:7,SUBSTITUTION:8}
+B.b2D=new A.bM(B.dDF,9,t.M)
 B.euO=new A.eU([B.tB,B.lb],t.qa)
-B.dGk={GOL:0,KAFA_GOL:1,KURTARIS:2,KAFA_KURTARIS:3,DIREK:4}
-B.euP=new A.bM(B.dGk,5,t.M)
-B.dFk={GOAL:0,PENALTY_GOAL:1,PENALTY_SCORED:2,OWN_GOAL:3,RED_CARD:4,SUBSTITUTION:5}
-B.euQ=new A.bM(B.dFk,6,t.M)
-B.dE_={G:0,B:1,M:2}
-B.euR=new A.bM(B.dE_,3,t.M)
-B.dEM={"dinamik/yaya/guvenlik.webp":0,"dinamik/yaya/taraftar.webp":1,"dinamik/yaya/taraftar_maske.webp":2,"dinamik/yaya/ziyaretci.webp":3,"dinamik/yaya/personel.webp":4,"dinamik/yaya/personel_maske.webp":5,"dinamik/yaya/vip_basin.webp":6}
-B.euS=new A.bM(B.dEM,7,t.M)
-B.dDX={CASH_RESERVE_BREACH:0,BUDGET_ITEM_EXCEEDED:1}
-B.euT=new A.bM(B.dDX,2,t.M)
-B.dET={TEXT:0,CARD:1,QUOTE:2,SYSTEM:3}
-B.euU=new A.bM(B.dET,4,t.M)
+B.dGj={GOL:0,KAFA_GOL:1,KURTARIS:2,KAFA_KURTARIS:3,DIREK:4}
+B.euP=new A.bM(B.dGj,5,t.M)
+B.dFj={GOAL:0,PENALTY_GOAL:1,PENALTY_SCORED:2,OWN_GOAL:3,RED_CARD:4,SUBSTITUTION:5}
+B.euQ=new A.bM(B.dFj,6,t.M)
+B.dDZ={G:0,B:1,M:2}
+B.euR=new A.bM(B.dDZ,3,t.M)
+B.dEL={"dinamik/yaya/guvenlik.webp":0,"dinamik/yaya/taraftar.webp":1,"dinamik/yaya/taraftar_maske.webp":2,"dinamik/yaya/ziyaretci.webp":3,"dinamik/yaya/personel.webp":4,"dinamik/yaya/personel_maske.webp":5,"dinamik/yaya/vip_basin.webp":6}
+B.euS=new A.bM(B.dEL,7,t.M)
+B.dDW={CASH_RESERVE_BREACH:0,BUDGET_ITEM_EXCEEDED:1}
+B.euT=new A.bM(B.dDW,2,t.M)
+B.dES={TEXT:0,CARD:1,QUOTE:2,SYSTEM:3}
+B.euU=new A.bM(B.dES,4,t.M)
 B.dCC={matchReading:0,trainingDelivery:1,loadManagement:2,youthDevelopment:3,talentReading:4,potentialReading:5,rivalAnalysis:6,bargaining:7,teamTalk:8,pressureHandling:9,pressAndMedia:10}
 B.euV=new A.bM(B.dCC,11,t.M)
-B.dGr={CDM:0,CM:1,CAM:2,LM:3,RM:4,DM:5,AM:6}
-B.euX=new A.bM(B.dGr,7,t.M)
+B.dGq={CDM:0,CM:1,CAM:2,LM:3,RM:4,DM:5,AM:6}
+B.euX=new A.bM(B.dGq,7,t.M)
 B.dCV={FIZIKSEL:0,CIFT_KALE:1,PRESS:2}
 B.b2E=new A.bM(B.dCV,3,t.M)
 B.b2F=new A.eU([B.x_,B.x0,B.x1],t.fd)
 B.ac4=new A.eU([B.wZ,B.BI],t.fd)
-B.dEm={PLAN_WORKED:0,PLAN_BACKFIRED:1,PLAN_NEUTRAL:2}
-B.euZ=new A.bM(B.dEm,3,t.M)
-B.dDY={"/season-calendar":0,"/taraftarlar":1,"/yonetim/finans":2,"/yonetim/finans/bilanco":3,"/yonetim/sponsorluklar":4,"/squad-numbers":5,"/training":6,"/transfer/market":7,"/transfer/desk":8,"/transfer/needs":9,"/yonetim/kunye":10,"/yonetim/personel":11,"/yonetim/saglik":12,"/yonetim/stadyum":13,"/yonetim/antrenman":14,"/yonetim/gozlem-agi":15,"/yonetim/altyapi":16,"/takim/kadro":17,"/takim/kadro-taktik":18,"/takim/analizler":19,"/takim/kondisyoner":20,"/takim/rapor":21,"/takim/duzeni":22,"/transfer/gecmis":23,"/transfer/satis":24,"/transfer/kesif":25,"/arama-raporu":26,"/transfer/pazar":27,"/transfer/oyuncu-ara":28}
-B.ev_=new A.bM(B.dDY,29,t.M)
+B.dEl={PLAN_WORKED:0,PLAN_BACKFIRED:1,PLAN_NEUTRAL:2}
+B.euZ=new A.bM(B.dEl,3,t.M)
+B.dDX={"/season-calendar":0,"/taraftarlar":1,"/yonetim/finans":2,"/yonetim/finans/bilanco":3,"/yonetim/sponsorluklar":4,"/squad-numbers":5,"/training":6,"/transfer/market":7,"/transfer/desk":8,"/transfer/needs":9,"/yonetim/kunye":10,"/yonetim/personel":11,"/yonetim/saglik":12,"/yonetim/stadyum":13,"/yonetim/antrenman":14,"/yonetim/gozlem-agi":15,"/yonetim/altyapi":16,"/takim/kadro":17,"/takim/kadro-taktik":18,"/takim/analizler":19,"/takim/kondisyoner":20,"/takim/rapor":21,"/takim/duzeni":22,"/transfer/gecmis":23,"/transfer/satis":24,"/transfer/kesif":25,"/arama-raporu":26,"/transfer/pazar":27,"/transfer/oyuncu-ara":28}
+B.ev_=new A.bM(B.dDX,29,t.M)
 B.ev0=new A.eU([B.kl,B.nG,B.oZ,B.lM,B.nE,B.tz,B.qx,B.la,B.p0,B.p_,B.jn,B.nF,B.qw],t.QA)
-B.dFF={CB:0,LB:1,RB:2,LWB:3,RWB:4,SW:5}
-B.ev1=new A.bM(B.dFF,6,t.M)
+B.dFE={CB:0,LB:1,RB:2,LWB:3,RWB:4,SW:5}
+B.ev1=new A.bM(B.dFE,6,t.M)
 B.dCy={"/news":0,"/office":1,"/transfer":2,"/league_v2":3,"/yonetim":4}
 B.ev2=new A.bM(B.dCy,5,t.M)
 B.b2G=new A.adK(0,"matchDay")
