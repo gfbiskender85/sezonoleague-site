@@ -1522,6 +1522,14 @@
    "grup": "sahne"
   },
   {
+   "ad": "top_mac.webp",
+   "bayt": 51668,
+   "sha256": "caf0e3bfb42c77ec",
+   "w": 768,
+   "h": 160,
+   "grup": "sahne"
+  },
+  {
    "ad": "trb_kale_a.webp",
    "bayt": 35152,
    "sha256": "38505c132ba35b6b",
@@ -1697,7 +1705,7 @@
   }
  ],
  "toplam": {
-  "sahne": 4739958,
+  "sahne": 4791626,
   "figur": 5533280,
   "maske": 1099932
  }
