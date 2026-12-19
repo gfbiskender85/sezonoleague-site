@@ -28,7 +28,7 @@ persentil ≈ 1,1:1) — ayrıntı, siluet değil. Kod:
 
 **Top nereden geliyor (2026-11-18, İskender «Tasarım A»):** Gemini üretimi gerçekçi
 deri top; beşgen mavi panelde logo + kavisli SEZONO yazısı, turkuaz kenar ışığı; kraliyet mavisi orta panelde RESMİ logo (beyaz figür, altın kupa, ayakta
-siyah-beyaz top) uygulama ikonundan (`assets/brand/android_legacy_icon.png`)
+siyah-beyaz top) uygulama ikonundan (`tool/brand/launcher/android_legacy_icon.png`)
 referansla alındı. Kaynak 1024 PNG → magenta arka plan temizlendi → daire kırpım →
 512 px WebP (~65 KB). Eski Midjourney kompoziti (turkuaz dikişli panelli top +
 sezono_mark bindirmesi, 192 px) yerine geçti; logo artık kodla basılmaz.
