@@ -309,3 +309,7 @@ Müzik lisansı koşullu (ElevenLabs Music Terms: «Indie Game» eşiği) — `d
   `kafa_2` eldiven kaynağından, `pas_2` / `pas_4` şut / uzun vuruş kaynağından türetildi (kendi üretimleri sessiz ya da alt uçta).
 - Seçim sesleri ve ekol vurguları yeniden örneklemeyle Re majör akor seslerine perdelendi (Fa♯5 · La5 · Re6; Re4 · Fa♯4 · La4 · Re5).
 - `spiker_zaman.json`: `assets/voice/tr` kliplerinin süre + baş / son sessizliği (ms) — `python3 tool/audio/spiker_zaman.py assets/voice/tr assets/audio/v2/spiker_zaman.json`.
+
+## Sahne Dünyası (2026-12-23) — `sahne/`
+Dört ortam sesi: `ort_yol` (otobüs içi, 10 sn), `ort_ucus` (kabin, 8 sn), `ort_acik_hava` (rüzgâr ve uzakta kuş, 15 sn), `ort_yagmur` (yağmur, 12 sn). Kayıt ya da ücretli
+üretim değildir; `python3 tool/audio/sahne_ortam.py` hesaplar ve kodlar (mono, 24 kHz, 16 kbps; yağmur 24 kbps). Döngünün başı sonuna oturur.

@@ -1,0 +1,21 @@
+{
+  "kupa-champions": {"tr": "Kanat kulplu gümüş kadeh, altın ağız, ayakta altın top", "boy": 0.996},
+  "kupa-euro": {"tr": "Burgulu sütun: gümüş şeritler ve kiremit mine", "boy": 0.931},
+  "kupa-continental": {"tr": "Zümrüt topu saran üç bronz şerit", "boy": 0.929},
+  "kupa-ulusal": {"tr": "Kapaklı, çift kulplu klasik gümüş kupa, kurdeleli", "boy": 0.946},
+  "kupa-lig1": {"tr": "Altın taç-kupa, önünde kalkan, defne dalları, siyah mermer kaide", "boy": 0.897},
+  "kupa-lig2": {"tr": "Üç sütun üstünde gümüş kâse", "boy": 0.815},
+  "kupa-lig3": {"tr": "Ahşap ayaklıkta kabartmalı bronz tabak", "boy": 0.836},
+  "kupa-playoff": {"tr": "Basamaklı kaidede yükselen gümüş ve turuncu ok", "boy": 0.916},
+  "kupa-resmi": {"tr": "Altın ve koyu yeşil kanatlar arasında yeşil taş", "boy": 0.956},
+  "kupa-ozel": {"tr": "Çift kulplu altın kupa, kuşağında iç içe iki halka: arkadaş kupası", "boy": 0.814},
+  "kupa-sur": {"tr": "Altın kâseden doğan güneş, basamaklı ceviz kaide", "boy": 0.915},
+  "kupa-asia": {"tr": "Kırmızı lake ve altın lotus kâse", "boy": 0.911},
+  "kupa-afrika": {"tr": "Burgulu altın gövdeli akasya, tepesinde güneş gibi top", "boy": 0.962},
+  "kupa-norte": {"tr": "Kulpları kral kelebeği kanadı olan altın kupa, üstünde top", "boy": 0.933},
+  "odul-krampon": {"tr": "Altın krampon: gol krallığı ödülü", "boy": 0.704},
+  "odul-menajer": {"tr": "Altın taktik tahtası ve düdük: yılın menajeri", "boy": 0.812},
+  "madalya-altin": {"tr": "Altın madalya, yeşil-krem kurdeleli", "boy": 0.945},
+  "madalya-gumus": {"tr": "Gümüş madalya, yeşil-krem kurdeleli", "boy": 0.945},
+  "madalya-bronz": {"tr": "Bronz madalya, yeşil-krem kurdeleli", "boy": 0.945}
+}
